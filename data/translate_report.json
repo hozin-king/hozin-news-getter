@@ -1,13 +1,19 @@
 {
- "updated_at": "2026-11-28T22:09:13+07:00",
- "mode": "google",
+ "updated_at": "2026-11-29T05:28:58+07:00",
+ "mode": "argos",
  "translated": [
-  "5c805c337648ad2d",
-  "5c805c337648ad2d",
-  "5c805c337648ad2d",
-  "5c805c337648ad2d"
+  "6b62ac084bcf8f62",
+  "d6453dab95d83540",
+  "b0bb288b534922c8",
+  "68dd7e5fca51baa8",
+  "008b5042b3643784",
+  "d22725f6f5c6f19f",
+  "d39b4fa4f741fedf",
+  "27b07de1e2e52624",
+  "2f01aa9ef9a340d3",
+  "2f68f92fca49f7ab"
  ],
  "failed": [],
- "held_partial": 2843,
- "candidates": 4
+ "held_partial": 2827,
+ "candidates": 34
 }
