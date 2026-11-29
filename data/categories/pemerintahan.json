@@ -1,8 +1,23 @@
 {
- "updated_at": "2026-11-29T19:55:28+07:00",
+ "updated_at": "2026-11-30T04:09:03+07:00",
  "category": "pemerintahan",
- "count": 71,
+ "count": 82,
  "articles": [
+  {
+   "source": "kemenag",
+   "getter": "auto",
+   "title": "Menjembatani Menara Gading dan Etalase Rakyat: Hilirisasi Riset PTKN untuk Ekosistem UMKM Halal dan Digital",
+   "link": "https://kemenag.go.id/opini/menjembatani-menara-gading-dan-etalase-rakyat-hilirisasi-riset-ptkn-untuk-ekosistem-umkm-halal-dan-digital-F5pod",
+   "pubDate": "Sat, 28 Nov 2026 13:29:00 GMT",
+   "description": "Arah kebijakannya pun sudah tepat. Pada 4 November 2026, Menteri Agama Nasaruddin Umar meminta UIN mengambil peran dalam pengembangan teknologi hilirisasi. Dua pekan kemudian, forum AICIS+ 2026 di UIN Siber Syekh Nurjati Cirebon menguji kelayakan bisnis sepuluh riset inovatif PTKI. Perpres Nomor 38 Tahun 2026 tentang Pengembangan Kewirausahaan Nasional pun memayungi kolaborasi kampus, pemerintah, dan dunia usaha.",
+   "fetched_at": "2026-11-29T18:56:33+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 416,
+   "content": "Arah kebijakannya pun sudah tepat. Pada 4 November 2026, Menteri Agama Nasaruddin Umar meminta UIN mengambil peran dalam pengembangan teknologi hilirisasi. Dua pekan kemudian, forum AICIS+ 2026 di UIN Siber Syekh Nurjati Cirebon menguji kelayakan bisnis sepuluh riset inovatif PTKI. Perpres Nomor 38 Tahun 2026 tentang Pengembangan Kewirausahaan Nasional pun memayungi kolaborasi kampus, pemerintah, dan dunia usaha."
+  },
   {
    "source": "undip",
    "getter": "auto",
@@ -10,7 +25,7 @@
    "link": "https://undip.ac.id/post/60645/gelar-karya-ekspedisi-patriot-undip-2026-senggi-keerom-papua.html",
    "pubDate": "Tue, 24 Nov 2026 02:45:50 +0000",
    "description": "<p>UNDIP, Keerom, Papua (24/11) – Universitas Diponegoro (UNDIP) melalui Tim Ekspedisi Patriot (TEP) menggelar Gelar Karya Ekspedisi Patriot UNDIP 2026 di Kantor Distrik Senggi, Kabupaten Keerom, Papua, pada Sabtu (21/11). [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/60645/gelar-karya-ekspedisi-patriot-undip-2026-senggi-keerom-papua.html\">Gelar Karya dan Festival Budaya Ekspedisi Patriot UNDIP di Senggi, Menteri Transmigrasi Apresiasi Inovasi dan Kontribusi bagi Masyarakat Papua</",
-   "fetched_at": "2026-11-29T10:42:11+07:00",
+   "fetched_at": "2026-11-29T18:56:32+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -25,7 +40,7 @@
    "link": "https://undip.ac.id/post/60628/dirjen-ppktrans-tinjau-hasil-ekspedisi-patriot-undip-di-senggi-apresiasi-inovasi-dan-dorong-keberlanjutan-program.html",
    "pubDate": "Mon, 23 Nov 2026 15:06:00 +0000",
    "description": "<p>UNDIP, Senggi Papua (23/11) – Direktur Jenderal Pembangunan dan Pengembangan Kawasan Transmigrasi (PPKTrans) Kementerian Transmigrasi Republik Indonesia, Dr. Sigit Mustofa Nurudin, S.T., M.M., meninjau langsung hasil pelaksanaan program Tim Ekspedisi [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/60628/dirjen-ppktrans-tinjau-hasil-ekspedisi-patriot-undip-di-senggi-apresiasi-inovasi-dan-dorong-keberlanjutan-program.html\">Dirjen PPKTrans Tinjau Hasil Ekspedisi Patriot UNDIP di Seng",
-   "fetched_at": "2026-11-29T10:42:11+07:00",
+   "fetched_at": "2026-11-29T18:56:32+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -40,7 +55,7 @@
    "link": "https://pesisirselatankab.go.id/berita/bupati-hendrajoni-bersama-anggota-dpr-ri-lisda-hendrajoni-tinjau-kondisi-jembatan-alang-rambah-tapan",
    "pubDate": "Sat, 28 Nov 2026 19:50:01 +0700",
    "description": "PESISIR SELATAN-Bupati Pesisir Selatan, H. Hendrajoni, SH., MH., didampingi istri, DR. Hj. Lisda Hendrajoni, SE., M.M.Tr., yang juga merupakan Anggota DPR RI Komisi VIII, melakukan peninjauan langsung terhadap kondisi Jembatan Alang Rambah di Nagari Tapan, Kecamatan Basa Ampek Balai Tapan, Jumat…",
-   "fetched_at": "2026-11-29T10:42:09+07:00",
+   "fetched_at": "2026-11-29T18:56:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -55,7 +70,7 @@
    "link": "https://pesisirselatankab.go.id/berita/rp6126-miliar-bantuan-sosial-mengalir-ke-pessel-lisda-dorong-perlindungan-warga-diperkuat",
    "pubDate": "Sat, 28 Nov 2026 19:47:49 +0700",
    "description": "Ancaman bencana alam yang terus membayangi Kabupaten Pesisir Selatan (Pessel) menjadi perhatian serius Anggota Komisi VIII DPR RI dari Fraksi Partai NasDem, Dr. Hj. Lisda Hendrajoni, S.E., M.M.Tr. Ia mendorong pemerintah pusat agar tidak berhenti pada penanganan saat bencana terjadi, tetapi…",
-   "fetched_at": "2026-11-29T10:42:09+07:00",
+   "fetched_at": "2026-11-29T18:56:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -70,7 +85,7 @@
    "link": "https://pesisirselatankab.go.id/berita/injourney-airports-tanam-mangrove-di-ampiang-parak-pemkab-pessel-dorong-pelestarian-ekosistem-pesisi",
    "pubDate": "Sat, 28 Nov 2026 19:00:26 +0700",
    "description": "Komitmen menjaga kelestarian lingkungan pesisir terus diperkuat melalui kolaborasi pemerintah daerah, dunia usaha dan masyarakat. Salah satunya diwujudkan melalui kegiatan InJourney Airports Alam Lestari berupa penanaman dan pelestarian mangrove di kawasan Ampiang Parak, Kecamatan Sutera, Kabupaten…",
-   "fetched_at": "2026-11-29T10:42:09+07:00",
+   "fetched_at": "2026-11-29T18:56:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -85,7 +100,7 @@
    "link": "https://pesisirselatankab.go.id/berita/perkuat-arsitektur-pemerintahan-digital-bpkpad-pessel-matangkan-implementasi-aplikasi-pemdi-bersama",
    "pubDate": "Sat, 28 Nov 2026 16:14:49 +0700",
    "description": "Transformasi digital di lingkungan birokrasi bukan sekadar menghadirkan aplikasi baru di layar komputer, melainkan memastikan setiap sistem benar-benar terintegrasi dan mempermudah alur kerja perencanaan serta pengelolaan keuangan daerah. Ketika ekosistem digital berjalan selaras antarperangkat…",
-   "fetched_at": "2026-11-29T10:42:09+07:00",
+   "fetched_at": "2026-11-29T18:56:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -100,7 +115,7 @@
    "link": "https://pesisirselatankab.go.id/berita/integrasikan-data-tanah-dan-pajak-daerah-pemkab-pessel-teken-kerja-sama-replikasi-aplikasi-sisgita-d",
    "pubDate": "Sat, 28 Nov 2026 14:12:02 +0700",
    "description": "Tata kelola pendapatan daerah yang transparan dan akurat tidak lagi dapat bertumpu pada pencatatan manual yang terpisah-pisah. Ketika data spasial bidang tanah berpadu dengan basis data perpajakan dalam satu sistem digital yang terintegrasi, pelayanan publik menjadi jauh lebih pasti sekaligus…",
-   "fetched_at": "2026-11-29T10:42:09+07:00",
+   "fetched_at": "2026-11-29T18:56:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -115,7 +130,7 @@
    "link": "https://pesisirselatankab.go.id/berita/tingkatkan-mutu-pelayanan-medis-rsud-m-zein-painan-terima-alkes-bantuan-presiden-senilai-rp9-miliar",
    "pubDate": "Sat, 28 Nov 2026 14:00:47 +0700",
    "description": "Ketersediaan peralatan medis yang modern dan memadai menjadi salah satu penentu utama kecepatan sekaligus ketepatan penanganan pasien di rumah sakit. Ketika sarana kesehatan di daerah terus diperkuat dengan teknologi medis yang mumpuni, harapan kesembuhan masyarakat pun semakin terbuka lebar tanpa…",
-   "fetched_at": "2026-11-29T10:42:09+07:00",
+   "fetched_at": "2026-11-29T18:56:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -130,7 +145,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-perkuat-deteksi-dini-kerawanan-pemilu-2029",
    "pubDate": "Thu, 26 Nov 2026 09:11:05 +0000",
    "description": "<span>Bawaslu Perkuat Deteksi Dini Kerawanan Pemilu 2029</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2015.47.28.jpeg?itok=LZSI2hrd\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Nofiar</span></span>\n\n<span><time datetime=\"2026-11-26T16:11:05+07:00\" title=\"Kamis, Nove",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -146,7 +161,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-tegaskan-tak-dapat-akses-dan-pengawasan-silon-dibatasi-kpu",
    "pubDate": "Mon, 23 Nov 2026 11:58:34 +0000",
    "description": "<span>Bawaslu Tegaskan Tak Dapat Akses dan Pengawasan Silon Dibatasi KPU</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2017.55.41.jpeg?itok=Dmm_68w8\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datetime=\"2026-11-23T18:58:34+07",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -161,7 +176,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-bantah-lalai-substansi-pasal-18-ayat-3-pkpu-192023-tak-dibahas",
    "pubDate": "Mon, 23 Nov 2026 11:39:49 +0000",
    "description": "<span>Bawaslu Bantah Lalai, Substansi Pasal 18 Ayat (3) PKPU 19/2023 Tak Dibahas</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2017.55.39.jpeg?itok=kWFNJQZ7\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datetime=\"2026-11-23T18:",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -176,7 +191,7 @@
    "link": "https://bawaslu.go.id/id/berita/ajak-pelajar-jadi-garda-demokrasi-puadi-harus-berani-awasi-pemilu",
    "pubDate": "Sat, 21 Nov 2026 13:47:30 +0000",
    "description": "<span>Ajak Pelajar Jadi Garda Demokrasi, Puadi: Harus Berani Awasi Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-21%20at%2020.37.57.jpeg?itok=NPgq9XNv\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bawaslu Provinsi</span></span>\n\n<span><time datetime=\"2026-11-21T20:47:3",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -191,7 +206,7 @@
    "link": "https://bawaslu.go.id/id/berita/herwyn-harap-hasil-riset-bawaslu-bukan-sekadar-menjadi-dokumen-arsip",
    "pubDate": "Sat, 21 Nov 2026 13:11:27 +0000",
    "description": "<span>Herwyn Harap Hasil Riset Bawaslu Bukan Sekadar Menjadi Dokumen Arsip</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-20%20at%2015.13.27.jpeg?itok=UjHhCulP\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Hendi Purnawan</span></span>\n\n<span><time datetime=\"2026-11-21T20:11:27",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -206,7 +221,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-tekankan-akurasi-data-asn-untuk-dukung-pemetaan-manajemen-talenta",
    "pubDate": "Thu, 12 Nov 2026 14:48:48 +0000",
    "description": "<span>Bawaslu Tekankan Akurasi Data ASN untuk Dukung Pemetaan Manajemen Talenta</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/692048.jpg?itok=OAjzwiA-\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bintang Ayudia</span></span>\n\n<span><time datetime=\"2026-11-12T21:48:48+07:00\" title=\"Kamis, November 12, ",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -221,7 +236,7 @@
    "link": "https://bawaslu.go.id/id/berita/bagja-dorong-percepatan-transformasi-digital-untuk-perkuat-tata-kelola-kelembagaan-bawaslu",
    "pubDate": "Wed, 04 Nov 2026 06:11:14 +0000",
    "description": "<span>Bagja Dorong Percepatan Transformasi Digital untuk Perkuat Tata Kelola Kelembagaan Bawaslu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-03%20at%2014.16.26.jpeg?itok=ECwYBrpK\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bintang Ayudia</span></span>\n\n<span><time datetim",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -236,7 +251,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-perkuat-penerapan-manajemen-talenta-untuk-pengisian-jabatan",
    "pubDate": "Thu, 29 Oct 2026 12:43:32 +0000",
    "description": "<span>Bawaslu Perkuat Penerapan Manajemen Talenta untuk Pengisian Jabatan</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/679276.jpg?itok=zP0xkAwE\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bintang Ayudia</span></span>\n\n<span><time datetime=\"2026-10-29T19:43:32+07:00\" title=\"Kamis, Oktober 29, 2026 - ",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -251,7 +266,7 @@
    "link": "https://bawaslu.go.id/id/berita/puadi-kualitas-demokrasi-ditentukan-pengawasan-dan-penegakan-hukum-pemilu",
    "pubDate": "Mon, 19 Oct 2026 11:14:47 +0000",
    "description": "<span>Puadi: Kualitas Demokrasi Ditentukan Pengawasan dan Penegakan Hukum Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-10-19%20at%2018.02.03%281%29.jpeg?itok=yWY7mKf5\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Nofiar</span></span>\n\n<span><time datetime=\"2026-10-19T18:",
-   "fetched_at": "2026-11-29T10:42:07+07:00",
+   "fetched_at": "2026-11-29T18:56:27+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -262,11 +277,26 @@
   {
    "source": "kemhan",
    "getter": "auto",
+   "title": "Kemhan RI dan Prancis Perkuat Kemitraan Strategis Pertahanan melalui IFDD ke-12 di Paris",
+   "link": "https://www.kemhan.go.id/2026/11/29/kemhan-ri-dan-prancis-perkuat-kemitraan-strategis-pertahanan-melalui-ifdd-ke-12-di-paris.html",
+   "pubDate": "Sun, 29 Nov 2026 12:24:00 +0000",
+   "description": "Paris – Kementerian Pertahanan Republik Indonesia (Kemhan RI) bersama Kementerian Pertahanan Prancis melaksanakan pertemuan Indonesia–France Defence Dialogue (IFDD) ke-12 di...",
+   "fetched_at": "2026-11-29T18:56:26+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 2516,
+   "content": "Paris – Kementerian Pertahanan Republik Indonesia (Kemhan RI) bersama Kementerian Pertahanan Prancis melaksanakan pertemuan Indonesia–France Defence Dialogue (IFDD) ke-12 di Paris, Prancis, pada 26 hingga 27 November 2026.\n\nPertemuan yang dipimpin bersama oleh Direktur Kerja Sama Internasional Pertahanan (Dirkersinhan) Direktorat Jenderal Strategi Pertahanan Kemhan RI, Marsma TNI E. Wisoko Aribowo,S.E.,M.Si. dan Direktur Urusan Keamanan Internasional pada Direktorat Jenderal Hubungan Internasional dan Strategi Kementerian Pertahanan Prancis, Rear Admiral Jérôme Theillier, merupakan forum dialog bilateral untuk memperkuat kerja sama pertahanan kedua negara serta menindaklanjuti hasil IFDD ke-11 tahun 2025 dan pertemuan tingkat menteri.\n\nSebagai tindak lanjut dari agenda dialog bilateral tersebut, pelaksanaan IFDD ke-12 dilaksanakan melalui sidang pleno dan tiga subkomite, yaitu Subkomite Isu Strategis, Subkomite Kerja Sama Militer, serta Subkomite Alutsista dan Industri Pertahanan. Pada bidang strategis, kedua pihak bertukar pandangan mengenai dinamika keamanan global dan regional, termasuk kawasan Indo-Pasifik, keamanan maritim, serta pentingnya sentralitas ASEAN.\n\nPada bidang kerja sama militer, kedua pihak mengevaluasi pelaksanaan program kerja sama tahun 2026 dan membahas rencana kegiatan tahun 2027, dengan fokus pada pendidikan, latihan bersama, peningkatan interoperabilitas, dan pengembangan kapasitas personel militer.\n\nSementara itu, pada bidang industri pertahanan, pembahasan diarahkan pada penguatan kemitraan industri melalui alih teknologi, penelitian dan pengembangan, produksi bersama, serta pengembangan kemampuan pemeliharaan alutsista. Kedua pihak juga membahas penguatan mekanisme koordinasi kerja sama industri pertahanan bilateral.\n\nPertemuan bilateral ini menjadi momentum untuk mempererat hubungan pertahanan Indonesia dan Prancis secara berkelanjutan, dengan mengedepankan kesetaraan dan manfaat bersama. Indonesia direncanakan menjadi tuan rumah IFDD berikutnya sebagai tindak lanjut penguatan kemitraan pertahanan kedua negara.\n\nRangkaian kegiatan IFDD ke-12 ditutup dengan penandatanganan Minutes of Meeting (MoM) oleh kedua pihak sebagai bentuk kesepakatan atas hasil pembahasan serta komitmen untuk menindaklanjuti berbagai agenda kerja sama pertahanan Indonesia dan Prancis ke depan.\n\nTurut hadir dalam pertemuan tersebut, perwakilan dari Kemhan, TNI, Universitas Pertahanan RI, serta Kedutaan Besar Republik Indonesia (KBRI) di Paris. (Biro Infohan Setjen Kemhan)"
+  },
+  {
+   "source": "kemhan",
+   "getter": "auto",
    "title": "Kemhan RI Gelar DICM ke-13 Indonesia–Türkiye, Perkuat Kerja Sama Industri Pertahanan Kedua Negara",
    "link": "https://www.kemhan.go.id/2026/11/27/kemhan-ri-gelar-dicm-ke-13-indonesia-turkiye-perkuat-kerja-sama-industri-pertahanan-kedua-negara.html",
    "pubDate": "Fri, 27 Nov 2026 09:35:56 +0000",
    "description": "Jakarta &#8211; Kementerian Pertahanan Republik Indonesia (Kemhan RI) melalui Direktorat Jenderal Potensi Pertahanan menyelenggarakan Defence Industry Cooperation Meeting (DICM) ke-13...",
-   "fetched_at": "2026-11-29T10:42:06+07:00",
+   "fetched_at": "2026-11-29T18:56:26+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -281,7 +311,7 @@
    "link": "https://www.kemhan.go.id/2026/11/27/wamenhan-richard-pimpin-rapat-satgas-pkh-bahas-pengelolaan-aset-negara.html",
    "pubDate": "Fri, 27 Nov 2026 05:04:46 +0000",
    "description": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon,...",
-   "fetched_at": "2026-11-29T10:42:06+07:00",
+   "fetched_at": "2026-11-29T18:56:26+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -296,7 +326,7 @@
    "link": "https://www.kemhan.go.id/2026/11/26/menhan-sjafrie-hadiri-pemusnahan-barang-bukti-narkoba-dan-pengungkapan-penipuan-daring-jaringan-internasional.html",
    "pubDate": "Thu, 26 Nov 2026 12:26:01 +0000",
    "description": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menghadiri kegiatan Pemusnahan Barang Bukti Narkoba Sebanyak 601,7 Ton dan...",
-   "fetched_at": "2026-11-29T10:42:06+07:00",
+   "fetched_at": "2026-11-29T18:56:26+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -312,7 +342,7 @@
    "link": "https://www.kemhan.go.id/2026/11/26/wamenhan-jenderal-tni-richard-pimpin-pengangkatan-sumpah-pelantikan-dan-serah-terima-jabatan-pimpinan-tinggi-kemhan.html",
    "pubDate": "Thu, 26 Nov 2026 09:38:27 +0000",
    "description": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon,...",
-   "fetched_at": "2026-11-29T10:42:06+07:00",
+   "fetched_at": "2026-11-29T18:56:26+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -327,7 +357,7 @@
    "link": "https://www.kemhan.go.id/2026/11/25/menhan-ri-terima-tim-verifikasi-mpr-konfirmasi-keabsahan-dokumen-pendidikan-sugiono.html",
    "pubDate": "Wed, 25 Nov 2026 13:08:44 +0000",
    "description": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menerima Tim Verifikasi Majelis Permusyawaratan Rakyat (MPR) RI di kantor...",
-   "fetched_at": "2026-11-29T10:42:06+07:00",
+   "fetched_at": "2026-11-29T18:56:26+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -342,7 +372,7 @@
    "link": "https://www.kemhan.go.id/2026/11/25/wamenhan-jenderal-tni-richard-terima-audiensi-ifg-dan-pt-jamkrindo-bahas-kolaborasi-bidang-pertahanan.html",
    "pubDate": "Wed, 25 Nov 2026 13:00:21 +0000",
    "description": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon...",
-   "fetched_at": "2026-11-29T10:42:06+07:00",
+   "fetched_at": "2026-11-29T18:56:26+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -357,7 +387,7 @@
    "link": "https://www.kemhan.go.id/2026/11/25/wamenhan-jenderal-tni-richard-bahas-pemanfaatan-lahan-lanud-haluoleo-kendari-untuk-mendukung-penguatan-pertahanan.html",
    "pubDate": "Wed, 25 Nov 2026 05:15:58 +0000",
    "description": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon...",
-   "fetched_at": "2026-11-29T10:42:06+07:00",
+   "fetched_at": "2026-11-29T18:56:26+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -366,28 +396,13 @@
    "content": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon memimpin rapat dengan agenda pembahasan rencana pemanfaatan lahan Lanud Haluoleo untuk kepentingan strategis pertahanan, di kantor Kemhan, Selasa (24/11/2026).\n\nPembahasan mencakup kondisi dan kejelasan status serta legalitas lahan sebagai aspek penting dalam mendukung rencana pengembangan infrastruktur pertahanan. Wamenhan menekankan perlunya perencanaan yang matang dan terpadu dengan memperhatikan kebutuhan pertahanan, kondisi wilayah, serta koordinasi bersama kementerian/lembaga terkait, pemerintah daerah, dan unsur TNI.\n\nMelalui rapat ini, diharapkan koordinasi lebih lanjut dengan melibatkan K/L dan unsur terkait dapat dilakukan guna merumuskan rencana pemanfaatan lahan secara komprehensif, termasuk penentuan tahapan dan skala prioritas. Upaya tersebut merupakan bagian dari langkah Kementerian Pertahanan dan TNI dalam mendukung pengembangan infrastruktur dan penguatan pertahanan negara.\n\nTurut hadir dalam rapat tersebut antaranya Dirjen Strahan Kemhan, Dirjen Pothan Kemhan, Dirjen Kuathan Kemhan, Dirjen Renhan Kemhan, Dir Jakstra Strahan Kemhan, Dir SDM Kuathan Kemhan, Dir SDM Pothan Kemhan, dan Karo Turdang Setjen Kemhan, serta dari jajaran TNI AU. (Biro Infohan Setjen Kemhan)"
   },
   {
-   "source": "kemhan",
-   "getter": "auto",
-   "title": "Menhan Sjafrie Berikan Pembekalan Sistem Pertahanan Negara kepada Calon Kepala dan Wakil Perwakilan RI di Kemlu",
-   "link": "https://www.kemhan.go.id/2026/11/24/menhan-sjafrie-berikan-pembekalan-sistem-pertahanan-negara-kepada-calon-kepala-dan-wakil-perwakilan-ri-di-kemlu.html",
-   "pubDate": "Tue, 24 Nov 2026 00:04:10 +0000",
-   "description": "Jakarta – Menteri Pertahanan Republik Indonesia (Mentan RI) Sjafrie Sjamsoeddin memberikan pembekalan kepada calon Kepala Perwakilan RI dan calon Wakil...",
-   "fetched_at": "2026-11-29T10:42:06+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 2498,
-   "content": "Jakarta – Menteri Pertahanan Republik Indonesia (Mentan RI) Sjafrie Sjamsoeddin memberikan pembekalan kepada calon Kepala Perwakilan RI dan calon Wakil Kepala Perwakilan RI dalam kegiatan Orientasi dan Pembekalan Internal yang diselenggarakan di Kementerian Luar Negeri (Kemlu), Jakarta, Senin (23/11/2026).\n\nDalam pembekalannya yang mengangkat tema “Sistem Pertahanan Negara RI”, Menhan menekankan pentingnya pemahaman mengenai keterkaitan antara pertahanan nasional dan politik luar negeri sebagai dua instrumen strategis negara yang saling mendukung dalam menjaga kedaulatan serta memperjuangkan kepentingan nasional Indonesia.\n\nMenhan menjelaskan bahwa penyelenggaraan pertahanan negara berlandaskan konstitusi, khususnya amanat Pembukaan UUD 1945 untuk melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia. Dalam pelaksanaannya, sistem pertahanan Indonesia menganut prinsip Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata), yang melibatkan seluruh komponen bangsa dalam upaya mempertahankan negara.\n\nMenhan juga menyoroti pentingnya kesiapan Indonesia menghadapi dinamika lingkungan strategis global, perkembangan teknologi, serta persaingan geopolitik yang semakin kompleks. Menurutnya, Indonesia harus mampu menjaga kemandirian, mengamankan kekayaan sumber daya alam, serta memperkuat kapasitas pertahanan guna melindungi kepentingan nasional dan mendukung pembangunan ekonomi.\n\nLebih lanjut, Menhan menegaskan bahwa diplomasi pertahanan merupakan bagian penting dari upaya memperkuat hubungan internasional. Kerja sama pertahanan dengan negara lain perlu dikembangkan berdasarkan prinsip saling menghormati, saling menguntungkan, keterbukaan, dan pertukaran pengetahuan secara timbal balik. Di sisi lain, diplomasi juga perlu dimanfaatkan untuk memperkenalkan serta mempromosikan kemampuan industri pertahanan nasional.\n\nSelain itu, kepada para calon Kepala Perwakilan RI dan calon Wakil Kepala Perwakilan RI diharapkan mampu memahami kebijakan strategis nasional serta mengimplementasikannya secara tepat dalam pelaksanaan tugas diplomatik di negara penempatan masing-masing.\n\nPembekalan tersebut menjadi bagian dari upaya memperkuat pemahaman para calon pimpinan perwakilan RI mengenai perspektif pertahanan negara, sehingga pelaksanaan diplomasi Indonesia dapat berjalan selaras dengan kepentingan nasional, khususnya dalam menjaga kedaulatan, keamanan, dan posisi strategis Indonesia di tengah dinamika hubungan internasional. (Biro Infohan Setjen Kemhan)"
-  },
-  {
    "source": "kemenkopmk",
    "getter": "auto",
    "title": "Menko PMK Sugiono: Kesejahteraan dan Kualitas Guru Prioritas Utama Presiden Prabowo",
    "link": "https://kemenkopmk.go.id/menko-pmk-sugiono-kesejahteraan-dan-kualitas-guru-prioritas-utama-presiden-prabowo",
    "pubDate": "Sun, 29 Nov 2026 02:45:10 +0000",
    "description": "<span property=\"schema:name\">Menko PMK Sugiono: Kesejahteraan dan Kualitas Guru Prioritas Utama Presiden Prabowo</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-29T02:45:10+00:00\">Sun, 11/29/2026 - 09:45</span>",
-   "fetched_at": "2026-11-29T10:42:02+07:00",
+   "fetched_at": "2026-11-29T18:56:22+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -402,7 +417,7 @@
    "link": "https://kemenkopmk.go.id/peringati-hakordia-kemenko-pmk-gandeng-kpk-dalam-pengelolaan-konflik-kepentingan",
    "pubDate": "Fri, 27 Nov 2026 07:19:29 +0000",
    "description": "<span property=\"schema:name\">Peringati Hakordia, Kemenko PMK Gandeng KPK dalam Pengelolaan Konflik Kepentingan</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-27T07:19:29+00:00\">Fri, 11/27/2026 - 14:19</span>",
-   "fetched_at": "2026-11-29T10:42:02+07:00",
+   "fetched_at": "2026-11-29T18:56:22+07:00",
    "categories": [
     "korupsi",
     "pemerintahan"
@@ -418,7 +433,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-rumuskan-rekomendasi-strategis-pleno-idms-2026-dorong-penguatan-satu-data-hingga",
    "pubDate": "Fri, 27 Nov 2026 07:14:36 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Rumuskan Rekomendasi Strategis Pleno IDMS 2026, Dorong Penguatan Satu Data hingga Mobilisasi Dunia Usaha</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-27T07:14:36+00:00\">Fri, 11/27/2026 - 14:14</s",
-   "fetched_at": "2026-11-29T10:42:02+07:00",
+   "fetched_at": "2026-11-29T18:56:22+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -433,7 +448,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-dan-kemnaker-sepakati-peran-pengampu-layanan-pengasuhan-sementara-di-lingkungan-kerja",
    "pubDate": "Fri, 27 Nov 2026 07:13:12 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK dan Kemnaker Sepakati Peran Pengampu Layanan Pengasuhan Sementara di Lingkungan Kerja Swasta</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-27T07:13:12+00:00\">Fri, 11/27/2026 - 14:13</span>",
-   "fetched_at": "2026-11-29T10:42:02+07:00",
+   "fetched_at": "2026-11-29T18:56:22+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -448,7 +463,7 @@
    "link": "https://kemenkopmk.go.id/hadapi-tantangan-ai-kemenko-pmk-tekankan-penguatan-kompetensi-guru-dan-perlindungan-anak",
    "pubDate": "Thu, 26 Nov 2026 03:52:41 +0000",
    "description": "<span property=\"schema:name\">Hadapi Tantangan AI, Kemenko PMK Tekankan Penguatan Kompetensi Guru dan Perlindungan Anak</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-26T03:52:41+00:00\">Thu, 11/26/2026 - 10:52</span>",
-   "fetched_at": "2026-11-29T10:42:02+07:00",
+   "fetched_at": "2026-11-29T18:56:22+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -463,7 +478,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-perkuat-kolaborasi-untuk-wujudkan-aksi-iklim-yang-berpihak-pada-anak",
    "pubDate": "Thu, 26 Nov 2026 03:50:17 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Perkuat Kolaborasi untuk Wujudkan Aksi Iklim yang Berpihak pada Anak</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-26T03:50:17+00:00\">Thu, 11/26/2026 - 10:50</span>",
-   "fetched_at": "2026-11-29T10:42:02+07:00",
+   "fetched_at": "2026-11-29T18:56:22+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -478,7 +493,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-kawal-percepatan-implementasi-pp-31-tahun-2026-tentang-konsesi-bagi-penyandang",
    "pubDate": "Thu, 26 Nov 2026 03:46:36 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Kawal Percepatan Implementasi PP 31 Tahun 2026 tentang Konsesi bagi Penyandang Disabilitas</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-26T03:46:36+00:00\">Thu, 11/26/2026 - 10:46</span>",
-   "fetched_at": "2026-11-29T10:42:02+07:00",
+   "fetched_at": "2026-11-29T18:56:22+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -489,17 +504,32 @@
   {
    "source": "vidio",
    "getter": "auto",
-   "title": "Parpol di Senayan Mulai Konsolidasi, Pilih Sugiono atau Amran Sulaiman Jadi Wapres? | KOMPAS SIANG",
-   "link": "https://www.vidio.com/watch/9777964-parpol-di-senayan-mulai-konsolidasi-pilih-sugiono-atau-amran-sulaiman-jadi-wapres-kompas-siang",
-   "pubDate": "Sun, 29 Nov 2026 15:49:28 +0700",
-   "description": "JAKARTA, KOMPAS.TV - Parpol-parpol di Senayan terus melakukan konsolidasi untuk menentukan nama wakil presiden pengganti Gibran Rakabuming.\n\nPartai Keadilan Sejahtera menyebut, arahan Presiden Prabowo akan menjadi pertimbangan utama partai.\n\nNamun, PKS menyinggung perlunya sosok yang tangguh, kuat, inovatif dan berani sebagai pendamping presiden.\n\nPartai Golkar juga menyatakan akan mengikuti arahan Presiden Prabowo dalam memilih wapres pengganti Gibran.\n\nJika Prabowo dan Gerindra mendukung Sugio",
-   "fetched_at": "2026-11-29T10:42:01+07:00",
+   "title": "DIBEBERKAN PRESIDEN! Prabowo Sebut Kelompok LSP Menggerakkan Ini-Itu",
+   "link": "https://www.vidio.com/watch/9778537-dibeberkan-presiden-prabowo-sebut-kelompok-lsp-menggerakkan-ini-itu",
+   "pubDate": "Mon, 30 Nov 2026 00:51:35 +0700",
+   "description": "JAKARTA, KOMPASTV  Presiden Prabowo Subianto menyinggung kelompok LSP yang disebutnya tengah menggerakkan berbagai hal untuk mengganggu pemerintahannya.\n\nPrabowo menyebut dirinya tidak terlalu khawatir menghadapi berbagai gangguan yang muncul. Ia menegaskan pemerintah tetap bekerja selama dua setengah tahun terakhir dan telah mencapai sejumlah keberhasilan.\n\n\"Dan sekarang muncul bagaimana kelompoknya LSP itu ya menggerakkan ini, menggerakkan itu, menggerakkan ini,\" ujar Prabowo.\n\nPrabowo kemudia",
+   "fetched_at": "2026-11-29T18:56:20+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
    "content_chars": 500,
-   "content": "JAKARTA, KOMPAS.TV - Parpol-parpol di Senayan terus melakukan konsolidasi untuk menentukan nama wakil presiden pengganti Gibran Rakabuming.\n\nPartai Keadilan Sejahtera menyebut, arahan Presiden Prabowo akan menjadi pertimbangan utama partai.\n\nNamun, PKS menyinggung perlunya sosok yang tangguh, kuat, inovatif dan berani sebagai pendamping presiden.\n\nPartai Golkar juga menyatakan akan mengikuti arahan Presiden Prabowo dalam memilih wapres pengganti Gibran.\n\nJika Prabowo dan Gerindra mendukung Sugio"
+   "content": "JAKARTA, KOMPASTV  Presiden Prabowo Subianto menyinggung kelompok LSP yang disebutnya tengah menggerakkan berbagai hal untuk mengganggu pemerintahannya.\n\nPrabowo menyebut dirinya tidak terlalu khawatir menghadapi berbagai gangguan yang muncul. Ia menegaskan pemerintah tetap bekerja selama dua setengah tahun terakhir dan telah mencapai sejumlah keberhasilan.\n\n\"Dan sekarang muncul bagaimana kelompoknya LSP itu ya menggerakkan ini, menggerakkan itu, menggerakkan ini,\" ujar Prabowo.\n\nPrabowo kemudia"
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "SINDIRAN PRESIDEN! Prabowo Singgung Profesor Banyak Gelar, Sumbangannya Enggak Ada Untuk Rakyat",
+   "link": "https://www.vidio.com/watch/9778530-sindiran-presiden-prabowo-singgung-profesor-banyak-gelar-sumbangannya-enggak-ada-untuk-rakyat",
+   "pubDate": "Mon, 30 Nov 2026 00:45:47 +0700",
+   "description": "JAKARTA, KOMPASTV  Presiden Prabowo Subianto melontarkan kritik keras kepada para profesor ekonomi yang dinilainya memiliki banyak gelar, tetapi tidak memberikan kontribusi yang berarti bagi rakyat dan bangsa.\n\n\"Saya tidak punya gelar sarjana ekonomi. Saya bukan PhD. Tapi saya paham ekonomi. Mungkin profesor-profesor ekonomi itu yang ratusan, yang puluhan, saya enggak jelas dia belajar ekonomi di mana,\" ujar Prabowo di HUT ke-62 Partai Golkar di SICC, Minggu (29/11/2026).\n\nPrabowo kemudian menye",
+   "fetched_at": "2026-11-29T18:56:20+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 500,
+   "content": "JAKARTA, KOMPASTV  Presiden Prabowo Subianto melontarkan kritik keras kepada para profesor ekonomi yang dinilainya memiliki banyak gelar, tetapi tidak memberikan kontribusi yang berarti bagi rakyat dan bangsa.\n\n\"Saya tidak punya gelar sarjana ekonomi. Saya bukan PhD. Tapi saya paham ekonomi. Mungkin profesor-profesor ekonomi itu yang ratusan, yang puluhan, saya enggak jelas dia belajar ekonomi di mana,\" ujar Prabowo di HUT ke-62 Partai Golkar di SICC, Minggu (29/11/2026).\n\nPrabowo kemudian menye"
   },
   {
    "source": "unas",
@@ -508,7 +538,7 @@
    "link": "https://www.unas.ac.id/berita/marsekal-tni-purn-dr-chappy-hakim-raih-gelar-doktor-ilmu-politik-unas-angkat-isu-kedaulatan-udara-indonesia/",
    "pubDate": "Wed, 25 Nov 2026 03:32:05 +0000",
    "description": "Jakarta (Humas UNAS) &#8211; Universitas Nasional (UNAS) kembali melahirkan doktor baru melalui Sidang Terbuka Senat Akademik Ujian Promosi Doktor Program",
-   "fetched_at": "2026-11-29T10:42:00+07:00",
+   "fetched_at": "2026-11-29T18:56:19+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -517,217 +547,217 @@
    "content": "Marsekal TNI (Purn.) Dr. Chappy Hakim Raih Gelar Doktor Ilmu Politik UNAS, Angkat Isu Kedaulatan Udara Indonesia\n\nJakarta (Humas UNAS) – Universitas Nasional (UNAS) kembali melahirkan doktor baru melalui Sidang Terbuka Senat Akademik Ujian Promosi Doktor Program Studi Ilmu Politik, Fakultas Ilmu Sosial dan Ilmu Politik (FISIP), di Ruang Seminar Lt. 3, Menara UNAS, Ragunan, Jakarta, Selasa (24/11/2026). Marsekal TNI (Purn.) Chappy Hakim berhasil mempertahankan disertasinya yang mengangkat persoalan strategis mengenai kedaulatan wilayah udara Indonesia dalam hubungan bilateral Indonesia dan Singapura.\n\nDisertasi berjudul “Kontestasi Politik di Balik Pendelegasian Wilayah Teritori NKRI kepada Pihak Asing: Studi Kasus Perjanjian RI-Singapura Tahun 2022” tersebut mengkaji dinamika kepentingan politik, persaingan pengaruh elite, serta proses pengambilan keputusan yang melatarbelakangi kesepakatan pengaturan Flight Information Region (FIR) antara Indonesia dan Singapura.\n\nSidang dipimpin oleh Prof. Dr. Yuddy Chrisnandi, S.H., S.E., M.M. selaku ketua sidang, dengan menghadirkan Prof. Dr. Makarim Wibisono, M.A. sebagai promotor dan Dr. Irma Indrayani Arief, S.I.P., M.Si. sebagai ko-promotor. Dewan penguji terdiri atas Prof. Dr. Maswadi Rauf, M.A. dan Assoc. Prof. Dr. TB. Massa Djafar, M.Si. sebagai penguji internal, serta Prof. Atip Latipulhayat, S.H., LL.M., Ph.D. sebagai penguji eksternal.\n\nDalam pemaparan disertasinya, Chappy Hakim mengungkapkan bahwa persoalan pengelolaan wilayah udara Indonesia telah menjadi perhatian pribadinya selama kurang lebih 50 tahun. Ketertarikan tersebut bermula dari pengalaman ketika bertugas sebagai kopilot pesawat Dakota C-47 Angkatan Udara pada 1974 dalam penerbangan dari Tanjung Pinang menuju Natuna.\n\nDalam penerbangan tersebut, meskipun pesawat berangkat dan akan mendarat di wilayah Indonesia, awak pesawat harus menunggu izin dari pengendali lalu lintas udara di Singapura. Pengalaman itu memperlihatkan adanya pengaturan FIR Singapura yang mencakup sebagian ruang udara di atas wilayah Indonesia.\n\nChappy Hakim menjelaskan pengalaman tersebut menjadi titik awal munculnya pertanyaan mengenai kewenangan pengelolaan ruang udara nasional, khususnya terkait keleluasaan TNI Angkatan Udara dalam menjalankan tugas pertahanan dan keamanan.\n\n“Pada tahun 1974, saya bertugas sebagai kopilot Dakota C-47 Angkatan Udara dalam sebuah penerbangan dari Tanjung Pinang menuju Natuna. Kami berangkat dari satu tempat dan akan mendarat di tempat lain yang juga berada di Indonesia. Namun, untuk melanjutkan penerbangan, kami diminta menunggu izin dari pengendali lalu lintas udara di Singapura,” ungkapnya.\n\nPengalaman tersebut terus menjadi perhatian Chappy Hakim hingga dibawa ke berbagai forum diskusi, ceramah, kuliah umum, serta menghasilkan sejumlah artikel dan buku. Penelitian akademik di Program Doktor Ilmu Politik UNAS kemudian menjadi ruang untuk mengkaji persoalan tersebut secara lebih sistematis, terutama mengenai sejarah pengaturan FIR, kepentingan politik yang terlibat, dan proses lahirnya perjanjian Indonesia-Singapura tahun 2022.\n\nMengungkap Kontestasi Kepentingan dalam Perjanjian Indonesia-Singapura\n\nDalam penelitiannya, Chappy Hakim menelusuri tiga persoalan utama, yaitu keterkaitan perundingan penyesuaian batas FIR dengan perjanjian kerja sama pertahanan dan ekstradisi, pengaruh kepentingan elite dan birokrasi terhadap posisi masing-masing negara, serta peran International Civil Aviation Organization (ICAO) dan otoritas teknis kedua negara dalam penyusunan pengaturan baru.\n\nPenelitian tersebut menggunakan sejumlah perspektif ilmu politik, di antaranya teori Power Elite dari C. Wright Mills, model pengambilan keputusan birokrasi Graham Allison, teori oligarki Jeffrey Winters, serta perspektif Richard Robinson dan Vedi R. Hadiz.\n\nTeori-teori tersebut digunakan untuk menjelaskan bagaimana kelompok elite memperoleh akses terhadap proses pengambilan keputusan, bagaimana kepentingan antarlembaga memengaruhi posisi pemerintah, serta bagaimana kekuatan sumber daya material dapat memengaruhi kebijakan negara.\n\nChappy Hakim menjelaskan bahwa persoalan FIR melibatkan berbagai institusi dengan kepentingan berbeda. Kementerian Perhubungan dan AirNav Indonesia memiliki perhatian terhadap keselamatan serta kesinambungan pelayanan navigasi penerbangan. Kementerian Pertahanan dan TNI berkepentingan terhadap pengawasan ruang udara dan koordinasi operasi pertahanan, sedangkan Kementerian Luar Negeri menempatkan persoalan tersebut dalam kerangka hubungan bilateral.\n\n“Konsep elite kekuasaan membantu saya menelusuri siapa yang memiliki akses untuk menentukan agenda dan memberi arah pada keputusan,” jelasnya dalam pemaparan mengenai penggunaan teori Power Elite.\n\nPerbedaan kepentingan tersebut menjadi salah satu aspek penting dalam penelitian. Chappy Hakim melihat bahwa keputusan strategis negara tidak selalu terbentuk melalui satu kepentingan yang seragam, melainkan melalui interaksi, persaingan kewenangan, dan kompromi di antara aktor-aktor yang terlibat.\n\nPerjanjian FIR 2022 dan Pendelegasian Pelayanan Navigasi Selama 25 Tahun\n\nSalah satu pembahasan utama dalam disertasi tersebut adalah kesepakatan Indonesia dan Singapura yang ditandatangani di Bintan pada 25 Januari 2022. Kesepakatan tersebut mengatur penyesuaian batas FIR Singapura sehingga sebagian ruang udara Indonesia yang sebelumnya berada dalam FIR Singapura dimasukkan ke dalam FIR Jakarta.\n\nPada saat yang sama, Indonesia mendelegasikan pelayanan navigasi penerbangan di kawasan yang sebelumnya berada dalam FIR Singapura kepada otoritas penerbangan Singapura, mulai dari permukaan laut hingga ketinggian Flight Level 370 atau sekitar 37.000 kaki. Pendelegasian tersebut berlaku selama 25 tahun dan dapat diperpanjang berdasarkan persetujuan kedua negara. Pengaturan baru mulai berlaku pada 21 Maret 2024.\n\nChappy Hakim menilai kesepakatan tersebut memperlihatkan adanya kompromi kepentingan antara kedua negara. Indonesia memperoleh penyesuaian batas FIR, sedangkan Singapura memperoleh kesinambungan pelayanan navigasi penerbangan di kawasan yang memiliki arti strategis bagi konektivitas penerbangan internasional.\n\nPerundingan FIR juga berkaitan dengan dua kesepakatan lainnya, yakni perjanjian ekstradisi dan Defense Cooperation Agreement (DCA). Keterkaitan ketiga perjanjian tersebut dikenal sebagai issue linkage, yaitu penggabungan sejumlah isu berbeda dalam satu rangkaian negosiasi untuk memperluas ruang kompromi dan memperoleh kepentingan masing-masing negara.\n\n“Indonesia memperjuangkan penyesuaian batas FIR agar mencakup bagian ruang udara nasional yang sebelumnya berada dalam pengelolaan otoritas penerbangan Singapura. Singapura memperjuangkan kesinambungan pelayanan bagi lalu lintas penerbangan di kawasan FIR Singapura,” paparnya.\n\nMenurut Chappy Hakim, perubahan batas FIR tidak secara otomatis menyelesaikan persoalan kedaulatan Indonesia atas wilayah udara. Ia menjelaskan bahwa kedaulatan negara di udara memiliki tiga prinsip utama, yakni penguasaan ruang udara (control of the air), pemanfaatan ruang udara (use of airspace), dan penegakan hukum (law enforcement).\n\n“Apabila hasil persetujuan dibaca dari peta saja, yang tampak adalah perubahan garis batas. Apabila dibaca dari ketentuan pelayanan, terlihat pula siapa yang memiliki kewenangan mengelola wilayah udara tersebut,” tegasnya.\n\nPenguji Eksternal Soroti Posisi Indonesia dalam Perjanjian FIR\n\nSesi pengujian berlangsung dengan sejumlah pertanyaan kritis dari dewan penguji. Prof. Atip Latipulhayat, S.H., LL.M., Ph.D. selaku penguji eksternal memberikan perhatian terhadap posisi Indonesia dalam keseluruhan paket perjanjian dengan Singapura, khususnya mengenai distribusi keuntungan dan kepentingan yang diperoleh kedua negara.\n\nIa mempertanyakan apakah Indonesia dapat dikatakan mengalami kekalahan dalam ketiga perjanjian yang mencakup FIR, ekstradisi, dan kerja sama pertahanan. Menurutnya, penelitian perlu menjelaskan secara lebih mendalam bagaimana kepentingan politik memengaruhi hasil negosiasi tersebut.\n\n“Setujukah Saudara Promovendus bahwa Indonesia dalam perjanjian ini kalah telak dari Singapura? Kalau melihat tiga perjanjian, seolah-olah tiga berbanding nol untuk kemenangan Singapura. Apakah Saudara setuju?” tanyanya.\n\nProf. Atip juga menyoroti aktor paling dominan dalam proses pengambilan keputusan. Ia mempertanyakan mengapa persoalan yang secara teknis berkaitan dengan pengelolaan ruang udara justru melibatkan aktor politik dan institusi yang lebih luas.\n\nPertanyaan berikutnya berkaitan dengan peluang Indonesia melakukan renegosiasi setelah terpilih sebagai anggota Dewan ICAO. Ia juga meminta penjelasan mengenai kesesuaian perjanjian FIR Indonesia-Singapura dengan ketentuan hukum penerbangan nasional.\n\nMenanggapi pertanyaan tersebut, Chappy Hakim menegaskan bahwa pendelegasian pelayanan navigasi penerbangan masih menyisakan persoalan mendasar terkait kedaulatan negara di udara. Ia mengacu pada Konvensi Chicago 1944 yang menegaskan prinsip kedaulatan penuh dan eksklusif suatu negara atas ruang udara di atas wilayahnya.\n\nIa juga mengangkat Pasal 458 Undang-Undang Nomor 1 Tahun 2009 tentang Penerbangan yang mengatur evaluasi dan pengambilalihan pelayanan navigasi penerbangan yang sebelumnya didelegasikan kepada pihak asing.\n\n“Pendelegasian wilayah udara teritorial Indonesia kepada pihak asing merupakan persoalan yang sangat menonjol dalam perjanjian tersebut. Dalam konteks hukum nasional, Pasal 458 Undang-Undang Nomor 1 Tahun 2009 tentang Penerbangan mengatur bahwa wilayah udara nasional yang didelegasikan kepada pihak asing harus dievaluasi dan diambil alih oleh Indonesia,” jelasnya.\n\nChappy Hakim juga menjelaskan bahwa pengelolaan wilayah udara tidak dapat hanya dipandang sebagai persoalan teknis keselamatan penerbangan internasional. Pengelolaan tersebut memiliki hubungan langsung dengan pertahanan dan keamanan nasional, terutama kemampuan negara dalam mengawasi serta merespons aktivitas di wilayah udaranya.\n\nTerkait peluang renegosiasi melalui keanggotaan Indonesia di Dewan ICAO, ia menilai posisi tersebut dapat menjadi kesempatan untuk memperjuangkan kepentingan nasional. Meski demikian, pengambilalihan pengelolaan wilayah udara tetap membutuhkan kesiapan institusi dan kemauan politik pemerintah.\n\nPenguji Internal Pertanyakan Kepentingan Elite di Balik Negosiasi\n\nPenguji internal Prof. Dr. Maswadi Rauf, M.A. memperdalam pembahasan dari perspektif ilmu politik. Ia menyoroti perbedaan kondisi FIR sebelum dan sesudah perjanjian 2022 serta meminta penjelasan mengenai aktor dan kelompok kepentingan yang memengaruhi proses pengambilan keputusan.\n\nMenurutnya, perubahan batas FIR tidak otomatis berarti Indonesia telah memperoleh kembali kedaulatan secara penuh. Analisis perlu memperlihatkan bagaimana kepentingan elite dan birokrasi bekerja hingga menghasilkan keputusan yang mempertahankan pendelegasian pelayanan navigasi penerbangan kepada Singapura selama 25 tahun.\n\nProf. Maswadi juga memberikan perhatian terhadap penggunaan teori dalam disertasi, khususnya bagaimana teori elite kekuasaan dan oligarki digunakan untuk menjelaskan hubungan antara kepentingan politik dan kebijakan negara.\n\nMenjawab pertanyaan tersebut, Chappy Hakim menjelaskan bahwa kontestasi kepentingan terjadi di dalam negeri maupun dalam hubungan bilateral Indonesia-Singapura. Di tingkat domestik, sejumlah institusi memiliki kewenangan dan kepentingan berbeda dalam pengelolaan wilayah udara. Kondisi tersebut membutuhkan koordinasi agar kepentingan pertahanan, diplomasi, dan pelayanan navigasi penerbangan dapat berjalan secara selaras.\n\nSementara itu, dalam hubungan bilateral, masing-masing negara berupaya mempertahankan kepentingan strategisnya melalui negosiasi. Indonesia memperjuangkan penyesuaian batas FIR dan kepentingan dalam perjanjian ekstradisi, sedangkan Singapura berkepentingan mempertahankan kesinambungan pelayanan navigasi penerbangan dan kerja sama pertahanan.\n\nPenguji internal lainnya, Assoc. Prof. Dr. TB. Massa Djafar, M.Si. turut menyoroti pentingnya identifikasi aktor dan kelompok kepentingan dalam memperkuat argumentasi penelitian. Ia juga mempertanyakan peluang penguatan kedaulatan udara Indonesia di bawah pemerintahan saat ini, terutama melalui komitmen kepemimpinan dan pembenahan koordinasi antarlembaga.\n\nMenanggapi hal tersebut, Chappy Hakim menegaskan bahwa pendekatan ilmu politik memberikan ruang untuk memahami proses terbentuknya suatu kebijakan melalui interaksi elite, kepentingan birokrasi, dan pengaruh eksternal.\n\nIa juga menekankan pentingnya kapasitas kepemimpinan dalam mengarahkan kebijakan nasional. Menurutnya, penguatan kedaulatan udara tidak cukup hanya melalui regulasi, tetapi juga membutuhkan kemampuan pemerintah dalam menyatukan kepentingan berbagai institusi.\n\nPromotor Pertanyakan Kapasitas Indonesia dalam Mengelola Wilayah Udara\n\nPromotor Prof. Dr. Makarim Wibisono, M.A. turut memberikan pertanyaan mengenai perkembangan kapasitas Indonesia dalam mengelola wilayah udara nasional. Ia menyoroti alasan historis yang dahulu menjadi dasar pendelegasian pelayanan navigasi penerbangan kepada Singapura, terutama keterbatasan kemampuan teknis Indonesia pada masa awal kemerdekaan.\n\nProf. Makarim mempertanyakan apakah keterbatasan tersebut masih relevan mengingat perkembangan kapasitas penerbangan Indonesia saat ini. Ia juga menyoroti jangka waktu pendelegasian selama 25 tahun yang dinilai perlu dikaji dari perspektif kepentingan nasional.\n\nMenanggapi pertanyaan tersebut, Chappy Hakim menyatakan bahwa Indonesia telah mengalami perkembangan kapasitas yang signifikan. Ia merujuk pada hasil audit ICAO melalui Universal Safety Oversight Audit Programme (USOAP) yang menunjukkan perkembangan kemampuan pengawasan keselamatan penerbangan Indonesia.\n\nMenurutnya, perkembangan tersebut menunjukkan bahwa Indonesia memiliki kapasitas yang lebih baik dibandingkan ketika pengaturan FIR pertama kali diterapkan. Ia juga mencontohkan pengalaman Indonesia dalam mengelola FIR Jakarta dan FIR Ujung Pandang sebagai bagian dari kemampuan nasional.\n\n“Kalau bicara tentang kapasitas, kita sudah membuktikan melalui audit ICAO. Jadi, persoalannya bukan semata-mata kemampuan, tetapi bagaimana kemauan kita sendiri untuk mengambil alih pengelolaan tersebut,” ungkap Chappy Hakim.\n\nIa turut menyoroti aspek ekonomi dari pelayanan navigasi penerbangan. Menurutnya, pengelolaan FIR memiliki nilai ekonomi karena berkaitan dengan biaya pelayanan navigasi dan arus penerbangan internasional. Keterbatasan pembiayaan tidak semestinya menjadi alasan utama bagi Indonesia untuk tidak mengambil alih pengelolaan tersebut.\n\nSalah satu alternatif yang disampaikan adalah membuka peluang investasi melalui mekanisme tender kepada perusahaan yang memiliki kemampuan menyediakan pelayanan navigasi penerbangan.\n\nChappy Hakim juga menilai bahwa pengelolaan ruang udara memiliki dimensi pertahanan yang perlu diperhitungkan. Ia menghubungkan kepentingan Singapura dalam mempertahankan pelayanan navigasi penerbangan dengan kepentingan konektivitas dan kesiapan pertahanan negara tersebut.\n\nKontribusi Teoretis: Ilmu Politik sebagai Instrumen Menjaga Kedaulatan Negara\n\nKo-promotor Dr. Irma Indrayani Arief, S.I.P., M.Si. meminta Chappy Hakim menjelaskan kontribusi teoretis penelitian bagi ilmu politik serta langkah konkret yang diperlukan untuk mewujudkan pengambilalihan pengelolaan wilayah udara Indonesia.\n\nPertanyaan tersebut menjadi bagian penting dalam mengukur kontribusi penelitian, terutama karena persoalan FIR selama ini lebih sering dibahas melalui perspektif hukum dan teknis penerbangan.\n\nMenjawab pertanyaan tersebut, Chappy Hakim menjelaskan bahwa penelitian ini berupaya memperluas penerapan teori-teori ilmu politik untuk memahami dan mempertahankan martabat bangsa melalui perspektif kedaulatan negara.\n\n“Kontribusi bagi ilmu politik adalah saya membuka cakrawala bahwa teori-teori politik dapat digunakan untuk turut serta mempertahankan martabat bangsa dalam perspektif kedaulatan negara, dalam hal ini kedaulatan negara di udara,” ujarnya.\n\nIa menambahkan bahwa teori-teori politik dapat membantu para akademisi dan ilmuwan mengidentifikasi aktor, memahami kepentingan, serta menyusun rekomendasi bagi para pengambil kebijakan.\n\nMenurutnya, persoalan FIR tidak cukup dipahami hanya melalui pendekatan hukum. Perspektif ilmu politik memberikan ruang untuk mengkaji bagaimana kekuasaan, kepentingan elite, dan proses pengambilan keputusan memengaruhi kebijakan strategis negara.\n\nSebelum menutup sesi pengujian, Ketua Sidang Prof. Dr. Yuddy Chrisnandi, S.H., S.E., M.M. memberikan catatan akademik terhadap pengembangan teori dalam disertasi. Ia menyampaikan bahwa penelitian tersebut masih memiliki peluang untuk diperkuat melalui tambahan perspektif teoretis.\n\nDua teori yang disarankan sebagai referensi tambahan adalah Two-Level Game dari Robert Putnam dan Neoclassical Realism dari Gideon Rose. Kedua perspektif tersebut dinilai dapat memperkaya analisis mengenai hubungan antara dinamika politik domestik dan proses negosiasi internasional.\n\n“Dari ketiga teori yang disampaikan promovendus, sebenarnya masih ada beberapa teori lain yang dapat digunakan untuk membahas variabel penelitian. Saya ingin memberikan dua masukan teori sebagai tambahan referensi, yaitu Two-Level Game dari Robert Putnam dan Neoclassical Realism dari Gideon Rose,” jelasnya.\n\nMasukan tersebut menjadi bagian dari pengayaan akademik terhadap penelitian, khususnya dalam menjelaskan bagaimana kepentingan internal suatu negara memengaruhi posisi dan keputusan dalam hubungan bilateral.\n\nSetelah seluruh rangkaian tanya jawab dan penyampaian masukan dari dewan penguji selesai, sidang terbuka dilanjutkan dengan sidang tertutup untuk menentukan hasil penilaian akademik.\n\nBerdasarkan keputusan tim penguji, Chappy Hakim dinyatakan lulus dan resmi diangkat sebagai Doktor dalam bidang Ilmu Politik Universitas Nasional dengan predikat Cum Laude.\n\nKetua sidang menyampaikan bahwa pencapaian tersebut didasarkan pada beberapa pertimbangan, yaitu masa studi yang diselesaikan kurang dari tiga tahun, catatan akademik yang sangat baik, serta aktivitas akademik yang aktif dalam memberikan kontribusi pemikiran selama proses penelitian.\n\n“Pertama, studinya di bawah tiga tahun dan sebelum waktunya habis beliau sudah menyelesaikan studinya. Kedua, catatan akademiknya sangat baik. Ketiga, aktivitas akademiknya selama riset dan menjelang penelitian sangat aktif memberikan kontribusi pemikiran,” ungkap Ketua Sidang saat mengumumkan hasil penilaian.\n\nProsesi pengukuhan dilakukan oleh promotor Prof. Dr. Makarim Wibisono, M.A. yang secara resmi melantik Chappy Hakim sebagai doktor dalam bidang Ilmu Politik sesuai keputusan sidang akademik Universitas Nasional.\n\nPromotor Apresiasi Ketekunan dan Produktivitas Akademik Chappy Hakim\n\nDalam sambutannya, Prof. Dr. Makarim Wibisono, M.A. menyampaikan apresiasi atas semangat dan komitmen Chappy Hakim dalam menyelesaikan pendidikan doktoral. Ia mengungkapkan telah mengenal Chappy Hakim sejak sekitar 20 tahun lalu, termasuk ketika keduanya pernah terlibat dalam pembahasan konsultasi bilateral Indonesia-Singapura pada 2001.\n\nProf. Makarim menilai Chappy Hakim menunjukkan kedisiplinan, produktivitas, dan ketekunan selama proses penyusunan disertasi. Ia juga mengapresiasi kemampuan promovendus dalam menerima masukan dan melakukan perbaikan terhadap naskah penelitian.\n\n“Beliau sangat produktif dan cepat sekali dalam menyusun draf baru proposal disertasi. Saya melihat semangat dan komitmen penuh untuk menyelesaikan pendidikan S3-nya, sementara FIR terus menjadi pusat perhatian beliau,” tuturnya.\n\nProf. Makarim turut menyoroti produktivitas intelektual Chappy Hakim yang telah menghasilkan lebih dari 50 judul buku, di samping berbagai aktivitas akademik melalui Pusat Studi Air Power Indonesia.\n\nIa menjelaskan bahwa penelitian disertasi tersebut memiliki karakteristik menarik karena mengkaji persoalan FIR bukan semata-mata dari perspektif hukum dan pertahanan, melainkan melalui proses pengambilan keputusan yang melibatkan tarik-menarik kepentingan elite, sektor, lembaga, dan pengaruh eksternal.\n\n“Masalah FIR di Program Doktor Ilmu Politik dijelaskan tidak melihat masalahnya dari segi hukum dan aspek pertahanannya semata, tetapi perhatian utamanya adalah pada aspek pengambilan keputusan atau decision-making process,” jelas Prof. Makarim.\n\nIa juga mengapresiasi upaya Chappy Hakim dalam mengumpulkan data empiris melalui wawancara dengan berbagai narasumber, termasuk mantan anggota TNI Angkatan Udara, perwira di Kementerian Pertahanan, serta pegawai di Kementerian Luar Negeri.\n\nMenurutnya, ketekunan tersebut menjadi bagian penting dalam menghasilkan penelitian yang terstruktur dan memiliki dasar empiris. Ia berharap hasil penelitian tersebut dapat terus dikembangkan untuk memberikan kontribusi konstruktif bagi bangsa dan negara.\n\nChappy Hakim: Penelitian Ini Membuka Ruang Diskusi Baru tentang Kedaulatan Udara\n\nDalam penyampaian kesan dan pesan, Dr. Chappy Hakim menyampaikan rasa terima kasih kepada Universitas Nasional, jajaran dosen, promotor, ko-promotor, tim penguji, keluarga, serta para sahabat dan senior yang telah memberikan dukungan selama proses pendidikan doktoral.\n\nIa secara khusus mengapresiasi lingkungan akademik FISIP UNAS yang telah membantunya mengembangkan perspektif baru dalam memahami persoalan kedaulatan udara. Menurutnya, pendidikan doktoral memberikan kesempatan untuk melihat persoalan yang selama ini banyak dikaji melalui pendekatan hukum dari sudut pandang ilmu politik.\n\n“Saya perlu secara khusus menyampaikan terima kasih kepada seluruh dosen dan tenaga pengajar di UNAS yang telah mengubah pola pikir saya dari pergumulan persoalan kedaulatan negara di udara dalam kerangka hukum, kemudian membuka perspektif untuk mendalaminya melalui bidang ilmu politik,” ungkapnya.\n\nChappy Hakim mengungkapkan bahwa persoalan kedaulatan wilayah udara telah menjadi perhatian selama kurang lebih 50 tahun. Berbagai tulisan, artikel, buku, dan forum diskusi menjadi bagian dari upayanya mengangkat persoalan tersebut ke ruang publik sebelum akhirnya dikembangkan menjadi penelitian akademik.\n\n“Selama kurang lebih 50 tahun sejak saya mengetahui bahwa wilayah udara kedaulatan kita tidak berada di tangan kita, saya mengerjakan persoalan ini di ruang terbuka dan menghasilkan banyak tulisan, artikel, serta buku. Kemudian, dalam tiga tahun terakhir, saya bisa membawanya ke lapangan akademik yang menghasilkan disertasi,” tuturnya.\n\nIa berharap penelitian tersebut dapat membuka ruang diskusi baru mengenai sejauh mana negara mampu mempertahankan martabat dan kedaulatannya, terutama dalam pengelolaan wilayah udara nasional.\n\nMURI Anugerahkan Rekor bagi Purnawirawan Kepala Staf Angkatan Udara Pertama yang Meraih Doktor Ilmu Politik\n\nRangkaian kegiatan promosi doktor tersebut juga menjadi momentum istimewa dengan pemberian penghargaan dari Museum Rekor Dunia Indonesia (MURI) kepada Dr. Chappy Hakim.\n\nDalam sambutannya, Direktur Marketing Museum Rekor-Dunia Indonesia (MURI) Awan Rahargo menyampaikan bahwa penghargaan diberikan kepada Marsekal TNI Purnawirawan Dr. Chappy Hakim sebagai purnawirawan Kepala Staf Angkatan Udara pertama di Indonesia yang meraih gelar doktor Ilmu Politik. Penghargaan tersebut diberikan setelah melalui proses verifikasi oleh MURI.\n\nAwan menyampaikan bahwa pencapaian tersebut merupakan prestasi yang tidak hanya bernilai personal, tetapi juga memberikan inspirasi bagi masyarakat luas. Perjalanan Chappy Hakim dinilai memperlihatkan bahwa pengabdian kepada bangsa dapat terus dilanjutkan melalui pengembangan ilmu pengetahuan setelah masa tugas militer berakhir.\n\n“Beliau tidak memilih untuk berhenti setelah purna tugas. Beliau memilih untuk kembali ke ruang kuliah, kembali menjadi mahasiswa, kembali meneliti, dan kembali mempertahankan sebuah disertasi yang sangat berat,” ungkap Awan.\n\nIa menambahkan bahwa pencapaian tersebut memperlihatkan perpaduan antara jiwa prajurit dan akademisi dalam satu tujuan, yakni menjaga kedaulatan Negara Kesatuan Republik Indonesia.\n\n“Belajar tidak mengenal pangkat, tidak mengenal usia, dan tidak mengenal kata purna,” tegasnya.\n\nKeberhasilan Chappy Hakim menjadi doktor ke-48 yang dihasilkan Program Doktor Ilmu Politik UNAS menjadi tambahan capaian akademik yang membanggakan bagi universitas. Penyelenggaraan sidang terbuka ini tidak hanya menjadi penanda keberhasilan akademik seorang purnawirawan perwira tinggi TNI Angkatan Udara, tetapi juga memperkuat peran perguruan tinggi sebagai ruang pengembangan pemikiran kritis terhadap persoalan strategis bangsa.\n\nMelalui penelitian tersebut, isu kedaulatan wilayah udara Indonesia diharapkan terus menjadi perhatian dalam kajian akademik, perumusan kebijakan, serta upaya memperkuat kepentingan nasional di tingkat internasional. (*Dimas Wijaksono)\n\nJakarta (Humas UNAS) – Padang lamun bukan sekadar hamparan tumbuhan di dasar laut. Ekosistem ini menjadi tempat hidup berbagai biota,\n\nðŸŽ“✨ HAI SOBAT BEASISWA UNAS, ADA INFO BEASISWA S2 ! Kesempatan melanjutkan pendidikan ke jenjang magister kini terbuka melalui Beasiswa\n\nTelp: (021) 7806700Faks: (021) 7802718Email: info@unas.ac.id"
   },
   {
-   "source": "timesindonesia",
+   "source": "antarafoto",
    "getter": "auto",
-   "title": "Seven Beaches Festival Probolinggo: Apa Itu dan Tujuh Destinasinya?",
-   "link": "https://timesindonesia.co.id/times-x/620011/seven-beaches-festival-probolinggo-apa-itu-dan-tujuh-destinasinya",
-   "pubDate": "Sun, 29 Nov 2026 16:51:00 +0000",
-   "description": "Seven Beaches Festival Probolinggo menghubungkan tujuh destinasi pesisir. Kenali lokasi, kegiatan edisi 2026, dan tujuan pengembangan wisata masyarakat.",
-   "fetched_at": "2026-11-29T10:41:54+07:00",
+   "title": "Presiden Prabowo Subianto hadiri HUT Ke-62 Partai Golkar",
+   "link": "https://www.antarafoto.com/id/view/2917691/presiden-prabowo-subianto-hadiri-hut-ke-62-partai-golkar",
+   "pubDate": "Mon, 30 Nov 2026 01:55:02 +0700",
+   "description": "Presiden Prabowo Subianto (ketiga kanan) didampingi Ketua Umum Partai Golkar Bahlil Lahadalia (kedua kanan), Ketua DPR Puan Maharani (ketiga kiri) dan Wakil Ketua DPR Sari Yuliati (kedua kiri) tiba dalam perayaan Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengap",
+   "fetched_at": "2026-11-29T18:56:16+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 9865,
-   "content": "Seven Beaches Festival 2026 adalah rangkaian kegiatan wisata bahari yang menghubungkan tujuh destinasi pesisir Kabupaten Probolinggo , Jawa Timur, selama tujuh hari. Jadwal utama edisi 2026 berlangsung 7–15 November dengan pusat kegiatan di Pantai Bentar , Kecamatan Gending. Festival ini mempertemukan promosi destinasi dengan kegiatan budaya, olahraga, dan usaha masyarakat. [1] [6]\n\nDaftar Isi Artikel\n\nRingkasan Eksekutif (TL;DR)\n\nApa itu Seven Beaches Festival?\n\nApa yang ditawarkan dan mengapa digelar?\n\nBagaimana manfaatnya dapat berkelanjutan?\n\nPertanyaan Umum\n\nApa maknanya bagi Kabupaten Probolinggo?\n\nSumber dan Referensi\n\nRingkasan Eksekutif\n\nSeven Beaches Festival 2026 memiliki jadwal utama 7–15 November; pembukaannya berlangsung di Pantai Bentar pada 7 November. [1] [2]\n\nTujuh destinasinya ialah Bentar, Bahak, Gili Ketapang , Klasik, Duta, Greenting/Greenthing, dan Bohay. [1] [5]\n\nKegiatan yang diberitakan mencakup pertunjukan tari, kuliner, permainan tradisional, dan pertandingan pencak silat. [1] [3] [4]\n\nPemkab berkolaborasi dengan perusahaan dan masyarakat; manfaat ekonominya menjadi tujuan yang perlu dievaluasi. [2] [6]\n\nApa itu Seven Beaches Festival Probolinggo ?\n\nFestival ini menjadi wadah bersama untuk memperkenalkan destinasi pesisir beserta kegiatan masyarakatnya. Tema edisi 2026 ialah “Probolinggo Paradise: Harmoni dan Pesona Wisata Bahari”. [1]\n\nSiapa yang menyelenggarakan dan mendukungnya?\n\nPemerintah Kabupaten Probolinggo menggerakkan festival dengan dukungan perusahaan dan pemangku kepentingan setempat. Laporan Kodim menyebut fasilitasi dinas yang menangani kepemudaan, olahraga, dan pariwisata; SIG menyatakan berkolaborasi dengan Pemkab. [1] [6]\n\nDalam pembukaan, Bupati Probolinggo Mohammad Haris menyampaikan harapan agar kunjungan wisata membuka peluang bagi UMKM, kuliner, perdagangan, dan penginapan. Pernyataan tersebut menjelaskan tujuan penyelenggaraan. [2]\n\nPantai dan destinasi mana saja yang dilibatkan?\n\nDaftarnya mencakup tujuh destinasi dalam empat kecamatan. Sebaran berikut dicocokkan dengan liputan persiapan serta informasi lokasi pada portal resmi daerah. [5] [7] [8] [9] [10] [11]\n\nTujuh destinasi Seven Beaches Festival 2026\n\nDestinasi\n\nKecamatan\n\nPantai Bahak\n\nTongas\n\nGili Ketapang\n\nSumberasih\n\nPantai Bentar\n\nGending\n\nPantai Klasik\n\nGending\n\nPantai Duta\n\nPaiton\n\nPantai Greenting /Greenthing\n\nPaiton\n\nPantai Bohay\n\nPaiton\n\nGili Ketapang merupakan destinasi pulau, sedangkan lokasi lainnya berada di pesisir daratan. Portal wisata resmi menempatkan Gili Ketapang di Kecamatan Sumberasih dan mencantumkan layanan kapal dalam informasi paketnya. [7]\n\nPenulisan Greenting dan Greenthing muncul pada sumber yang berbeda. Dalam konteks festival ini, keduanya merujuk destinasi di wilayah Paiton; liputan pencak silat TIMES Indonesia menyebut Desa Randutatah. [4] [11]\n\nApa yang ditawarkan dan mengapa festival ini digelar?\n\nRangkaian kegiatannya menggabungkan pertunjukan seni, olahraga, kuliner, dan pengenalan lingkungan pesisir. Variasi itu memberi ruang bagi karakter masing-masing destinasi. [1] [3] [4]\n\nKegiatan apa yang sudah diberitakan?\n\nLiputan TIMES dan keterangan SIG mencatat beberapa contoh kegiatan berikut. Angka peserta pada satu kegiatan tidak menunjukkan jumlah keseluruhan pengunjung festival.\n\nKegiatan yang tercatat dalam sumber\n\nLokasi\n\nKegiatan dan keterangan\n\nPantai Bentar\n\nPembukaan dengan tarian kolosal; TIMES melaporkan 1.000 penari. [3]\n\nPantai Bahak\n\nGobak sodor, festival olahan hasil laut, dan kegiatan mewarnai bertema mangrove menurut SIG. [1]\n\nPantai Greenting\n\nPencak silat yang diikuti 158 atlet dari 26 perguruan menurut TIMES. [4]\n\nBagaimana urutan persiapan dan pelaksanaannya?\n\nPersiapan telah diberitakan sejak September, kemudian pembukaan berlangsung pada awal November. Tanggal terbit liputan berikut dibedakan dari tanggal kejadian yang dikonfirmasi.\n\n16 September 2026: TVRI memberitakan persiapan festival dan sebaran tujuh destinasi. [5]\n\n7 November 2026: pembukaan berlangsung di Pantai Bentar, menurut laporan ANTARA yang terbit 8 November. [2]\n\n15 November 2026: TIMES menerbitkan liputan kejuaraan silat di Pantai Greenting. Tanggal ini juga merupakan batas jadwal utama festival yang diumumkan. [1] [4]\n\nApa tujuan menghubungkan tujuh destinasi?\n\nTujuannya memperluas pengenalan wisata pesisir dan peluang kegiatan ekonomi masyarakat. TVRI mengutip penjelasan bahwa tiap pantai memiliki karakter serta tantangan berbeda yang dapat menjadi kekuatan bersama. [5]\n\nDalam pembacaan TIMES X, pengunjung dapat memperoleh alasan untuk mengenal beberapa lokasi melalui pengalaman yang berbeda. Peluang kunjungan lanjutan tersebut membutuhkan informasi destinasi yang jelas, akses yang dapat digunakan, serta pelayanan yang konsisten.\n\nBagaimana festival dapat memberi manfaat berkelanjutan?\n\nAnalisis TIMES X: manfaat berkelanjutan memerlukan hubungan antara promosi, layanan destinasi, dan kesempatan usaha warga. Uraian berikut merupakan rekomendasi editorial untuk menilai serta mengembangkan pelaksanaan.\n\nBagaimana peluang bagi UMKM diperkuat?\n\nPeluang dapat diperkuat melalui informasi partisipasi yang terbuka, penempatan usaha yang terencana, dan pendampingan sesuai kebutuhan. Pelaku usaha perlu memahami syarat keikutsertaan serta dukungan yang tersedia.\n\nSebagai ilustrasi, peserta kuliner dapat memperoleh informasi mengenai lokasi berdagang, fasilitas, dan pengelolaan sampah. Setelah acara, pengelola dapat menghimpun pengalaman mereka mengenai penjualan dan kendala layanan. Contoh tersebut menjelaskan rancangan tindak lanjut, bukan laporan program yang sudah dijalankan.\n\nBagaimana kemitraan perusahaan ditindaklanjuti?\n\nKemitraan dapat diterjemahkan menjadi tanggung jawab dan hasil kerja yang jelas. SIG menyebut perannya sebagai bapak asuh Pantai Bahak; bentuk tindak lanjutnya dapat diperiksa melalui catatan dukungan dan perkembangan destinasi. [1]\n\nPengelola dan mitra dapat menyepakati prioritas, penanggung jawab, jadwal pemeliharaan, serta cara melaporkan kemajuan. Kebutuhan warga dan pengunjung perlu menjadi masukan agar dukungan sesuai persoalan setempat.\n\nApa ukuran keberhasilan yang dapat diperiksa?\n\nUkuran yang berguna meliputi kunjungan, pengalaman pelaku usaha, mutu layanan, dan kondisi lingkungan. Setiap angka perlu memiliki periode pencatatan serta definisi yang jelas.\n\nEvaluasi TIMES X\n\nBidang\n\nHal yang diperiksa\n\nKunjungan\n\nCatatan per lokasi, periode, dan kunjungan ulang.\n\nUsaha warga\n\nTransaksi atau omzet peserta dengan pembanding yang sesuai.\n\nLayanan\n\nInformasi, akses, fasilitas, dan pengalaman pengunjung.\n\nLingkungan\n\nPengelolaan sampah serta pemeliharaan kawasan setelah kegiatan.\n\nHitungan kunjungan perlu dibedakan dari wisatawan unik: seseorang dapat tercatat di lebih dari satu lokasi. Pencatatan omzet juga perlu menjelaskan jenis usaha dan pembanding hari biasa. Langkah ini membantu pembaca memahami skala perubahan serta keterbatasan datanya.\n\nBahan yang diperiksa belum menyediakan evaluasi menyeluruh untuk menetapkan besarnya dampak ekonomi festival. Laporan lanjutan dapat menggabungkan data pengelola, pengalaman peserta usaha, dan masukan warga. Dengan demikian, keberlanjutan dapat dinilai melalui perubahan yang dapat ditelusuri.\n\nApa yang perlu diketahui pembaca?\n\nPokok informasinya mencakup pengertian festival, wilayah penyelenggaraan, jadwal, biaya yang perlu dikonfirmasi, dan cara membaca dampaknya.\n\nApa arti Seven Beaches Festival secara sederhana?\n\nSeven Beaches Festival merupakan rangkaian kegiatan promosi wisata di tujuh destinasi pesisir Kabupaten Probolinggo. Edisi 2026 menghubungkan kegiatan budaya, olahraga, kuliner, dan pengenalan potensi setempat. [1] [4]\n\nApakah lokasinya di Kabupaten atau Kota Probolinggo?\n\nDestinasi yang dibahas berada di Kabupaten Probolinggo, Jawa Timur. Pusat kegiatannya di Pantai Bentar, Kecamatan Gending; tabel artikel menunjukkan kecamatan masing-masing destinasi. [5] [6]\n\nApakah festivalnya masih berlangsung sekarang?\n\nPada pemeriksaan 29 November 2026, jadwal utama 7–15 November sudah berlalu. Informasi kegiatan susulan atau edisi berikutnya perlu dikonfirmasi kepada penyelenggara; artikel ini tidak menetapkan jadwal baru. [1]\n\nApakah semua kegiatan dan tiket pantainya gratis?\n\nBahan yang diperiksa tidak memberikan panduan tarif festival yang seragam untuk seluruh lokasi. Konfirmasikan biaya masuk, parkir, kegiatan khusus, serta penyeberangan bila diperlukan kepada pengelola destinasi.\n\nApakah dampak ekonominya sudah dapat disimpulkan?\n\nPemberitaan memuat harapan agar festival menggerakkan UMKM dan usaha masyarakat. Kesimpulan tentang besarnya dampak memerlukan data kunjungan, transaksi, dan pembanding yang memadai. [2]\n\nApa makna Seven Beaches Festival bagi Kabupaten Probolinggo?\n\nFestival ini mempertemukan kekayaan pesisir dengan seni, olahraga, kuliner, dan kegiatan masyarakat. Nilainya dapat berkembang melalui pengelolaan destinasi yang konsisten serta kesempatan usaha yang dapat diakses warga. Evaluasi terbuka membantu menjaga arah pengembangan agar promosi berlanjut menjadi pengalaman wisata yang baik dan manfaat yang dapat diperiksa.\n\nApa sumber dan referensi artikel ini?\n\nBasis artikel ialah liputan TIMES, TVRI, ANTARA, keterangan resmi SIG dan Kodim, serta portal daerah untuk lokasi. Pemeriksaan dilakukan 29 November 2026. Sumber penyelenggara dan mitra digunakan untuk menjelaskan peran serta kegiatan; bahan ini belum merupakan evaluasi dampak independen.\n\nSIG: konsep festival dan dukungan Pantai Bahak\n\nANTARA: pembukaan dan tujuan penyelenggaraan\n\nTIMES Indonesia: pertunjukan pembukaan\n\nTIMES Indonesia: kejuaraan pencak silat\n\nTVRI: persiapan dan sebaran destinasi\n\nKodim 0820/Probolinggo: laporan pembukaan\n\nPortal wisata resmi: Gili Ketapang\n\nPortal wisata resmi: Pantai Bahak\n\nPortal wisata resmi: Pantai Duta\n\nPortal wisata resmi: Bohay\n\nKecamatan Paiton: informasi geografis"
+   "content_chars": 618,
+   "content": "Presiden Prabowo Subianto (ketiga kanan) didampingi Ketua Umum Partai Golkar Bahlil Lahadalia (kedua kanan), Ketua DPR Puan Maharani (ketiga kiri) dan Wakil Ketua DPR Sari Yuliati (kedua kiri) tiba dalam perayaan Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj."
+  },
+  {
+   "source": "antarafoto",
+   "getter": "auto",
+   "title": "Presiden Prabowo Subianto hadiri HUT Ke-62 Partai Golkar",
+   "link": "https://www.antarafoto.com/id/view/2917687/presiden-prabowo-subianto-hadiri-hut-ke-62-partai-golkar",
+   "pubDate": "Mon, 30 Nov 2026 01:55:02 +0700",
+   "description": "Presiden Prabowo Subianto menyampaikan pidato dalam Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj.",
+   "fetched_at": "2026-11-29T18:56:16+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 457,
+   "content": "Presiden Prabowo Subianto menyampaikan pidato dalam Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj."
+  },
+  {
+   "source": "antarafoto",
+   "getter": "auto",
+   "title": "Presiden Prabowo Subianto hadiri HUT Ke-62 Partai Golkar",
+   "link": "https://www.antarafoto.com/id/view/2917683/presiden-prabowo-subianto-hadiri-hut-ke-62-partai-golkar",
+   "pubDate": "Mon, 30 Nov 2026 01:55:02 +0700",
+   "description": "Presiden Prabowo Subianto menyampaikan pidato dalam Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj.",
+   "fetched_at": "2026-11-29T18:56:16+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 457,
+   "content": "Presiden Prabowo Subianto menyampaikan pidato dalam Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj."
+  },
+  {
+   "source": "antarafoto",
+   "getter": "auto",
+   "title": "Presiden Prabowo Subianto hadiri HUT Ke-62 Partai Golkar",
+   "link": "https://www.antarafoto.com/id/view/2917679/presiden-prabowo-subianto-hadiri-hut-ke-62-partai-golkar",
+   "pubDate": "Mon, 30 Nov 2026 01:55:02 +0700",
+   "description": "Presiden Prabowo Subianto menyampaikan pidato dalam Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj.",
+   "fetched_at": "2026-11-29T18:56:16+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 457,
+   "content": "Presiden Prabowo Subianto menyampaikan pidato dalam Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj."
+  },
+  {
+   "source": "antarafoto",
+   "getter": "auto",
+   "title": "Presiden Prabowo Subianto hadiri HUT Ke-62 Partai Golkar",
+   "link": "https://www.antarafoto.com/id/view/2917675/presiden-prabowo-subianto-hadiri-hut-ke-62-partai-golkar",
+   "pubDate": "Mon, 30 Nov 2026 01:55:02 +0700",
+   "description": "Presiden Prabowo Subianto menyampaikan pidato dalam Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj.",
+   "fetched_at": "2026-11-29T18:56:16+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 457,
+   "content": "Presiden Prabowo Subianto menyampaikan pidato dalam Hari Ulang Tahun (HUT) Ke-62 Partai Golongan Karya (Golkar) di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026). Dalam kesempatan tersebut Presiden Prabowo menyampaikan ucapan selamat atas peringatan HUT Ke-62 Partai Golkar sekaligus mengapresiasi perjalanan panjang partai tersebut dalam pengabdian kepada bangsa dan negara. ANTARA FOTO/Arif Firmansyah/wsj."
   },
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "Pemprov Jateng Kerahkan BPBD hingga Dinkes Tangani Longsor Banjarnegara",
-   "link": "https://timesindonesia.co.id/peristiwa-daerah/620010/pemprov-jateng-kerahkan-bpbd-hingga-dinkes-tangani-longsor-banjarnegara",
-   "pubDate": "Sun, 29 Nov 2026 16:34:00 +0000",
-   "description": "Dua warga masih dicari dalam operasi SAR longsor Banjarnegara. Pemprov Jawa Tengah mengerahkan tim gabungan dan menyalurkan bantuan bagi warga terdampak.",
-   "fetched_at": "2026-11-29T10:41:54+07:00",
+   "title": "Program Purple Jakarta Digelar 22–30 Desember 2026, Sambut Konser Tiga Hari BTS di GBK",
+   "link": "https://timesindonesia.co.id/entertainment/620047/program-purple-jakarta-digelar-2230-desember-2026-sambut-konser-tiga-hari-bts-di-gbk",
+   "pubDate": "Mon, 30 Nov 2026 01:49:00 +0000",
+   "description": "Menyambut konser tiga hari BTS World Tour 'Arirang' di GBK pada Desember 2026, 12 ikon Jakarta akan dihiasi cahaya ungu lewat program Purple Jakarta pada 22–30 Desember 2026.",
+   "fetched_at": "2026-11-29T18:56:14+07:00",
    "categories": [
-    "bencana",
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 3772,
-   "content": "Operasi pencarian korban longsor di Kabupaten Banjarnegara, Jawa Tengah, masih berlangsung. Hingga Minggu (29/11/2026) pukul 11.00 WIB, dua warga masih dinyatakan hilang, sementara lima orang meninggal dunia dan empat lainnya mengalami luka-luka.\n\nDi tengah upaya pencarian tersebut, Pemerintah Provinsi Jawa Tengah mengerahkan sejumlah instansi untuk membantu penanganan bencana.\n\nPada hari pertama setelah bencana terjadi, Gubernur Jawa Tengah Ahmad Luthfi langsung memerintahkan tim gabungan dari BPBD, Dinas Sosial, dan Dinas Kesehatan Jawa Tengah untuk membantu operasi pencarian, memenuhi kebutuhan pengungsi, serta memberikan pelayanan kesehatan kepada warga terdampak.\n\nKepala Pelaksana Harian BPBD Provinsi Jawa Tengah, Bergas Catursasi Penanggungan, mengatakan penanganan dilakukan melalui koordinasi lintas instansi. BPBD Jateng memberikan dukungan personel dan logistik untuk memperkuat operasi di lapangan.\n\n“Hingga saat ini, Tim SAR gabungan masih melaksanakan pencarian terhadap korban yang belum ditemukan di wilayah Desa Gumelem Kulon,” ujar Bergas, Minggu (29/11/2026).\n\nSelain pencarian, petugas melakukan pendataan korban dan warga terdampak sekaligus menilai kerusakan akibat bencana. Pemenuhan kebutuhan dasar pengungsi juga menjadi perhatian, termasuk penyediaan logistik dan operasional dapur umum bagi warga maupun personel SAR.\n\nBerdasarkan data BPBD, sebanyak 55 kepala keluarga atau 170 jiwa masih mengungsi. Mereka membutuhkan dukungan logistik dan berbagai kebutuhan dasar selama masa tanggap darurat.\n\nDukungan juga diberikan Dinas Sosial Provinsi Jawa Tengah melalui penyaluran bantuan senilai Rp46.821.400. Bantuan tersebut terdiri atas 200 paket makanan siap saji senilai Rp15.473.400, 40 paket makanan anak senilai Rp2.968.000, 50 paket family kit senilai Rp21.300.000, serta 30 lembar tenda gulung senilai Rp7.080.000.\n\nSementara itu, tim Dinas Kesehatan Jateng tengah menuju lokasi dengan membawa obat-obatan senilai Rp12.306.793. Dengan demikian, total bantuan dari Dinas Sosial dan Dinas Kesehatan mencapai Rp59.128.193. Nilai tersebut belum termasuk dukungan personel dan logistik lainnya.\n\nLima Korban Meninggal Dunia\n\nLongsor terjadi pada Jumat (27/11/2026) sekitar pukul 22.08 WIB setelah hujan lebat mengguyur Kecamatan Susukan. Material longsor menerjang sejumlah wilayah, yakni Dusun Kalisengge, Desa Gumelem Wetan; Dusun Plendean dan Gunung Duwur, Desa Gumelem Kulon; serta Dusun Muntang, Desa Panerusan Wetan.\n\nDari lima korban meninggal dunia, empat di antaranya berasal dari Desa Gumelem Kulon, yakni Raswi (67), Misbahul Munir (46), Raminem (24), dan Ayesha Silmi Afiqoh (4). Satu korban lainnya, Warti (60), berasal dari Desa Panerusan Wetan.\n\nAdapun dua warga yang masih dalam pencarian berasal dari Dusun Gunung Duwur, Desa Gumelem Kulon. Mereka adalah Sunarta (67) dan Nasrulloh (46).\n\nEmpat warga Desa Gumelem Wetan berhasil ditemukan selamat. Mereka adalah Sakini (65), Sardi (67), Sikus (25), dan Defaya yang masih berusia lima bulan. Sementara itu, empat korban luka telah mendapatkan perawatan di Puskesmas Susukan 1.\n\nDampak kerusakan akibat longsor juga cukup besar. Sebanyak delapan rumah mengalami rusak berat, satu rumah rusak sedang, dan tujuh rumah rusak ringan. Selain itu, tiga titik akses jalan mengalami kerusakan berat.\n\nPemerintah menetapkan status tanggap darurat selama tujuh hari, terhitung sejak 28 November 2026. Posko penanganan bencana didirikan di bekas Balai Desa Gumelem Wetan untuk mengoordinasikan pencarian, penanganan warga terdampak, dan distribusi bantuan.\n\nBergas mengatakan operasi pencarian masih terus dilakukan. Petugas juga memantau kondisi warga terdampak dan memastikan kebutuhan para pengungsi terpenuhi.\n\n“Kami masih terus bekerja untuk penanganan bencana ini,” katanya.(*)"
+   "content_chars": 2473,
+   "content": "Ibu kota bersiap menyambut gelombang wisatawan mancanegara dan domestik menjelang konser grup musik asal Korea Selatan, BTS , bertajuk BTS World Tour 'Arirang' in Jakarta . Konser berskala stadion tersebut dijadwalkan berlangsung selama tiga hari di Stadion Utama Gelora Bung Karno (GBK) pada 26, 27, dan 29 Desember 2026 mendatang.\n\nGuna memaksimalkan momentum wisata konser ( concert tourism ), Kementerian Pariwisata bersama Pemerintah Provinsi DKI Jakarta meluncurkan inisiatif bertajuk Purple Jakarta serta buku panduan digital ARMY Visits Jakarta Guide . Melalui program ini, sebanyak 12 titik ikonik di Jakarta akan bermandikan cahaya ungu—warna identitas BTS dan penggemarnya (ARMY)—pada akhir Desember nanti.\n\nMenteri Pariwisata (Menpar) Widiyanti Putri Wardhana mengatakan aktivasi bertajuk Purple Jakarta akan berlangsung pada 22–30 Desember 2026, bertepatan dengan rangkaian konser BTS yang dijadwalkan berlangsung pada 26, 27, dan 29 Desember 2026.\n\n\"Nantinya masyarakat Indonesia tidak hanya bisa menikmati Jakarta bernuansa ungu, tetapi juga ada berbagai aktivasi, promo, dan berbagai agenda dari mitra strategis kami,\" kata Widiyanti dikutip dari CNBC Indonesia, Minggu (29/11/2026).\n\nPencahayaan tematik ungu dijadwalkan menyala pada malam hari, umumnya mulai pukul 18.00 hingga 06.00 WIB, di sejumlah titik strategis dan cagar budaya. Lokasi tersebut meliputi Monumen Nasional (Monas), kawasan Gelora Bung Karno (GBK) beserta Jembatan Penyeberangan Orang (JPO) GBK, Bundaran HI, Simpang Susun Semanggi, Kota Tua Jakarta, Taman Mini Indonesia Indah (TMII), Museum Nasional Indonesia, Sarinah, Taman Ismail Marzuki (TIM), Dukuh Atas Hub, hingga Jakarta International Stadium (JIS).\n\nSelain atraksi visual di ruang publik, kawasan kuliner dan ruang kreatif seperti Blok M juga turut masuk dalam rute rekomendasi Purple Jakarta sebagai titik kumpul penggemar. Sementara itu, bagi penggemar yang tidak mendapatkan tiket pertunjukan langsung di stadion yang telah terjual habis ( sold out ), penyelenggara juga menyiapkan alternatif penayangan langsung ( live viewing ) pada hari terakhir konser, 29 Desember 2026 pukul 18.45 WIB, di sejumlah jaringan bioskop di Jakarta.\n\nIntegrasi antara agenda hiburan global dan promosi destinasi lokal ini diharapkan mampu mendongkrak tingkat okupansi hotel, penggunaan transportasi publik seperti MRT dan Transjakarta, serta menggeliatkan pelaku UMKM kuliner dan ekonomi kreatif di Jakarta sepanjang libur akhir tahun. (*)"
   },
   {
-   "source": "timesindonesia",
+   "source": "darilaut",
    "getter": "auto",
-   "title": "Jalan Sehat HUT ke-55 Korpri Jateng Hadirkan Kejutan Paket Umrah bagi Warga",
-   "link": "https://timesindonesia.co.id/peristiwa-daerah/620007/jalan-sehat-hut-ke55-korpri-jateng-hadirkan-kejutan-paket-umrah-bagi-warga",
-   "pubDate": "Sun, 29 Nov 2026 16:07:00 +0000",
-   "description": "Azmi Farhani, warga Semarang yang bukan ASN, mendapat hadiah paket umrah dalam kegiatan jalan sehat peringatan HUT ke-55 Korpri Provinsi Jawa Tengah.",
-   "fetched_at": "2026-11-29T10:41:54+07:00",
+   "title": "Mengapa Prabowo Memilih Amran Sulaiman dan Sugiono?",
+   "link": "https://darilaut.id/berita/mengapa-prabowo-memilih-amran-sulaiman-dan-sugiono",
+   "pubDate": "Sun, 29 Nov 2026 12:03:15 +0000",
+   "description": "<p>Oleh: Dr. Funco Tanipu, S.T., M.A, Founder The Gorontalo Institute; Sosiolog UNG Keputusan Prabowo Subianto mengajukan Andi Amran Sulaiman dan Sugiono sebagai calon Wakil Presiden RI tidak cukup dibaca sebagai pilihan terhadap dua figur dengan latar belakang berbeda. Di balik keputusan tersebut terdapat persoalan yang lebih strategis: bagaimana Prabowo mengendalikan kekuasaan, memastikan efektivitas pemerintahan, menjaga [&#8230;]</p>\n<p>The post <a href=\"https://darilaut.id/berita/mengapa-pr",
+   "fetched_at": "2026-11-29T18:56:13+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 2249,
-   "content": "Peringatan HUT ke-55 Korps Pegawai Republik Indonesia (Korpri) di Provinsi Jawa Tengah berlangsung meriah melalui kegiatan jalan sehat, Minggu (29/11/2026).\n\nKegiatan olahraga tersebut tidak hanya diikuti aparatur sipil negara (ASN), tetapi juga masyarakat umum. Panitia menyiapkan lima paket umrah sebagai hadiah utama.\n\nSalah satu penerima hadiah umrah adalah Azmi Farhani . Warga Pedurungan, Kota Semarang, itu mengaku tidak menyangka mendapat kesempatan berangkat ke Tanah Suci Makkah. Terlebih, dirinya bukan seorang ASN.\n\n\"Saya tidak pernah bermimpi, namun ibu dan nenek saya selalu mendoakan cucu-cucunya memperoleh rezeki agar bisa ke Tanah Suci. Mungkin ini jawaban dari doa nenek. Alhamdulillah, niatnya hanya olahraga saja tadi,\" ungkap pria berusia 26 tahun tersebut.\n\nKeberuntungan serupa juga dirasakan Isnaini, warga Pudak Payung, Kota Semarang, yang mendapatkan hadiah sepeda motor. Dosen Undaris Ungaran itu mengaku mengetahui kegiatan jalan sehat tersebut melalui media sosial. Ia kemudian mengajak istri dan ketiga anaknya untuk ikut serta.\n\n\"Wah, tidak menyangka bisa dapat motor dari Korpri. Padahal saya bukan ASN. Alhamdulillah. Tadi jalan ya menikmati, anak saya yang masih bayi umur enam bulan juga ikut,\" tuturnya.\n\nGubernur Jawa Tengah Ahmad Luthfi mengatakan, kegiatan jalan sehat tersebut merupakan salah satu wujud semangat ASN dalam melayani masyarakat. Melalui kegiatan itu, Pemprov Jateng ingin membangun komunikasi yang lebih setara antara aparatur pemerintah dan masyarakat.\n\nDi Jawa Tengah, tercatat sekitar 60 ribu anggota aktif Korpri. Dalam kegiatan jalan sehat tersebut, peserta tidak hanya berasal dari kalangan anggota Korpri, tetapi juga keluarga, kerabat, dan masyarakat umum.\n\n\"Nilai utama ASN adalah birokrasi melayani, baik di tingkat provinsi maupun kabupaten/kota. Masyarakat sebagai objek dan kita sebagai subjek, derajatnya sama. Tidak ada lagi jarak antara yang dilayani dan melayani,\" ungkapnya, didampingi Sekretaris Daerah Jawa Tengah Sumarno.\n\nRangkaian peringatan HUT ke-55 Korpri Provinsi Jawa Tengah juga diisi dengan berbagai kegiatan lain. Di antaranya pemeriksaan kesehatan gratis, senam bersama, bakti sosial, pembagian 1.850 liter minyak goreng kepada masyarakat, serta jalan sehat.(*)"
+   "content_chars": 1367,
+   "content": "Oleh: Dr. Funco Tanipu, S.T., M.A, Founder The Gorontalo Institute; Sosiolog UNG\n\nKeputusan Prabowo Subianto mengajukan Andi Amran Sulaiman dan Sugiono sebagai calon Wakil Presiden RI tidak cukup dibaca sebagai pilihan terhadap dua figur dengan latar belakang berbeda. Di balik keputusan tersebut terdapat persoalan yang lebih strategis: bagaimana Prabowo mengendalikan kekuasaan, memastikan efektivitas pemerintahan, menjaga keseimbangan politik, dan mengantisipasi perubahan konfigurasi kepemimpinan menuju 2029.\n\nAmran dan Sugiono merepresentasikan dua jalur pembentukan kapasitas kepemimpinan. Amran tumbuh melalui pengalaman dunia usaha, birokrasi, dan pengelolaan kebijakan pangan. Sugiono berkembang melalui hubungan politik yang panjang dengan Prabowo, pengalaman parlemen, diplomasi, dan kepemimpinan Gerindra. Keduanya membawa pengalaman yang berbeda dalam menghubungkan keputusan politik dengan pelaksanaan pemerintahan.\n\nNamun, persoalan terpenting bukan siapa yang memiliki pengalaman lebih panjang atau jaringan lebih luas. Yang perlu dibaca adalah mengapa dua karakter pengalaman tersebut masuk dalam pertimbangan Presiden pada saat pemerintahannya bergerak menuju 2029.\n\nPertama, Prabowo membutuhkan keseimbangan antara loyalitas dan kapasitas.\n\nMenginformasikan berbagai perihal tentang laut, pesisir, ikan, kapal, berita terkini dan lain sebagainya."
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Video: Perkuat Ekosistem Wisata Halal, Jateng Dorong UMKM Naik Kelas",
-   "link": "https://www.cnbcindonesia.com/news/20261129121023-8-789470/video-perkuat-ekosistem-wisata-halal-jateng-dorong-umkm-naik-kelas",
-   "pubDate": "Sun, 29 Nov 2026 17:30:54 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/perkuat-ekosistem-wisata-halal-jateng-dorong-umkm-naik-kelas-1795943773576_169.png?w=1200&amp;q=90\"/> Perkuat Ekosistem Wisata Halal, Jateng Dorong UMKM Naik Kelas",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 688,
-   "content": "Video: Perkuat Ekosistem Wisata Halal, Jateng Dorong UMKM Naik Kelas\n\nJakarta, CNBC Indonesia - Pemerintah Provinsi Jawa Tengah terus mendorong investasi dan pengembangan sektor unggulan untuk memperkuat pertumbuhan ekonomi daerah. Wakil Gubernur Jawa Tengah Taj Yasin menyampaikan, pertumbuhan tersebut ditopang industri pengolahan yang berkontribusi 34,05% terhadap PDRB serta konsumsi rumah tangga sebesar 58,76%. Jawa Tengah memiliki 12 kawasan industri seluas 7.574 hektare yang mampu menyerap sekitar 418 ribu tenaga kerja pada 2025. Ke depan, pemerintah provinsi juga mendorong pengembangan 12 kawasan industri baru untuk memperluas pusat pertumbuhan ekonomi dan menarik investasi."
-  },
-  {
-   "source": "cnbcindonesia",
-   "getter": "auto",
-   "title": "Salah Kelola Dana Pensiun, Eks Menteri Ekonomi Ini Ditangkap Polisi",
-   "link": "https://www.cnbcindonesia.com/news/20261129155942-4-789490/salah-kelola-dana-pensiun-eks-menteri-ekonomi-ini-ditangkap-polisi",
-   "pubDate": "Sun, 29 Nov 2026 17:30:30 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/06/bank-ueno-paraguay-reuterscesar-olmedo-1793926191539_169.jpeg?w=1200&amp;q=90\"/> Kebangkrutan Ueno Bank di Paraguay menyeret mantan Menteri Ekonomi Carlos Valdovinos ke penjara. Skandal ini mengguncang pemerintahan dan kepercayaan publik.",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
+   "title": "Prabowo Puji Kapolri Suyudi, Bilang Dulu Memilihnya Pakai Insting Kuat",
+   "link": "https://www.cnbcindonesia.com/news/20261129223638-4-789532/prabowo-puji-kapolri-suyudi-bilang-dulu-memilihnya-pakai-insting-kuat",
+   "pubDate": "Sun, 29 Nov 2026 22:42:02 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/26/presiden-prabowo-subianto-didampingi-kapolri-suyudi-ario-seto-meninjau-barang-bukti-jelang-pemusnahan-narkoba-6017-ton-senilai-1795678176293_169.jpeg?w=1200&amp;q=90\"/> Presiden Prabowo Subianto memuji Kapolri yang membongkar konspirasi jahat. Ia mengandalkan insting saat memilih Kapolri dan menyoroti ancaman terhadap negara.",
+   "fetched_at": "2026-11-29T18:56:13+07:00",
    "categories": [
     "hukum-kriminal",
-    "korupsi",
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 2753,
-   "content": "Salah Kelola Dana Pensiun, Eks Menteri Ekonomi Ini Ditangkap Polisi\n\nJakarta, CNBC Indonesia - Kebangkrutan Ueno Bank di Paraguay berbuntut panjang hingga menyeret sejumlah pejabat tinggi negara. Mantan Menteri Ekonomi Paraguay Carlos Fernandez Valdovinos menyerahkan diri kepada polisi pada Jumat (28/11/2026) terkait dugaan kejahatan keuangan dalam skandal bank tersebut.\n\nValdovinos, 61 tahun, dituduh terlibat dalam penyalahgunaan wewenang untuk keuntungan pribadi, penerimaan suap dengan pemberatan, persekongkolan jahat, dan pencucian uang. Surat perintah penangkapan yang dilihat AFP menyebut dugaan tindak pidana tersebut berkaitan dengan pengelolaan dana pensiun yang dialihkan ke Ueno Bank saat ia masih menjabat sebagai menteri.\n\nKejaksaan menduga Valdovinos menyetujui pemindahan dana pensiun senilai puluhan juta dolar AS atau ratusan miliar rupiah ke Ueno Bank pada Juli tahun lalu.\n\nSetelah meninggalkan jabatannya pada Agustus, ia juga menandatangani kontrak konsultasi bernilai jutaan dolar AS dengan grup bisnis yang mengendalikan bank tersebut. Jaksa menduga kontrak itu berkaitan dengan transaksi dana pensiun sebelumnya.\n\nSkandal ini bermula pada 3 November, ketika bank sentral Paraguay mengambil alih Ueno Bank setelah menyatakan lembaga tersebut tidak mampu memenuhi kewajiban keuangannya. Keputusan itu menyebabkan rekening hampir tiga juta nasabah dibekukan, sehingga banyak orang kehilangan akses terhadap tabungan, gaji, dan dana pensiun mereka.\n\nSebelum kolaps, Ueno Bank mengelola sekitar US$850 juta atau Rp15,55 triliun dana publik, termasuk dana pensiun. Besarnya dana pemerintah yang dikelola bank tersebut memicu penyelidikan terhadap kemungkinan penyalahgunaan kekuasaan dan lemahnya pengawasan keuangan negara.\n\nDampak politiknya juga meluas hingga pemerintahan Presiden Santiago Pena. Ia dituduh memanfaatkan jabatannya untuk mengalirkan dana pemerintah senilai jutaan dolar ke Ueno Bank sekaligus menutupi atau meremehkan persoalan keuangan lembaga tersebut, meskipun sebelumnya telah muncul peringatan mengenai praktik pemberian pinjaman berisiko.\n\nPena membantah melakukan pelanggaran dan menyatakan telah menjual sahamnya di bank tersebut pada tahun lalu. Namun, dukungan politik terhadapnya merosot setelah skandal mencuat. Kongres Paraguay menolak upaya pengunduran dirinya dan melanjutkan proses pemakzulan hingga ia diberhentikan pada 6 November.\n\nDi bawah kepemimpinan Pena, Ueno berkembang dari perusahaan teknologi finansial menjadi salah satu bank besar yang mengelola dana pensiun negara dan rekening berbagai lembaga pemerintah. Keruntuhannya kini memicu penyelidikan terhadap sejumlah mantan pejabat, termasuk Valdovinos, sekaligus mengguncang kepercayaan publik terhadap pengelolaan keuangan negara."
+   "content_chars": 3113,
+   "content": "Prabowo Puji Kapolri Suyudi, Bilang Dulu Memilihnya Pakai Insting Kuat\n\nJakarta, CNBC Indonesia - Presiden Prabowo Subianto mengungkap dirinya mengandalkan insting saat memilih Kapolri. Dia pun kini memuji Kapolri yang dinilainya telah membongkar konspirasi jahat untuk mengganggu negara.\n\nHal ini disampaikan Prabowo dalam pidato perayaan HUT ke-62 Partai Golkar di Sentul International Convention Center (SICC), Bogor, Minggu malam (29/11/2026).\n\nPrabowo mengaku memiliki insting kuat ketika memutuskan menunjuk Kapolri. Dia pun bersyukur atas pilihannya tersebut.\n\n\"Kita bersyukur sekarang kita punya Kapolri yang luar biasa, saudara-saudara,\" ujar Prabowo.\n\nPrabowo bahkan mengungkap baru beberapa hari lalu memanggil Kapolri ke rumahnya untuk berbicara. Dalam pertemuan itu, dia menyinggung keputusan memilih sosok tersebut sebagai Kapolri yang didasarkan pada instingnya.\n\n\"Berapa hari yang lalu saya panggil beliau di rumah saya, saya katakan kepada beliau, kau tahu kan saya tidak pernah...Saya enggak tahu, saya dapat insting yang kuat akhirnya saya tunjuk,\" kata Prabowo.\n\nDia kemudian memuji Kapolri karena dinilai telah menyelamatkan negara dengan membongkar konspirasi jahat. Prabowo menyebut pihak-pihak yang terlibat dalam konspirasi tersebut sebagai orang-orang yang berniat buruk.\n\nMenurutnya, kelompok ini ingin merusak ekonomi. Bahkan mereka ingin membakar gedung DPR.\n\n\"Mereka mau ngebakar gedung yang dibayar oleh uang rakyat. Dia biayai kerusuhan untuk bakar. Ini menurut saya memang sudah jahat. Saya tidak faham ada orang semacam itu di zaman sekarang,\" katanya.\n\nPrabowo pun mengaku dirinya tidak memiliki kemampuan, tetapi upaya konspirasi jahat ini dibongkar oleh polisi.\n\n\"Gusti Allah mboten sare...Saya tidak punya kemampuan tetapi dibongkar oleh polisi. Dia bersihkan dan sekarang dalam dua bulan saya kira kita merasakan semua, suasana sekarang, aparat penegak hukum suasananya lain,\" katanya.\n\nDalam kesempatan ini, Prabowo memang secara lugas menyebut nama Listyo SIgit dan kelompoknya yang ingin menjatuhkan dirinya.\n\nBahkan, Prabowo tahu bahwa kelompok Listyo Sigit mengadakan pertemuan pada 3 Oktober 2024, sebelum pelantikan presiden untuk menjegal dirinya.\n\n\"Pertemuannya pada 3 Oktober (2024), sebelum saya dilantik. Saya dilantik tanggal 20, sebelum dilantik mereka sudah merencanakan saya harus diturunkan,\" ujarnya.\n\n\"Jadi saudara-saudara mereka tidak mau ada pemerintah yang bekerja benar untuk rakyat, mereka tidak mau. Mereka mau pemerintah yang melindungi tambang-tambang ilegal. Mereka mau pemerintah yang melindungi judi online. Mereka mau pemerintah yang melindungi narkoba,\" kata Prabowo berapi-api.\n\nPrabowo mengatakan kelompok ini menyogok jenderal dan polisi, termasuk jenderal angkatan darat.\n\n\"Mereka nyogok menteri-menteri saya. Mereka mau nyogok saya,\" ujarnya.\n\nPrabowo pun menceritakan bahwa kelompok ini ingin menjatuhkan dirinya sebelum dirinya bertugas. Bahkan mereka ingin membuat chaos pelantikan di DPR-MPR.\n\n\"Indonesia peringatan darurat, Indonesia gelap, kabur aja deh, apalagi itu..one peace, ternyata yang buat mereka-mereka itu,\" kata Prabowo."
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Video: Dari Pariwisata ke UMKM Jateng Perkuat Ekonomi Syariah",
-   "link": "https://www.cnbcindonesia.com/news/20261129121025-8-789469/video-dari-pariwisata-ke-umkm-jateng-perkuat-ekonomi-syariah",
-   "pubDate": "Sun, 29 Nov 2026 17:20:41 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/dari-pariwisata-ke-umkm-jateng-perkuat-ekonomi-syariah-1795943814972_169.png?w=1200&amp;q=90\"/> Dari Pariwisata ke UMKM Jateng Perkuat Ekonomi Syariah",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
+   "title": "Prabowo Ngaku Pernah Difitnah Mau Bunuh 3 Presiden, Ini Ceritanya",
+   "link": "https://www.cnbcindonesia.com/news/20261129221703-4-789530/prabowo-ngaku-pernah-difitnah-mau-bunuh-3-presiden-ini-ceritanya",
+   "pubDate": "Sun, 29 Nov 2026 22:18:32 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/pidato-presiden-prabawo-subianto-dalam-hut-ke-62-partai-golkar-di-jakarta-minggu-29112026-1795960666901_169.png?w=1200&amp;q=90\"/> Prabowo mengungkap tuduhan serius yang pernah dialamatkan padanya, termasuk fitnah ingin membunuh tiga presiden. Dia berbagi cerita dalam pidato politiknya.",
+   "fetched_at": "2026-11-29T18:56:13+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 680,
-   "content": "Video: Dari Pariwisata ke UMKM Jateng Perkuat Ekonomi Syariah\n\nJakarta, CNBC Indonesia -Pemerintah Provinsi Jawa Tengah terus mendorong investasi dan pengembangan sektor unggulan untuk memperkuat pertumbuhan ekonomi daerah. Wakil Gubernur Jawa Tengah Taj Yasin menyampaikan, pertumbuhan tersebut ditopang industri pengolahan yang berkontribusi 34,05% terhadap PDRB serta konsumsi rumah tangga sebesar 58,76%. Jawa Tengah memiliki 12 kawasan industri seluas 7.574 hektare yang mampu menyerap sekitar 418 ribu tenaga kerja pada 2025. Ke depan, pemerintah provinsi juga mendorong pengembangan 12 kawasan industri baru untuk memperluas pusat pertumbuhan ekonomi dan menarik investasi."
+   "content_chars": 2348,
+   "content": "Prabowo Ngaku Pernah Difitnah Mau Bunuh 3 Presiden, Ini Ceritanya\n\nJakarta, CNBC Indonesia - Presiden Prabowo Subianto mengungkap dirinya pernah menghadapi berbagai tuduhan serius sepanjang perjalanan kariernya, termasuk difitnah hendak membunuh tiga presiden Indonesia sekaligus melakukan kudeta.\n\nPrabowo mengatakan tuduhan tersebut pernah diarahkan kepadanya, mulai dari upaya membunuh Presiden Soeharto, Presiden BJ Habibie, hingga Presiden Abdurrahman Wahid (Gus Dur).\n\nHal itu disampaikan Prabowo dalam perayaan HUT ke-62 Partai Golkar di Sentul International Convention Center (SICC), Bogor, Minggu malam (29/11/2026).\n\n\"Saya menjadi presiden banyak kecewanya, dipecat dari tentara, difitnah mau bunuh mertua saya sendiri, bahkan mau membunuh tiga presiden berturut-turut, Pak Harto, Habibie dan Gus Dur. Saya dituduh mau kudeta dan segala macam,\" ujar Prabowo.\n\nPrabowo mengaku membutuhkan waktu yang tidak sebentar untuk membersihkan namanya dari berbagai tuduhan yang pernah dialamatkan kepadanya.\n\n\"Perlu waktu yang tidak sedikit untuk saya bersihkan nama saya,\" katanya.\n\nDia juga menyinggung tuduhan pernah ingin membunuh Presiden Soeharto. Namun, Prabowo mengatakan kini dirinya justru menjadi presiden yang menetapkan Soeharto sebagai Pahlawan Nasional.\n\n\"Saya dituduh mau bunuh Pak Soeharto, tapi saya jadi presiden yang menjadikan Pak Soeharto Pahlawan Nasional,\" ujarnya.\n\nDalam pidato tersebut, Prabowo juga mengungkap dirinya merasa hendak dihabisi oleh sejumlah jenderal polisi. Namun, dia menegaskan institusi Polri lebih besar daripada individu-individu yang menurutnya bermasalah.\n\n\"Saya mau dihabisi oleh beberapa jenderal-jenderal polisi, tapi mereka adalah orang yang tidak baik. Polisi sendiri lebih besar dari orang-orang itu,\" kata Prabowo.\n\nPernyataan tersebut disampaikan Prabowo di tengah pidato politiknya di hadapan kader Golkar. Dalam kesempatan ini, Prabowo bahkan untuk pertama kalinya menyebut bahwa Listyo Sigit, mantan Kapolri yang terlibat makar dan penyadapan, ingin membunuh dirinya.\n\n\"Saya bukan dicacimaki, dia mau bunuh saya, tapi saya serahkan kepada yang Maha Kuasa,\" ungkapnya.\n\nPernyataan ini sontak membuat para kader Golkar yang hadir kaget dan langsung memberikan dukungan kepada dirinya \"Prabowo, Prabowo.\"\n\n\"Dari usia sangat muda, saya sudah siap mati untuk bangsa dan negara,\" tegas Prabowo."
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Ada AI di Layanan Bansos RI! Usul-Sanggah Penerima Bisa Lewat WA",
-   "link": "https://www.cnbcindonesia.com/news/20261129155428-4-789489/ada-ai-di-layanan-bansos-ri-usul-sanggah-penerima-bisa-lewat-wa",
-   "pubDate": "Sun, 29 Nov 2026 17:15:29 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/09/23/warga-mengantre-untuk-mengambil-bantuan-pangan-berupa-beras-kepada-masyarakat-di-balai-rw-03-kelurahan-menteng-jakarta-rabu-23-1790150384951_169.jpeg?w=1200&amp;q=90\"/> Kemensos luncurkan Lapor Minsos, layanan digital berbasis AI untuk akses informasi bansos. Masyarakat dapat usul, sanggah, dan cek bansos secara real-time.",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
+   "title": "Pesan Prabowo Buat 2 Cawapresnya: Jangan Main Uang!",
+   "link": "https://www.cnbcindonesia.com/news/20261129220857-4-789529/pesan-prabowo-buat-2-cawapresnya-jangan-main-uang",
+   "pubDate": "Sun, 29 Nov 2026 22:10:32 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/pidato-presiden-prabawo-subianto-dalam-hut-ke-62-partai-golkar-di-jakarta-minggu-29112026-1795960666841_169.png?w=1200&amp;q=90\"/> Presiden Prabowo Subianto memilih Andi Amran Sulaiman dan Sugiono sebagai calon wakil presiden. Ia menekankan pentingnya kinerja dan integritas dalam pemilihan.",
+   "fetched_at": "2026-11-29T18:56:13+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 3752,
-   "content": "Ada AI di Layanan Bansos RI! Usul-Sanggah Penerima Bisa Lewat WA\n\nJakarta, CNBC Indonesia - Masyarakat kini semakin mudah mengakses informasi terkait pengajuan usul dan sanggah penerima bantuan sosial (bansos). Kementerian Sosial (Kemensos) meluncurkan layanan digital berbasis kecerdasan buatan atau artificial intelligence (AI) bernama Lapor Minsos yang dapat diakses melalui website dan WhatsApp.\n\nUntuk tahap awal, terdapat tiga jenis layanan yang dapat diakses melalui Lapor Minsos, yakni Usul dan Sanggah Bansos, Sekolah Rakyat, serta Cek Bansos. Masyarakat dapat berinteraksi langsung dengan sistem AI untuk mendapatkan informasi secara real time.\n\nMenteri Sosial (Mensos) Saifullah Yusuf atau Gus Ipul mengatakan, peluncuran layanan tersebut merupakan bagian dari transformasi layanan manual menuju layanan digital yang terintegrasi dengan data kementerian dan lembaga pemerintah.\n\n\"Kita berharap semua layanan yang kita buat, terutama layanan digital berbasis AI ini membuat data kita semakin akurat. Karena dengan adanya layanan digital ini lebih cepat, lebih akurat, lebih terbuka, dan ramah pengguna,\" ujar Gus Ipul dalam konferensi pers di kantor Kemensos, Kamis (26/11/2026), dikutip dari keterangan resmi, Minggu (29/11/2026).\n\nMasyarakat dapat mengakses Lapor Minsos melalui laman https://cekbansos.kemensos.go.id/ atau nomor WhatsApp 0887-7171-171.\n\nMelalui website, pengguna cukup mengeklik ikon Lapor Minsos dan akan langsung diarahkan ke Customer Care Minsos. Sementara melalui WhatsApp, pengguna cukup mengetik kata \"Halo\" untuk memulai interaksi dalam bentuk tanya jawab.\n\n\"Ini satu layanan yang menggunakan AI yang kemudian juga bisa melakukan tanya-jawab. Saya berharap layanan ini bisa diakses oleh masyarakat luas supaya kita bisa mendapatkan data balikan dan menjadi bagian dari pemutakhiran data,\" kata Gus Ipul.\n\nKe depan, Kemensos berencana memperluas cakupan Lapor Minsos secara bertahap agar seluruh layanan dan program kementerian dapat diakses secara digital.\n\nSementar itu, Kepala Pusat Data dan Informasi (Pusdatin) Kemensos Joko Widiarto mengungkapkan pengembangan Lapor Minsos dilatarbelakangi tingginya kebutuhan masyarakat terhadap informasi mengenai program perlindungan dan pemberdayaan sosial.\n\nTercatat, website Cek Bansos diakses lebih dari 1 juta pengguna setiap hari. Sementara itu, layanan WhatsApp Kemensos yang telah berjalan sejak tahun lalu rata-rata diakses 10.000 orang per hari.\n\nJumlah pertanyaan melalui WhatsApp bahkan dapat melonjak hingga lebih dari 100.000 dalam sehari ketika memasuki periode penyaluran bansos.\n\n\"Dari dua aspek ini kita evaluasi apa yang sering ditanyakan masyarakat kepada petugas kami dan juga apakah layanan-layanan pertanyaan-pertanyaan ini bisa terjawab semuanya oleh operator command center,\" kata Joko.\n\nHasil evaluasi menunjukkan banyak pertanyaan masyarakat belum dapat ditangani secara maksimal oleh operator karena keterbatasan sumber daya manusia (SDM). Selain itu, banyak pertanyaan yang diajukan masyarakat memiliki kesamaan.\n\nKondisi tersebut mendorong Kemensos mengembangkan sistem otomatisasi berbasis AI untuk menjawab pertanyaan masyarakat.\n\n\"Nah dari dua hal ini kemudian kami kembangkan sistem otomatisasi menggunakan AI untuk menjawab pertanyaan masyarakat, baik itu melalui WA maupun melalui (website) Cek Bansos. Jadi kami tambahkan di sana fitur AI untuk mereka bisa bertanya apa saja, bisa chat dengan mudah seperti chat biasa di WA, nanti AI-nya ini akan membalas sesuai informasi yang ditanyakan. Termasuk di dalamnya adalah pengecekan bansos,\" jelasnya.\n\nKemensos juga akan terus melakukan penyempurnaan terhadap sistem tersebut untuk meningkatkan kualitas layanan, transparansi, akuntabilitas, serta ketepatan sasaran penerima layanan sosial."
+   "content_chars": 1101,
+   "content": "Jakarta, CNBC Indonesia - Presiden Prabowo Subianto mengungkapkan dirinya telah memilih dua calon wakil presiden terbaik, yakni Menteri Pertanian Andi Amran Sulaiman dan Menko Bidang Pembangunan Manusia dan Kebudayaan Sugiono.\n\nKeduanya merupakan orang yang dipercaya Prabowo dan memiliki kinerja yang baik. Kepada keduanya, Prabowo berpesan agar tidak saling gontok-gontokan dan main uang.\n\n\"Saya titip jangan main uang,\" tegas Prabowo dalam perayaan HUT ke-62 Partai Golkar di Sentul International Convention Center (SICC), Bogor, Minggu malam (29/11/2026).\n\nSiapapun yang terpilih, dia meminta agar berbuat yang terbaik sebagai wakil presiden. Kepada yang tidak terpilih, Prabowo menuturkan agar tidak kecewa.\n\n\"Kecewa adalah bagian dari pendidikan, untuk menjadi pemimpin harus banyak kecewa,\" tegasnya.\n\nSebagai catatan, Sidang Paripurna MPR RI untuk mengisi kekosongan jabatan Wakil Presiden sisa masa jabatan 2024-2029 (pengganti Gibran Rakaboming) dijadwalkan berlangsung pada Jumat, 11 Desember 2026, dengan dua calon yang diusulkan Presiden Prabowo Subianto: Andi Amran Sulaiman dan Sugiono."
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Video: Wisata Ramah Muslim, Motor Pertumbuhan Ekonomi Jawa Tengah",
-   "link": "https://www.cnbcindonesia.com/news/20261129120615-8-789460/video-wisata-ramah-muslim-motor-pertumbuhan-ekonomi-jawa-tengah",
-   "pubDate": "Sun, 29 Nov 2026 17:10:11 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/wisata-ramah-muslim-motor-pertumbuhan-ekonomi-jawa-tengah-1795943728127_169.png?w=1200&amp;q=90\"/> Wisata Ramah Muslim, Motor Pertumbuhan Ekonomi Jawa Tengah",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
+   "title": "Prabowo Bongkar Pertemuan Listyo Sigit Dkk, Terjadi 3 Oktober 2024",
+   "link": "https://www.cnbcindonesia.com/news/20261129215744-4-789526/prabowo-bongkar-pertemuan-listyo-sigit-dkk-terjadi-3-oktober-2024",
+   "pubDate": "Sun, 29 Nov 2026 22:00:19 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/pidato-presiden-prabawo-subianto-dalam-hut-ke-62-partai-golkar-di-jakarta-minggu-29112026-1795960666901_169.png?w=1200&amp;q=90\"/> Prabowo Subianto mengungkap pertemuan dugaan pemufakatan menjatuhkannya sebelum dilantik sebagai Presiden.",
+   "fetched_at": "2026-11-29T18:56:13+07:00",
    "categories": [
+    "hukum-kriminal",
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 685,
-   "content": "Video: Wisata Ramah Muslim, Motor Pertumbuhan Ekonomi Jawa Tengah\n\nJakarta, CNBC Indonesia - Pemerintah Provinsi Jawa Tengah terus mendorong investasi dan pengembangan sektor unggulan untuk memperkuat pertumbuhan ekonomi daerah. Wakil Gubernur Jawa Tengah Taj Yasin menyampaikan, pertumbuhan tersebut ditopang industri pengolahan yang berkontribusi 34,05% terhadap PDRB serta konsumsi rumah tangga sebesar 58,76%. Jawa Tengah memiliki 12 kawasan industri seluas 7.574 hektare yang mampu menyerap sekitar 418 ribu tenaga kerja pada 2025. Ke depan, pemerintah provinsi juga mendorong pengembangan 12 kawasan industri baru untuk memperluas pusat pertumbuhan ekonomi dan menarik investasi."
+   "content_chars": 3074,
+   "content": "Prabowo Bongkar Pertemuan Listyo Sigit Dkk, Terjadi 3 Oktober 2024\n\nJakarta, CNBC Indonesia - Presiden Prabowo Subianto mengungkapkan adanya pertemuan yang disebutnya melibatkan mantan Kapolri Jenderal Listyo Sigit Prabowo dan sejumlah pihak pada 3 Oktober 2024. Pertemuan itu, menurut Prabowo, berlangsung sebelum dirinya resmi dilantik sebagai Presiden RI pada 20 Oktober 2024.\n\nPengungkapan tersebut disampaikan Prabowo saat berpidato dalam perayaan HUT ke-62 Partai Golkar di Sentul International Convention Center (SICC), Bogor, Minggu malam (29/11/2026).\n\n\"Pertemuannya pada 3 Oktober (2024), sebelum saya dilantik. Saya dilantik tanggal 20, sebelum dilantik mereka sudah merencanakan saya harus diturunkan,\" ujar Prabowo.\n\nPrabowo menyebut pertemuan tersebut sebagai bagian dari dugaan pemufakatan untuk menjatuhkan dirinya sebelum pemerintahan baru terbentuk.\n\nIa juga menuding kelompok tersebut tidak menginginkan pemerintahan yang bekerja untuk kepentingan rakyat. Menurut Prabowo, kelompok itu justru ingin melindungi praktik tambang ilegal, judi online, hingga narkoba.\n\n\"Jadi saudara-saudara mereka tidak mau ada pemerintah yang bekerja benar untuk rakyat, mereka tidak mau. Mereka mau pemerintah yang melindungi tambang-tambang ilegal. Mereka mau pemerintah yang melindungi judi online. Mereka mau pemerintah yang melindungi narkoba,\" katanya.\n\nPrabowo juga menuding kelompok tersebut berupaya menyogok sejumlah pejabat, termasuk jenderal polisi, jenderal TNI Angkatan Darat, hingga menteri di kabinetnya.\n\n\"Mereka nyogok menteri-menteri saya. Mereka mau nyogok saya,\" ujarnya.\n\nPrabowo pun menceritakan bahwa kelompok ini ingin menjatuhkan dirinya sebelum dirinya bertugas. Bahkan mereka ingin membuat chaos pelantikan di DPR-MPR.\n\n\"Indonesia peringatan darurat, Indonesia gelap, kabur aja deh, apalagi itu..one peace, ternyata yang buat mereka-mereka itu,\" kata Prabowo.\n\nPernyataan Prabowo tersebut muncul di tengah proses hukum yang menyeret Listyo Sigit dan sejumlah perwira kepolisian dalam perkara dugaan makar serta penyadapan ilegal terhadap Presiden.\n\nSebelumnya, Bareskrim Polri mengumumkan penetapan enam orang sebagai tersangka dalam kasus dugaan makar atau upaya menjatuhkan pemerintahan yang sah. Salah satu nama yang disebut adalah mantan Kapolri Listyo Sigit Prabowo, Slamet Suliandi dan Eko Hadi Santoso serta Ahri Sonta Nasution.\n\nAdapun, dalam perkara terpisah yang berkaitan dengan dugaan penyadapan ilegal, penyidik juga mendalami dugaan penyadapan terhadap nomor telepon Prabowo dan sejumlah tokoh lain pada periode 2025-2026.\n\nSejauh ini, kasus tersebut turut menyeret sejumlah nama pejabat kepolisian. Bareskrim menyebut dugaan penyadapan dilakukan tanpa prosedur yang semestinya, termasuk terhadap nomor telepon Presiden, pejabat negara, tokoh politik, insan media, hingga pengusaha.\n\nLebih lanjut, dalam HUT Partai Golkar, Prabowo dalam pidatonya juga menyampaikan bahwa dirinya telah siap menghadapi berbagai risiko sejak muda demi bangsa dan negara.\n\n\"Dari usia sangat muda, saya sudah siap mati untuk bangsa dan negara,\" tegasnya."
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Malaysia Gugat Google Rp2,6 T, Anwar Ibrahim: Investasi Tak Terganggu",
-   "link": "https://www.cnbcindonesia.com/tech/20261129154257-37-789486/malaysia-gugat-google-rp26-t-anwar-ibrahim-investasi-tak-terganggu",
-   "pubDate": "Sun, 29 Nov 2026 17:05:05 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/10/10/perdana-menteri-malaysia-anwar-ibrahim-1791637526292_169.jpeg?w=1200&amp;q=90\"/> PM Malaysia Anwar Ibrahim menegaskan gugatan hukum terhadap Google tidak akan mengganggu investasi miliaran dolar AS di negara tersebut.",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
+   "title": "OpenAI Tuntut Balik Apple, Tuding Curi Rahasia Dagang",
+   "link": "https://www.cnbcindonesia.com/tech/20261129202121-37-789518/openai-tuntut-balik-apple-tuding-curi-rahasia-dagang",
+   "pubDate": "Sun, 29 Nov 2026 21:45:22 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2025/12/02/logo-apple-reutersdado-ruvic-1764681382564_169.jpeg?w=1200&amp;q=90\"/> OpenAI menggugat balik Apple, menuduh pencurian rahasia dagang dan praktik ketenagakerjaan yang menghambat persaingan. Perseteruan ini semakin memanas.",
+   "fetched_at": "2026-11-29T18:56:13+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 2540,
-   "content": "Malaysia Gugat Google Rp2,6 T, Anwar Ibrahim: Investasi Tak Terganggu\n\nJakarta, CNBC Indonesia - Perdana Menteri (PM) Malaysia Anwar Ibrahim menegaskan gugatan hukum terhadap Google terkait dugaan kegagalan menangani konten berbahaya di internet tidak akan mengganggu investasi raksasa teknologi asal Amerika Serikat (AS) tersebut di negaranya.\n\nMelansir dari Channel News Asia (CNA), Komisi Komunikasi dan Multimedia Malaysia (MCMC) pada Rabu (25/11/2026) mengumumkan gugatan terhadap Google senilai US$ 146 juta setara sekitar Rp 2,68 triliun.\n\nGugatan tersebut memicu kekhawatiran mengenai kelanjutan rencana Google untuk menggelontorkan investasi miliaran dolar AS di Malaysia guna membangun pusat data (data center) dan infrastruktur lainnya. Anwar membela langkah hukum tersebut dengan menyebut Google lamban dalam menanggapi sejumlah pengaduan. Bahkan, beberapa laporan tidak mendapat respons hingga enam bulan.\n\nGugatan hukum tersebut \"tidak akan memengaruhi (investasi),\" kata Anwar kepada wartawan di Kuala Lumpur, Jumat (27/11/2026).\n\n\"Ada kasus perjudian online yang telah kami laporkan, tetapi setelah enam bulan, tidak ada tindakan yang diambil,\" tambahnya.\n\nMCMC menuding YouTube, platform milik Google, gagal menangani secara memadai konten perjudian online dan berbagai bentuk penipuan di platformnya. YouTube juga dinilai tidak mengambil langkah proaktif terhadap konten berbahaya yang dipublikasikan oleh seorang blogger lokal kontroversial.\n\nAdapun Google pada bulan ini mengumumkan rencana investasi senilai US$ 15 miliar atau Rp 275,63 triliun di Malaysia dalam dua tahun ke depan untuk membangun pusat data dan infrastruktur lainnya. Investasi tersebut merupakan perluasan dari investasi senilai US$ 2 miliar atau Rp 36,75 triliun yang diumumkan pada 2024.\n\nMalaysia menjadi pusat pembangunan data center dengan pertumbuhan tercepat di Asia Tenggara. Fasilitas tersebut dilengkapi dengan sejumlah besar server yang digunakan untuk melatih dan menjalankan teknologi kecerdasan buatan (AI), seperti chatbot dan aplikasi pembuat gambar.\n\nAnwar mengatakan dirinya telah berkomunikasi dengan Presiden sekaligus Chief Investment Officer Google, Ruth Porat, pada Kamis (26/11/2026).\n\n\"Saya menghubungi Ruth Porat kemarin dan dia mengatakan kepada saya bahwa Google akan bekerja sama untuk mengatasi persoalan tersebut,\" ujar Anwar.\n\nSebelumnya, Malaysia juga telah mengambil tindakan terhadap sejumlah platform media sosial besar lainnya, termasuk TikTok, atas dugaan kegagalan menghapus konten yang dianggap sangat ofensif."
+   "content_chars": 2756,
+   "content": "Jakarta, CNBC Indonesia - OpenAI melayangkan gugatan balik terhadap Apple dengan tuduhan mencuri rahasia dagang dan menghambat persaingan dalam pengembangan perangkat berbasis kecerdasan buatan (AI). Langkah ini memperuncing perseteruan dua raksasa teknologi tersebut setelah Apple lebih dahulu menggugat OpenAI terkait dugaan penyalahgunaan teknologi dan perekrutan karyawannya.\n\nMelansir CNBC International, Minggu (29/11/2026), gugatan tersebut diajukan perusahaan pembuat ChatGPT ke pengadilan federal California pada Jumat. OpenAI menuding Apple menerapkan praktik ketenagakerjaan yang dirancang untuk \"menjebak\" karyawan agar tidak leluasa pindah dan bekerja di perusahaan pesaing.\n\nDalam dokumen pengadilan, OpenAI mengungkapkan tengah mengembangkan perangkat elektronik pribadi berbasis AI yang berpotensi menyaingi dominasi Apple. Perusahaan menuduh Apple memperoleh informasi rahasia mengenai perangkat baru dan peta jalan pengembangan produk masa depannya melalui seorang mantan karyawan yang sempat bekerja di OpenAI selama enam bulan.\n\n\"Melihat waktunya, kini tampak bahwa pencurian dokumen-dokumen tersebut mungkin menjadi alasan utama ia bergabung dengan OpenAI sejak awal,\" tulis OpenAI dalam gugatannya.\n\nOpenAI juga menuduh Apple terus mengakses perangkat dan akun pribadi mantan karyawannya, bahkan setelah mereka meninggalkan perusahaan. Menurut OpenAI, praktik tersebut memungkinkan Apple memantau dan mengintimidasi karyawan yang hendak bergabung dengan perusahaan pesaing. OpenAI mengklaim sekitar 400 karyawan Apple telah pindah bekerja ke perusahaan tersebut.\n\nApple membantah seluruh tuduhan itu dan menegaskan tidak pernah menggunakan mantan karyawan yang direkrut kembali untuk mendapatkan informasi rahasia OpenAI.\n\n\"Gugatan balik OpenAI hanyalah upaya yang jelas untuk mengalihkan perhatian dari substansi gugatan yang diajukan Apple,\" kata Apple dalam pernyataannya.\n\nPerseteruan ini bermula ketika Apple menggugat OpenAI pada Juli, bersama dua mantan karyawannya, Tang Tan dan Chang Liu. Apple menuduh keduanya menyalahgunakan rahasia dagang untuk membantu ekspansi OpenAI ke pasar perangkat keras konsumen.\n\nTan sebelumnya bekerja selama 24 tahun di Apple sebagai wakil presiden desain produk iPhone dan Apple Watch, sebelum terlibat dalam pendirian perusahaan rintisan perangkat AI io Products.\n\nOpenAI dan kedua mantan karyawan tersebut telah membantah tuduhan Apple. Mereka menyebut gugatan itu didasarkan pada pemantauan tidak sah terhadap pesan pribadi Liu setelah ia meninggalkan perusahaan.\n\nPerselisihan hukum ini mencerminkan semakin ketatnya persaingan OpenAI dan Apple dalam pengembangan teknologi AI, terutama perebutan talenta, inovasi, serta rahasia dagang untuk menguasai pasar perangkat generasi berikutnya."
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Prabowo soal Listyo Sigit: Dia Mau Bunuh Saya!",
+   "link": "https://www.cnbcindonesia.com/news/20261129214120-4-789522/prabowo-soal-listyo-sigit-dia-mau-bunuh-saya",
+   "pubDate": "Sun, 29 Nov 2026 21:42:08 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/pidato-presiden-prabawo-subianto-dalam-hut-ke-62-partai-golkar-di-jakarta-minggu-29112026-1795960666961_169.png?w=1200&amp;q=90\"/> Prabowo Subianto mengklaim eks Kapolri Listyo Sigit ingin membunuhnya dalam pidato di HUT Golkar. Kasus penyadapan ilegal juga melibatkan Listyo.",
+   "fetched_at": "2026-11-29T18:56:13+07:00",
+   "categories": [
+    "hukum-kriminal",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 2103,
+   "content": "Jakarta, CNBC Indonesia - Presiden Prabowo Subianto mengungkapkan bahwa eks Kapolri Jenderal Listyo Sigit Prabowo ingin membunuh dirinya. Hal ini diungkapkan dalam pidatonya di HUT 62 Tahun Partai Golkar, di Sentul, Bogor, Minggu malam (29/11/2026).\n\n\"Saya bukan dicacimaki, dia mau bunuh saya, tapi saya serahkan kepada yang Maha Kuasa,\" ungkapnya.\n\nPernyataan ini sontak membuat para kader Golkar yang hadir kaget dan langsung memberikan dukungan kepada dirinya \"Prabowo, Prabowo.\"\n\n\"Dari usia sangat muda, saya sudah siap mati untuk bangsa dan negara,\" tegas Prabowo.\n\nDalam kesempatan ini, Prabowo juga mengungkapkan pertemuan dan pemufakatan jahat dari Listyo Sigit dkk terjadi pada tanggal 3 Oktober 2024.\n\n\"Pertemuannya pada 3 Oktober (2024), sebelum saya dilantik. Saya dilantik tanggal 20, sebelum dilantik mereka sudah merencanakan saya harus diturunkan,\" ujarnya.\n\n\"Jadi saudara-saudara mereka tidak mau ada pemerintah yang bekerja benar untuk rakyat, mereka tidak mau. Mereka mau pemerintah yang melindungi tambang-tambang ilegal. Mereka mau pemerintah yang melindungi judi online. Mereka mau pemerintah yang melindungi penyelundupan,\" kata Prabowo berapi-api.\n\nPrabowo pun menceritakan bahwa kelompok ini ingin menjatuhkan dirinya sebelum dirinya bertugas. Bahkan mereka ingin membuat chaos pelantikan di DPR-MPR.\n\n\"Indonesia peringatan darurat, Indonesia gelap, kabur aja deh, apalagi itu..one peace, ternyata yang buat mereka-mereka itu,\" kata Prabowo.\n\nAdapun, Listyo tersandung kasus penyadapan ilegal terhadap Prabowo dan sejumlah tokoh yang diduga terjadi sejak 2025. Dalam kasus penyadapan, penghapusan data dan akses ilegal, ada empat orang yang telah ditetapkan sebagai tersangka, termasuk Slamet Suliandi dan Eko Hadi Santoso serta Ahri Sonta Nasution.\n\nAkibat tindakan makar ini, Listyo Sigit dkk dijerat dengan Pasal 191 KUHP dan/atau Pasal 193 KUHP dan/atau Pasal 196 KUHP juncto Pasal 160 KUHP juncto Pasal 20 huruf a, b, c, dan d KUHP juncto UU Nomor 1 Tahun 2026 tentang Penyesuaian Tindak Pidana. Para tersangka terancam hukuman penjara selama 20 tahun hingga hukuman mati."
   },
   {
    "source": "cnbcindonesia2",
    "getter": "auto",
-   "title": "Tak Tega Lihat Rakyat Susah, Raja Terkaya RI Bagi-Bagi Uang Rp 20 M",
-   "link": "https://www.cnbcindonesia.com/market/20261129125459-17-789467/tak-tega-lihat-rakyat-susah-raja-terkaya-ri-bagi-bagi-uang-rp-20-m",
-   "pubDate": "Sun, 29 Nov 2026 16:45:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2024/10/03/sultan-hamengkubuwana-ix-dok-ekongoid_169.png?w=1200&amp;q=90\"/> Sultan Hamengkubuwana IX membagikan Rp20 miliar kepada rakyat Yogyakarta pada 1947 untuk membantu mereka yang menderita akibat perang.",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
+   "title": "Stok Beras RI di Akhir Tahun Bisa 4 Juta Ton, Tertinggi dalam Sejarah",
+   "link": "https://www.cnbcindonesia.com/news/20261129174501-4-789498/stok-beras-ri-di-akhir-tahun-bisa-4-juta-ton-tertinggi-dalam-sejarah",
+   "pubDate": "Sun, 29 Nov 2026 19:45:02 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/04/23/inspeksi-mendadak-menteri-pertanian-dan-direktur-utama-perum-bulog-dalam-rangka-pengecekan-stok-beras-di-gudang-perum-bulog-ka-1776913736181_169.jpeg?w=1200&amp;q=90\"/> Menteri Pertanian Andi Amran Sulaiman proyeksikan stok beras nasional mencapai 4 juta ton pada akhir 2026, tertinggi sejak merdeka, tanpa bergantung pada impor.",
+   "fetched_at": "2026-11-29T18:56:13+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 3787,
-   "content": "Tak Tega Lihat Rakyat Susah, Raja Terkaya RI Bagi-Bagi Uang Rp 20 M\n\nJakarta, CNBC Indonesia - Sejarah mencatat ada seorang raja di Indonesia yang pernah membagikan uang pribadi senilai Rp20 miliar secara cuma-cuma kepada rakyatnya. Langkah tersebut diambil lantaran sang raja tak tega melihat kondisi masyarakat di sekitarnya terjerat kemiskinan dan kesengsaraan akibat perang. Atas dasar kemanusiaan itu, Sultan Hamengkubuwana IX membagi-bagikan harta kekayaannya kepada rakyat selama empat bulan lamanya.\n\nKisah heroik ini terjadi pada 1947 di Yogyakarta ketika Belanda melancarkan Agresi Militer untuk menjajah kembali Indonesia. Kala itu, pertempuran yang berkecamuk membuat rakyat sangat menderita, jatuh miskin, dan tak jarang harus kehilangan tempat tinggal.\n\nPara pegawai negeri pun bernasib serupa. Sejak kedatangan Belanda, praktis mereka tidak bisa bekerja dan menerima gaji, sehingga keluarga di rumah kesulitan mencari makan. Dalam situasi terjepit demikian, masyarakat dihadapkan pada dua pilihan sulit: tetap setia kepada Republik Indonesia meski menderita, atau membelot ke pihak Belanda demi hidup berkecukupan.\n\nKondisi pelik tersebut lantas menggerakkan hati Sri Sultan untuk turun tangan memberikan bantuan nyata. Terlebih, ia memang kerap mendorong semua pihak untuk saling membantu di masa-masa sulit.\n\nAlhasil, Sultan Hamengkubuwana IX bergegas membuka peti harta keraton dan membagi-bagikannya langsung kepada rakyat yang membutuhkan. Uang gulden Belanda disebar kepada warga di luar keraton dengan dibantu oleh sekretaris pribadi serta para pejabat keraton lainnya.\n\nDalam wawancara kepada penulis buku Takhta untuk Rakyat: Celah-Celah Kehidupan Sultan Hamengku Buwono IX (1982), Sri Sultan mengaku tidak mengetahui secara pasti berapa banyak uang yang telah ia bagikan.\n\n\"Ah gak mungkin ingat. Ngambilnya saja sambil begini (sambil menirukan gerakan orang yang mengambil barang dengan dua telapak tangan, seperti menyendok pasir dengan tangan),\" tutur Sri Sultan.\n\nSultan tidak hanya menyalurkan bantuan uang kepada perseorangan, tetapi juga kepada lembaga perjuangan. Tentara hingga unit Palang Merah Indonesia (PMI) turut menerima dana hibah dari kas pribadi Sultan yang seluruhnya digunakan untuk mendukung perjuangan mengusir penjajah Belanda.\n\nKendati Raja Yogyakarta itu tidak menghitung nominal uang yang disebarkannya, Wakil Presiden Mohammad Hatta ternyata mengingat jumlah pastinya, yakni sekitar 5 juta gulden-nominal yang setara dengan Rp20-an miliar pada masa sekarang. Kala itu, Hatta sempat menanyakan apakah negara perlu mengganti seluruh harta Sultan yang telah dikeluarkan.\n\nNamun, Sri Sultan memilih tidak menjawab pertanyaan tersebut, menunjukkan ketulusan dan keikhlasannya dalam membantu sesama. Tercatat, ia menebar uang setiap hari kepada masyarakat Yogyakarta serta para abdi dalem dan pegawai Kesultanan selama tiga hingga empat bulan.\n\n\"Mungkin 3-4 bulan. Pada waktu pendudukan oleh Belanda atas Yogya hampir berakhir. Soal tujuan utamanya, ya keduanya. Agar rakyat tidak mendukung Belanda dan saya lihat banyak orang kita yang perlu dibantu untuk menyambung hidup, termasuk keluarga pemimpin-pemimpin kita,\" ungkap Sultan.\n\nBagi penguasa Yogyakarta tersebut, uang 5 juta gulden hanyalah sebagian kecil dari harta kekayaannya. Sejarah mencatat, ia merupakan salah satu tokoh terkaya di Indonesia yang mewarisi kekayaan besar dari Kesultanan. Sebelum aksi bagi-bagi uang tersebut, Sultan Hamengkubuwana IX juga pernah menyumbangkan 6,5 juta gulden atau setara Rp32 miliar saat ini, kepada pemerintah sebagai modal awal berdirinya Republik Indonesia.\n\nNaskah ini merupakan bagian dari CNBC Insight, rubrik yang menyajikan ulasan sejarah untuk menjelaskan kondisi masa lalu lewat relevansinya di masa kini. (fab/fab) [Gambas:Video CNBC]"
-  },
-  {
-   "source": "cnbcindonesia2",
-   "getter": "auto",
-   "title": "Jaga Ketahan Pangan, Walikota Semarang Andalkan Peran Ibu dan Anak",
-   "link": "https://www.cnbcindonesia.com/news/20261129163358-4-789495/jaga-ketahan-pangan-walikota-semarang-andalkan-peran-ibu-anak",
-   "pubDate": "Sun, 29 Nov 2026 16:37:33 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/28/walikota-semarang-agustina-wilujeng-pramestuti-dalam-acara-jateng-fest-di-gedung-gradhika-bhakti-praja-kompleks-kantor-gubernu-1795852662996_169.jpeg?w=1200&amp;q=90\"/> Wali Kota Semarang, Agustina Pramestuti, meluncurkan program srikandi pangan untuk meningkatkan ketahanan pangan dengan melibatkan perempuan.",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 1633,
-   "content": "Jaga Ketahan Pangan, Walikota Semarang Andalkan Peran Ibu & Anak\n\nJakarta, CNBC Indonesia - Wali Kota Semarang, Agustina Wilujeng Pramestuti mengungkap bahwa pihaknya telah menggagas sejumlah program untuk menjaga ketahan pangan di wilayahnya. Salah satunya lewat program srikandi pangan.\n\nProgram ini menjadikan perempuan sebagai agen perubahan dalam berbagai aspek ketahanan pangan. Selain itu, program ini juga dijalankan agar meningkatkan kesadaran masyarakat untuk stop boros pangan, mengingat tingkat produksi pangan Kota Semarang sangat kecil.\n\n\"Kalau soal pangan tuh sebenarnya ya, kalau Semarang itu mungkin jauh sekali urusannya dari produksi. Tadi sudah saya sampaikan, lahannya kecil. Kemudian ikan, kita paling kecil. Jadi, ya kita adalah konsumen. Konsumen. Maka khusus mengenai ketahanan pangan ini, kami melakukan proses pergerakannya pada bagaimana nomor satu, stop boros pangan,\" ujar Agustina dalam Jateng Fest 2026 di Gedung Gradhika Bhakti Praja, Kompleks Kantor Gubernur Jawa Tengah, Semarang, Sabtu (28/11/2026). Jateng Fest 2026 mengangkat tema \"From Central Java to the Eye of the World\".\n\nIa menuturkan, program ini sendiri mengajak para ibu untuk memasak sebutuhnya. Sehingga ketersediaan pangan terpenuhi secara merata di masyarakat.\n\nHasilnya, peningkatan dari ketersediaan pangan yang telah dicapai hingga saat ini adalah benar-benar manfaat dari apa yang telah dikonsumsi.\n\n\"Ini juga keren nih, anak-anak mulai ikut. Makan disiapkan sebutuhnya. Kemudian ibu-ibu memasak sebutuhnya, enggak boleh boros. Karena kalau satu orang boros itu berarti akan mengurangi ketersediaan pangan yang lain,\" terangnya."
-  },
-  {
-   "source": "cnbcindonesia2",
-   "getter": "auto",
-   "title": "Respons Elon Musk Saat Tahu Starlink Dipakai Iran Serang Amerika",
-   "link": "https://www.cnbcindonesia.com/news/20261129124002-4-789466/respons-elon-musk-saat-tahu-starlink-dipakai-iran-serang-amerika",
-   "pubDate": "Sun, 29 Nov 2026 16:30:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/09/30/pendiri-sekaligus-ceo-spacex-dan-tesla-elon-musk-serta-presiden-sekaligus-ceo-nvidia-jensen-huang-tampak-berada-di-jalan-masuk-1790743474966_169.jpeg?w=1200&amp;q=90\"/> Iran menggunakan teknologi Starlink untuk menyerang musuhnya. Simak selengkapnya!",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 1894,
-   "content": "Respons Elon Musk Saat Tahu Starlink Dipakai Iran Serang Amerika\n\nJakarta, CNBC Indonesia - Iran memanfaatkan teknologi milik perusahaan Amerika Serikat (AS) untuk menyerang musuh bebuyutannya tersebut. Dalam hal ini, Teheran dikabarkan menggunakan layanan internet satelit Starlink setelah AS dan Israel melancarkan serangan ke wilayah Iran.\n\nElon Musk, pemilik Starlink, dikabarkan telah mengetahui informasi tersebut. Laporan The Washington Post yang mengutip dua sumber menyebutkan bahwa Musk sangat marah atas penggunaan layanannya tanpa izin untuk melawan AS.\n\nMusk juga dikabarkan telah diberi tahu bahwa militer AS menerbangkan drone satu arah menggunakan Starlink versi militer yang bernama Starshield.\n\nLaporan yang sama turut menyebutkan bahwa Menteri Pertahanan AS Pete Hegseth menerima laporan rahasia mengenai penggunaan Starlink oleh militer Iran. Namun, Departemen Pertahanan AS telah buka suara dan membantah adanya laporan tersebut.\n\n\"Tidak tahu adanya laporan kepada kantor menteri pertahanan mengenai masalah ini,\" kata pihak departemen, dikutip dari Reuters, Minggu (29/11/2026).\n\nSementara itu, SpaceX selaku induk usaha Starlink milik Musk, tidak segera menanggapi permintaan komentar terkait kabar tersebut. Langkah serupa juga diambil oleh Kementerian Luar Negeri Iran yang belum memberikan pernyataan resmi.\n\nSebagai informasi, Starlink sejatinya tidak memiliki izin beroperasi resmi di Iran. Kendati demikian, Musk sebelumnya sempat menyatakan bahwa layanan internet berbasis satelit miliknya telah aktif di negara tersebut.\n\nDi Iran sendiri, The Wall Street Journal melaporkan bahwa otoritas setempat telah memutus akses internet publik selama kerusuhan berlangsung, termasuk saat gelombang protes nasional yang menelan korban jiwa pada Januari lalu.\n\nKala itu, pemerintah AS dilaporkan sempat menyelundupkan ribuan terminal Starlink agar bisa masuk ke wilayah Iran."
-  },
-  {
-   "source": "cnbcindonesia2",
-   "getter": "auto",
-   "title": "SF Hariyanto dan Agung Gelar Tinjau Infrastruktur Keliling Pekanbaru",
-   "link": "https://www.cnbcindonesia.com/news/20261129160144-4-789491/sf-hariyanto-dan-agung-gelar-tinjau-infrastruktur-keliling-pekanbaru",
-   "pubDate": "Sun, 29 Nov 2026 16:09:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/naik-motor-keliling-pekanbaru-sf-hariyanto-dan-agung-gelar-rapat-lapangan-infrastruktur-1795945148574_169.jpeg?w=1200&amp;q=90\"/> Tinjau persiapan flyover Garuda Sakti, penanganan banjir, kemacetan, hingga perbaikan jalan oleh Pelaksana Tugas Gubernur Riau dan Wali Kota Pekanbaru. <br /><br /><br />",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 5105,
-   "content": "SF Hariyanto dan Agung Gelar Tinjau Infrastruktur Keliling Pekanbaru\n\nJakarta, CNBC Indonesia - Pelaksana Tugas Gubernur Riau, SF Hariyanto dan Wali Kota Pekanbaru, Agung Nugroho berboncengan sepeda motor menyusuri sejumlah ruas jalan untuk melihat langsung kondisi pembangunan dan persoalan infrastruktur di tengah masyarakat.\n\nKegiatan yang dikemas layaknya Sunday Morning Ride atau sunmori tersebut bukan sekadar berkendara santai. Keduanya menjadikan perjalanan itu sebagai \"rapat lapangan\" untuk membahas kondisi jalan, titik rawan banjir dan kemacetan, penataan simpang, serta sejumlah pembangunan strategis yang dipersiapkan pada 2027.\n\nSalah satu fokus utama peninjauan adalah persiapan pembangunan flyover Simpang Garuda Sakti. Infrastruktur tersebut diproyeksikan menjadi solusi untuk mengurai kemacetan di pertemuan Jalan HR Soebrantas dan Jalan Garuda Sakti.\n\nFlyover itu nantinya diharapkan dapat memisahkan arus kendaraan yang selama ini bertemu di persimpangan, sehingga lalu lintas di koridor Jalan HR Soebrantas menjadi lebih lancar.\n\n\"Flyover Simpang Garuda Sakti ini sangat penting karena kawasan tersebut menjadi salah satu titik kemacetan di Jalan HR Soebrantas. Kita ingin persiapannya benar-benar matang sehingga pembangunannya nanti dapat menjadi solusi nyata bagi masyarakat,\" ujar Agung dalam keterangan tertulis, dikutip Minggu.\n\nMenurutnya, pembangunan flyover bukan hanya untuk mengatasi kemacetan saat ini, tetapi juga mengantisipasi pertumbuhan jumlah kendaraan dan perkembangan kawasan Panam serta wilayah sekitarnya.\n\n\"Dengan adanya flyover, kita berharap Jalan HR Soebrantas tidak lagi mengalami kemacetan panjang seperti selama ini. Mobilitas masyarakat akan lebih lancar dan aktivitas ekonomi juga ikut bergerak lebih cepat,\" katanya.\n\nSF Hariyanto dan Agung turut meninjau pelebaran Jalan HR Soebrantas, penanganan kawasan Simpang SKA, pembangunan simpang sebidang Arifin Achmad-Sudirman, serta penataan bukaan jalan atau U-turn di koridor Jalan Soekarno-Hatta.\n\nTurut mendampingi Wakil Wali Kota Pekanbaru Markarius Anwar, Sekretaris Daerah Provinsi Riau Syahrial Abdi, Sekretaris Daerah Kota Pekanbaru Zulhelmi Arifin, serta sejumlah kepala organisasi perangkat daerah dari Pemprov Riau dan Pemko Pekanbaru.\n\nAgung mengatakan, SF Hariyanto sengaja diajak berkeliling menggunakan sepeda motor agar kondisi jalan, kemacetan, dan titik-titik yang dikeluhkan masyarakat dapat dilihat serta dirasakan langsung.\n\n\"Kita tidak hanya rapat di meja. Hari ini Pak Gubernur dan kami dari Pemko langsung rapat di lokasi, di tengah-tengah masyarakat. Dengan cara seperti ini, persoalannya terlihat jelas dan solusinya juga bisa langsung kita bicarakan,\" jelas Agung.\n\nDi sejumlah ruas jalan dan kawasan flyover, Agung menunjukkan kondisi jalan provinsi yang mengalami kerusakan dan membutuhkan perbaikan. Setelah melihat langsung kondisi tersebut, SF Hariyanto menyatakan kesiapan Pemprov Riau untuk menindaklanjutinya melalui pelapisan ulang atau overlay.\n\n\"Alhamdulillah, setelah melihat langsung, Pak Gubernur menyetujui agar ruas jalan provinsi yang rusak, termasuk di kawasan flyover, kembali di-overlay. Pak Gubernur kalau bekerja tidak tanggung-tanggung. Beliau ingin hasilnya benar-benar baik, tuntas, dan dirasakan masyarakat,\" tutur Agung.\n\nPenanganan banjir juga menjadi bagian penting dalam rapat lapangan tersebut. Pemko Pekanbaru mengusulkan pembangunan box crossing di Jalan Arifin Achmad, termasuk di depan Rumah Sakit Awal Bros, untuk membantu mengalirkan air dan mengurangi genangan.\n\nMasukan masyarakat terkait penataan bukaan jalan di sekitar flyover Jalan Soekarno-Hatta turut disampaikan langsung kepada Plt Gubernur Riau. Namun, Agung mengingatkan bahwa penataan di kawasan itu masih dalam tahap pengerjaan dan belum sepenuhnya selesai.\n\n\"Keluhan masyarakat tentu kami dengarkan dan kami sampaikan. Namun, pekerjaannya memang belum selesai. Setelah seluruh penataan rampung, pola lalu lintasnya akan kembali kita evaluasi bersama agar aman, lancar, dan tidak menimbulkan persoalan baru,\" jelasnya.\n\nSejumlah usulan Pemko mendapat respons positif dan disepakati untuk ditindaklanjuti melalui pembahasan teknis serta penyelarasan program Pemprov Riau dan Pemko Pekanbaru.\n\nAgung menyampaikan apresiasi atas perhatian SF Hariyanto terhadap pembangunan Kota Pekanbaru. Menurutnya, sebagai ibu kota Provinsi Riau, pembangunan Pekanbaru membutuhkan kerja sama yang kuat antara pemerintah kota dan pemerintah provinsi.\n\n\"Atas nama Pemerintah Kota dan seluruh masyarakat Pekanbaru, kami mengucapkan terima kasih kepada Pak Gubernur. Semoga Allah subhanahu wa ta'ala senantiasa memberikan beliau kesehatan, kekuatan, dan kemudahan dalam memimpin serta membangun Provinsi Riau,\" ucap Agung.\n\nPeninjauan bersama seperti ini akan kembali dilakukan untuk memastikan setiap rencana pembangunan disusun berdasarkan kondisi nyata di lapangan dan benar-benar menjawab kebutuhan masyarakat.\n\n\"Kerja sama dan koordinasi yang baik ini akan terus kita jaga. Pemerintah harus hadir, melihat langsung, mendengar masyarakat, kemudian bekerja bersama menyelesaikannya,\" tutup Agung."
-  },
-  {
-   "source": "cnbcindonesia2",
-   "getter": "auto",
-   "title": "Video: 3 Kebijakan Kunci Gaet Investasi Jumbo Perkuat Ketahanan Energi",
-   "link": "https://www.cnbcindonesia.com/news/20261127102731-8-788970/video-3-kebijakan-kunci-gaet-investasi-jumbo-perkuat-ketahanan-energi",
-   "pubDate": "Sun, 29 Nov 2026 16:00:02 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/27/gaet-investasi-jumbo-untuk-perkuat-ketahanan-energi-3-kebijakan-ini-harus-ada-1795761536736_169.png?w=1200&amp;q=90\"/> Gaet Investasi Jumbo Untuk Perkuat Ketahanan Energi, 3 Kebijakan Ini Harus Ada!",
-   "fetched_at": "2026-11-29T10:41:52+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 1689,
-   "content": "Video: 3 Kebijakan Kunci Gaet Investasi Jumbo Perkuat Ketahanan Energi\n\nJakarta, CNBC Indonesia- CNBC Indonesia menyelenggarakan CNBC Indonesia Awards 2026: Best Energy Companies sebagai bentuk apresiasi kepada sektor usaha dan industri bidang energi yang berhasil mencatatkan kinerja positif sekaligus berkontribusi dalam mendorong pertumbuhan ekonomi Indonesia.\n\nGejolak geopolitik global masih menjadi tantangan bagi distribusi dan pasokan energi dunia termasuk Indonesia yang masih mengandalkan impor minyak mentah hingga BBM dan LPG untuk memenuhi kebutuhan energi dalam negeri.\n\nWakil Ketua MPR RI, Eddy Soeparno dalam CNBC Indonesia Awards 2026: Best Energy Companies mengatakan saat ini ketahanan energi RI masih rentan mengingat kebutuhan energi masih mengandalkan impor. Sehingga saat terjadi disrupsi rantai pasok energi akibat perang Timur Tengah maka Indonesia harus memperkuat ketahanan energi.\n\nLangkah ini dilakukan melalui percepat proses transisi energi melalui energi baru dan terbarukan (EBT) serta substitusi energi fosil ke bioenergi seperti B50 bioetanol untuk menekan impor BBM.\n\nDalam upaya memperkuat pasokan energi dalam negeri, MPR RI mendorong peran pemerintah dan sektor swasta dari dalam negeri maupun asing dalam mengembangkan sumber EBT maupun infrastruktur distribusi dan transmisinya serta pengembangan stockpiling dari 20 hari menjadi 90 hari.\n\nSeperti apa upaya mendorong investasi sektor energi lewat kepastian hukum, kebijakan yang konsisten dan insentif tarif yang dibutuhkan? Selengkapnya simak ulasan Andi Shalini dengan Wakil Ketua MPR RI, Eddy Soeparno dalam CNBC Indonesia Awards 2026: Best Energy Companies, CNBC Indonesia (Jum'at, 27/11/2026)"
+   "content_chars": 2693,
+   "content": "Stok Beras RI di Akhir Tahun Bisa 4 Juta Ton, Tertinggi dalam Sejarah\n\nJakarta, CNBC Indonesia - Menteri Pertanian (Mentan) Andi Amran Sulaiman memperkirakan stok beras nasional pada akhir 2026 dapat mencapai 4 juta ton. Jika proyeksi tersebut tercapai, jumlah itu akan menjadi yang tertinggi sepanjang sejarah perberasan Indonesia sejak merdeka.\n\nAmran mengatakan perkiraan tersebut didasarkan pada perkembangan produksi dan stok beras nasional yang terus dipantau pemerintah. Dengan kondisi saat ini, dia optimistis Indonesia dapat menjaga ketersediaan beras tanpa harus bergantung pada impor.\n\n\"Stoknya di akhir tahun perkiraan saya, itu 4 juta ton. Kalau 4 juta ton di akhir tahun, ini tertinggi dalam sejarah perberasan kita, selama merdeka,\" ujar Amran kepada pewarta, Minggu (29/11/2026).\n\nDia juga menyebut peluang Indonesia tidak mengimpor beras medium pada 2026 sudah mencapai sekitar 99%. Optimisme tersebut, menurutnya, dapat berlanjut pada 2027 apabila kondisi produksi dan pola tanam tetap terjaga.\n\n\"Estimasi saya, perkiraan saya, optimisme saya, iya,\" kata Amran saat ditanya mengenai kemungkinan Indonesia tidak mengimpor beras pada 2027.\n\nMeski demikian, Amran mengingatkan proyeksi tersebut tetap bergantung pada kondisi di lapangan, terutama tidak terjadinya bencana alam yang dapat mengganggu produksi pertanian.\n\n\"Mudah-mudahan tidak ada bencana alam. Jadi sudah kelihatan dari sekarang,\" ujarnya.\n\nAmran menjelaskan, pemerintah terus mempercepat penanaman padi seiring masuknya musim hujan. Dia menyebut luas tanam yang sebelumnya sekitar 10 ribu hektare per hari kini meningkat menjadi 71 ribu hektare per hari.\n\nMenurut dia, peningkatan tersebut mencapai sekitar tujuh kali lipat dan dipantau pemerintah setiap hari melalui sistem digital.\n\nPemerintah juga menghitung kebutuhan beras nasional yang diperkirakan mencapai 2,5 juta ton per bulan. Untuk memenuhi kebutuhan tersebut, Amran menyebut diperlukan rata-rata penanaman sekitar 1 juta hektare setiap bulan.\n\nDengan pemantauan tersebut, pemerintah dapat memperkirakan produksi hingga tiga bulan ke depan berdasarkan luas tanam saat ini. Amran menilai pengawasan secara berkala penting agar kekurangan penanaman pada satu bulan dapat dikompensasi pada bulan berikutnya.\n\nDia membandingkan proyeksi stok 4 juta ton dengan kondisi stok 1 juta ton yang dinilainya berisiko bagi ketahanan pasokan beras nasional.\n\n\"Kalau hanya stoknya 1 juta, itu berbahaya. Bisa impor. Tapi sekarang 4 juta,\" kata Amran.\n\nAmran juga menyatakan persiapan pasokan pangan menjelang Natal dan Tahun Baru (Nataru) dalam kondisi aman. Selain beras, dia menyebut stok daging dinilai cukup, sementara harga telur dan ayam justru sedang rendah."
   },
   {
    "source": "partainasdem",
@@ -736,7 +766,7 @@
    "link": "https://partainasdem.id/2026/11/29/otoni-bahabol-bersama-nasdem-kami-ingin-terus-membawa-perubahan/",
    "pubDate": "Sun, 29 Nov 2026 01:18:29 +0000",
    "description": "JAKARTA (29 November): Anggota DPR Papua Pegunungan dari Daerah Pemilihan (Dapil) Yahukimo, Otoni Bahabol, menyebut Partai NasDem bukan sekadar kendaraan politik, melainkan rumah perjuangan, sahabat, sekaligus mitra untuk membangun daerah. Hal itu disampaikan Otoni saat ditemui di NasDem Tower, Jakarta Pusat, Sabtu (28/11). Menurut Otoni, Partai NasDem memiliki basis politik yang kuat di Kabupaten Yahukimo. [&#8230;]",
-   "fetched_at": "2026-11-29T10:41:47+07:00",
+   "fetched_at": "2026-11-29T18:56:07+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -751,7 +781,7 @@
    "link": "https://partainasdem.id/2026/11/28/nasdem-aceh-perluas-konsolidasi-hingga-23-kabupaten-dan-kota/",
    "pubDate": "Sat, 28 Nov 2026 00:40:00 +0000",
    "description": "JAKARTA (28 November): DPW Partai NasDem Aceh memperkuat konsolidasi organisasi hingga 23 kabupaten dan kota sebagai persiapan menghadapi Pemilu 2029. Langkah ini dilakukan melalui restrukturisasi dan pembenahan kepengurusan dari tingkat daerah hingga ranting. Ketua DPW Partai NasDem Aceh Irsan Sosiawan mengatakan, pihaknya telah membentuk tim restrukturisasi yang dibagi menjadi lima kelompok wilayah. Tim tersebut telah [&#8230;]",
-   "fetched_at": "2026-11-29T10:41:47+07:00",
+   "fetched_at": "2026-11-29T18:56:07+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -766,7 +796,7 @@
    "link": "https://partainasdem.id/2026/11/28/hadapi-cuaca-ekstrem-wibi-andrino-ingatkan-mitigasi-banjir-dan-86-titik-rawan-longsor-di-jaksel/",
    "pubDate": "Sat, 28 Nov 2026 00:04:00 +0000",
    "description": "JAKARTA (28 November): Wakil Ketua DPRD DKI Jakarta Wibi Andrino menekankan pentingnya langkah-langkah taktis untuk memitigasi banjir dan longsor dalam menghadapi musim penghujan serta cuaca ekstrem. Hal tersebut disampaikan Wibi saat rapat koordinasi penanganan banjir Komisi D DPRD DKI Jakarta bersama Wali Kota Jakarta Selatan Syafrin Liputo dan Dinas Sumber Daya Air (SDA) DKI Jakarta. [&#8230;]",
-   "fetched_at": "2026-11-29T10:41:47+07:00",
+   "fetched_at": "2026-11-29T18:56:07+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -782,7 +812,7 @@
    "link": "https://partainasdem.id/2026/11/28/perlindungan-perempuan-dan-anak-dimulai-dari-kepedulian-masyarakat/",
    "pubDate": "Fri, 27 Nov 2026 23:41:00 +0000",
    "description": "JAKARTA (28 November): Perlindungan terhadap perempuan dan anak tidak cukup hanya mengandalkan kebijakan pemerintah, tetapi juga membutuhkan kepedulian masyarakat di lingkungan sekitar. Kepekaan untuk mendengar, memahami, dan merespons keluhan korban menjadi bagian penting dalam mencegah kekerasan. Anggota Komisi E DPRD Provinsi DKI Jakarta dari Fraksi Partai NasDem Fatimah Tania Nadira Alatas mengatakan, rasa aman merupakan [&#8230;]",
-   "fetched_at": "2026-11-29T10:41:47+07:00",
+   "fetched_at": "2026-11-29T18:56:07+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -797,7 +827,7 @@
    "link": "https://partainasdem.id/2026/11/28/dini-rahmania-desak-penanganan-tuntas-kasus-kematian-siswi-sma-di-malang/",
    "pubDate": "Fri, 27 Nov 2026 22:20:00 +0000",
    "description": "SURABAYA (28 November): Anggota Komisi VIII DPR RI Fraksi Partai NasDem, Dini Rahmania, mengecam keras dugaan perundungan dan pengeroyokan yang menyebabkan seorang siswi SMA berusia 17 tahun meninggal dunia di Kota Malang, Jawa Timur. Ia menegaskan, meskipun terduga pelaku masih berusia anak, proses hukum harus tetap berjalan sesuai ketentuan Sistem Peradilan Pidana Anak (SPPA). Dini [&#8230;]",
-   "fetched_at": "2026-11-29T10:41:47+07:00",
+   "fetched_at": "2026-11-29T18:56:07+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -813,7 +843,7 @@
    "link": "https://forestinsights.id/jakarta-tanam-1-000-mangrove-untuk-aksi-iklim/?utm_source=rss&utm_medium=rss&utm_campaign=jakarta-tanam-1-000-mangrove-untuk-aksi-iklim",
    "pubDate": "Sat, 28 Nov 2026 00:35:18 +0000",
    "description": "<p>Balai Litbang Agama Jakarta (BLA Jakarta) bersama Ikatan Penyuluh Agama Republik Indonesia (IPARI) Cabang Jakarta Utara menanam sekitar 1.000 bibit mangrove dan melakukan bioremediasi sungai sebagai bagian dari upaya bersama mendorong pelestarian lingkungan. Kegiatan tersebut berlangsung pada 26 November 2026 di kawasan Hutan Lindung Angke Kapuk, Jakarta Utara. Selain penanaman mangrove, para peserta menggunakan bioenzim [&#8230;]</p>\n<p>The post <a href=\"https://forestinsights.id/jakarta-tan",
-   "fetched_at": "2026-11-29T10:41:44+07:00",
+   "fetched_at": "2026-11-29T18:56:04+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -828,7 +858,7 @@
    "link": "https://forestinsights.id/indonesia-butuh-regulasi-dan-data-emisi-metana-yang-lebih-kuat/?utm_source=rss&utm_medium=rss&utm_campaign=indonesia-butuh-regulasi-dan-data-emisi-metana-yang-lebih-kuat",
    "pubDate": "Fri, 27 Nov 2026 01:44:55 +0000",
    "description": "<p>Indonesia membutuhkan regulasi yang lebih kuat, data emisi yang andal, serta target pengurangan yang jelas untuk menekan emisi metana dari sektor energi. Emisi dari sektor tersebut diperkirakan meningkat 19 persen sejak Indonesia bergabung dengan Global Methane Pledge pada 2021. Menurut Institute for Essential Services Reform (IESR), emisi metana dari sektor energi Indonesia diperkirakan mencapai 1,29 [&#8230;]</p>\n<p>The post <a href=\"https://forestinsights.id/indonesia-butuh-regulasi-dan-da",
-   "fetched_at": "2026-11-29T10:41:44+07:00",
+   "fetched_at": "2026-11-29T18:56:04+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -843,7 +873,7 @@
    "link": "https://forestinsights.id/indonesia-targetkan-pemulihan-331-juta-hektare-lahan-gambut/?utm_source=rss&utm_medium=rss&utm_campaign=indonesia-targetkan-pemulihan-331-juta-hektare-lahan-gambut",
    "pubDate": "Fri, 27 Nov 2026 01:39:46 +0000",
    "description": "<p>Indonesia menargetkan pemulihan 3,31 juta hektare lahan gambut terdegradasi melalui penguatan koordinasi antara Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup (KLH/BPLH) dan Badan Pengelola Gambut dan Mangrove Nasional (BPGMN), setelah proyek konservasi selama enam tahun resmi berakhir. Kedua lembaga menandatangani komitmen bersama untuk mempercepat perlindungan dan pemulihan ekosistem gambut serta mangrove dalam acara penutupan proyek Integrated [&#8230;]</p>\n<p>The post <a",
-   "fetched_at": "2026-11-29T10:41:44+07:00",
+   "fetched_at": "2026-11-29T18:56:04+07:00",
    "categories": [
     "kebakaran",
     "pemerintahan"
@@ -859,7 +889,7 @@
    "link": "https://forestinsights.id/indonesia-perkuat-strategi-konservasi-badak-jawaa/?utm_source=rss&utm_medium=rss&utm_campaign=indonesia-perkuat-strategi-konservasi-badak-jawaa",
    "pubDate": "Thu, 26 Nov 2026 01:09:21 +0000",
    "description": "<p>Indonesia menyempurnakan strategi konservasi badak jawa (Rhinoceros sondaicus) yang terancam punah melalui program bertahap di Javan Rhino Study and Conservation Area (JRSCA), Ujung Kulon. Program ini bertujuan mengurangi risiko perkawinan sedarah, meningkatkan keragaman genetik, serta memperkuat kelangsungan hidup spesies tersebut dalam jangka panjang. Kementerian Kehutanan menjalankan program tersebut melalui Operasi Merah Putih, dengan tetap mempertahankan [&#8230;]</p>\n<p>The post <a href",
-   "fetched_at": "2026-11-29T10:41:44+07:00",
+   "fetched_at": "2026-11-29T18:56:04+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -871,38 +901,75 @@
   {
    "source": "bloombergtechnoz",
    "getter": "auto",
-   "title": "Cara Hadapi Krisis  Orang Inggris: Simpan Uang Tunai",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129194/cara-hadapi-krisis-orang-inggris-simpan-uang-tunai",
-   "pubDate": "Sun, 29 Nov 2026 17:00:00 +0700",
-   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2026/11/image-20261129153418.jpg\" /> Banyak orang di Inggris memilih menimbun uang tunai karena adanya peringatan krisis global. Seluruh elemen tengah bersiap.",
-   "fetched_at": "2026-11-29T10:41:42+07:00",
+   "title": "Kata Ekonom Soal Usulan OECD Agar RI Pangkas Subsidi Energi",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129203/kata-ekonom-soal-usulan-oecd-agar-ri-pangkas-subsidi-energi",
+   "pubDate": "Sun, 29 Nov 2026 22:15:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2025/07/image-20250704203337.jpg\" /> Bukan langkah bijak jika anggaran subsidi energi, khususnya BBM, diperketat, pada saat kondisi ekonomi masyarkat tengah terjepit, kata ekonom.",
+   "fetched_at": "2026-11-29T18:56:02+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 1450,
+   "content_chars": 1251,
    "video_type": "youtube",
    "video_id": "n-Fv976AHtE",
    "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
-   "content": "Ilustrasi warga Inggris saat jam-jam sibuk perkantoran. (Bloomberg)\n\nBloomberg, Data Bank of England menunjukkan bahwa rumah tangga di Inggris telah memilih mengumpulkan uang dalam bentuk tunai atau cash sebanyak £700 juta atau US$918 juta (setara Rp16,8 triliun) selama lima minggu terakhir, setelah pemerintah memperingatkan masyarakat untuk bersiap menghadapi krisis melalui kampanye “Be Ready”.\n\nJumlah uang tunai yang beredar telah meningkat sebesar £1,5 miliar sejak 22 Oktober, ketika Menteri Keamanan Dan Jarvis meminta masyarakat untuk menimbun kebutuhan pokok selama tiga hari, seperti air kemasan, makanan, radio yang dapat diisi ulang, dan uang tunai dalam bentuk koin dan uang kertas untuk bertahan jika terjadi serangan siber, cuaca ekstrem, atau keadaan darurat lainnya.\n\nPenarikan uang tunai selama lima minggu terakhir mencapai sekitar dua kali lipat dibandingkan periode yang sama dalam tiga tahun sebelumnya. Satu-satunya periode di milenium ini di mana penarikan uang tunai lebih tinggi adalah pada Oktober hingga November 2009, selama krisis keuangan.\n\nIni merupakan bukti terbaru bahwa masyarakat telah memperhatikan peringatan tersebut. Data resmi penjualan ritel pekan lalu menunjukkan lonjakan penjualan barang-barang tahan lama seperti makanan kaleng dan susu UHT. Data terpisah dari lembaga pemantau ritel Worldpanel oleh Numerator menunjukkan bahwa warga Inggris menimbun pembersih tangan, air kemasan, dan makanan kaleng."
+   "content": "Bloomberg Technoz, Jakarta - Ekonom Universitas Paramadina Wijayanto Samirin menilai rekomendasi Organisation for Economic Co-operation and Development (OECD) agar pemerintah Indonesia mengurangi subsidi energi, khususnya bahan bakar minyak (BBM), adalah tepat namun waktunya bukan sekarang.\n\nWijayanto mengatakan kenaikan harga BBM bersubsidi berisiko semakin menekan daya beli masyarakat yang saat ini masih terpuruk. Kondisi tersebut juga berpotensi memicu ketidakstabilan sosial apabila pemerintah tidak mempertimbangkan kemampuan masyarakat dalam menghadapi kenaikan harga.\n\n\"Rekomendasi tersebut benar, tetapi di saat yang salah. Jika harga BBM subsidi dinaikkan, maka daya beli masyarakat yang sudah terpuruk akan semakin terjatuh yang bisa berujung pada ketidakstabilan sosial,\" ujar Wijayanto kepada Bloomberg Technoz, Minggu (29/11/2026).\n\nMeski demikian, dia menilai penyesuaian harga BBM bersubsidi tetap diperlukan dengan catatan kondisi perekonomian sudah membaik. Pasalnya, harga BBM dan LPG bersubsidi yang selama ini dipertahankan tetap secara nominal, semakin membebani anggaran pendapatan dan belanja negara (APBN).\n\nMenurut Wijayanto, terdapat tiga alternatif yang dapat ditempuh pemerintah dalam menyesuaikan harga BBM bersubsidi."
   },
   {
    "source": "bloombergtechnoz",
    "getter": "auto",
-   "title": "Indonesia Kejar Pakta Dagang dengan Aliansi Negara Teluk",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129186/indonesia-kejar-pakta-dagang-dengan-aliansi-negara-teluk",
-   "pubDate": "Sun, 29 Nov 2026 13:00:00 +0700",
-   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2024/11/image-20241105190614.jpg\" /> Indonesia menargetkan penyelesaian perundingan dagang dengan Tunisia dan Dewan Kerja Sama Teluk atau Gulf Cooperation Council (GCC) dalam waktu dekat.",
-   "fetched_at": "2026-11-29T10:41:42+07:00",
+   "title": "Pelanggan Netflix-Prime Dikabarkan Wajib Bayar Iuran Lisensi BBC",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129200/pelanggan-netflix-prime-dikabarkan-wajib-bayar-iuran-lisensi-bbc",
+   "pubDate": "Sun, 29 Nov 2026 20:15:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2023/12/image-20231228114711.jpg\" /> Penonton layanan streaming di Inggris, termasuk Netflix dan Amazon Prime Video, akan diwajibkan membayar iuran lisensi BBC.",
+   "fetched_at": "2026-11-29T18:56:02+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 1088,
+   "content_chars": 964,
    "video_type": "youtube",
    "video_id": "n-Fv976AHtE",
    "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
-   "content": "Mendag Budi Santoso melepas kontainer ekspor produk Mayora Group di Cikupa, Banten, Selasa (5/11/2024). (Bloomberg Technoz/Andrean Kristianto)\n\nBloomberg Technoz, Jakarta - Indonesia menargetkan penyelesaian perundingan dagang dengan Tunisia dan Dewan Kerja Sama Teluk atau Gulf Cooperation Council (GCC) dalam waktu dekat.\n\nLangkah ini menjadi bagian dari upaya pemerintah memperluas akses pasar ekspor Indonesia ke berbagai negara.\n\nMenteri Perdagangan Budi Santoso mengatakan pemerintah tengah mengakselerasi sejumlah perjanjian dagang dengan mitra internasional setelah menyelesaikan kesepakatan dengan Uni Eropa, Kanada, dan Peru.\n\n\"Perjanjian dagang dengan Uni Eropa, Kanada, dan Peru telah berhasil kita selesaikan. Dalam waktu dekat, kita juga akan menyelesaikan perjanjian dagang dengan Tunisia dan GCC,\" ujar Budi saat menghadiri Rapat Kerja Nasional (Rakernas) ke-5 Kamar Entrepreneur Indonesia (KEIND) di Bandung, Jawa Barat, Jumat (27/11/2026).\n\nBudi mengatakan, perluasan akses pasar melalui perjanjian dagang perlu diikuti dengan pemanfaatan optimal oleh para pelaku usaha."
+   "content": "Pelanggan Netflix-Prime Dikabarkan Wajib Bayar Iuran Lisensi BBC\n\nBloomberg, Penonton layanan video streaming di Inggris, termasuk Netflix dan Amazon Prime Video, akan diwajibkan membayar iuran lisensi BBC berdasarkan rencana reformasi cara pendanaan lembaga penyiaran publik tersebut, dilaporkan The Sunday Times.\n\nMenteri Kebudayaan Lisa Nandy dijadwalkan mengumumkan perombakan tersebut sebelum perayaan Natal, kata surat kabar tersebut.\n\nKetentuan ini juga akan berlaku bagi pengguna Disney+, Discovery+, HBO Max, dan layanan lainnya, yang harus membayar biaya lisensi tersebut di samping biaya langganan mereka, meskipun mereka tidak menonton program BBC, tambah surat kabar tersebut, tanpa menyebutkan sumber informasi tersebut.\n\nPengenaan biaya lisensi kepada pengguna layanan streaming telah diusulkan oleh pemerintahan Partai Buruh sebelumnya di bawah kepemimpinan Keir Starmer, dikatakan oleh pihak-pihak yang mengetahui masalah ini pada awal tahun lalu."
+  },
+  {
+   "source": "bloombergtechnoz",
+   "getter": "auto",
+   "title": "BGN Targetkan CCTV Seluruh Dapur MBG Terhubung ke Pusat Awal 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129197/bgn-targetkan-cctv-seluruh-dapur-mbg-terhubung-ke-pusat-awal-2027",
+   "pubDate": "Sun, 29 Nov 2026 19:30:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2026/11/image-20261109115010.jpg\" /> Program pasang kamera pengawas atau CCTV di Satuan Pelayanan Pemenuhan Gizi (SPPG) atau dapur program Makan Bergizi Gratis (MBG).",
+   "fetched_at": "2026-11-29T18:56:02+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 1376,
+   "video_type": "youtube",
+   "video_id": "n-Fv976AHtE",
+   "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
+   "content": "BGN Targetkan CCTV Seluruh Dapur MBG Terhubung ke Pusat Awal 2027\n\nPresiden Prabowo Subianto meninjau dapur Makan Bergizi Gratis (MBG). Sumber: BPMI Setpres RI\n\nBloomberg Technoz, Jakarta - Badan Gizi Nasional (BGN) menargetkan seluruh kamera pengawas atau CCTV di Satuan Pelayanan Pemenuhan Gizi (SPPG) atau dapur program Makan Bergizi Gratis (MBG) terhubung langsung ke pusat pada awal 2027.\n\nKepala BGN Sudaryono mengatakan integrasi CCTV tersebut memungkinkan pemerintah memantau aktivitas dapur MBG secara terpusat. Melalui sistem ini, BGN dapat mengawasi kepatuhan setiap SPPG terhadap standar operasional prosedur (SOP), termasuk kehadiran petugas hingga tata cara penyimpanan bahan pangan.\n\n\"Kami sedang mengintegrasikan CCTV di setiap dapur agar bisa terkoneksi langsung ke pusat. Jadi, kami punya mata di semua dapur. SOP dijalankan atau tidak, orangnya datang atau tidak, penyimpanan bahan pangannya benar atau tidak, itu semua bisa kita lihat,\" ujar Sudaryono dikutip Minggu (29/11/2026).\n\nDia menegaskan, seluruh dapur MBG ditargetkan sudah memiliki CCTV yang terkoneksi dengan pusat pada awal tahun depan. Dengan demikian, pengawasan tidak hanya mengandalkan pemeriksaan langsung ke lapangan, tetapi juga dapat dilakukan melalui pemantauan kamera secara terpusat.\n\n\"Insyaallah, harusnya awal tahun depan semua dapur sudah terkoneksi CCTV-nya ke pusat,\" tegasnya."
+  },
+  {
+   "source": "bloombergtechnoz",
+   "getter": "auto",
+   "title": "Deretan Pesan Presiden Prabowo di Pertemuan Tahunan BI",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129189/deretan-pesan-presiden-prabowo-di-pertemuan-tahunan-bi",
+   "pubDate": "Sun, 29 Nov 2026 19:00:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2026/11/image-20261129140212.jpg\" /> Pidato Presiden Prabowo BI akhir pekan ini, mulai dari akses goreng saham oleh orang kaya hingga hingga sentil bank BUMN karena kelola uang rakyat.",
+   "fetched_at": "2026-11-29T18:56:02+07:00",
+   "categories": [
+    "kebakaran",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 1581,
+   "video_type": "youtube",
+   "video_id": "n-Fv976AHtE",
+   "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
+   "content": "Presiden Prabowo Subianto dan para pejabat Bank Indonesia. (dok: BI)\n\nBloomberg Technoz, Jakarta - Presiden Prabowo Subianto menyampaikan sejumlah pesan kepada otoritas keuangan dan pelaku usaha dalam Pertemuan Tahunan Bank Indonesia (PTBI) 2026 di Jakarta, Jumat (27/11/2026). Mulai dari pentingnya Bank Indonesia menjaga kepentingan nasional meski berstatus independen, meminta bank pemerintah mengelola uang rakyat secara bertanggung jawab, hingga memperingatkan pelaku manipulasi saham dan korporasi yang terlibat kebakaran hutan dan lahan (karhutla).\n\nDalam pidatonya, Prabowo juga menekankan pentingnya nasionalisme bagi para pemimpin lembaga keuangan negara. Dia mengingatkan bahwa setiap lembaga negara harus bekerja untuk kepentingan bangsa dan tidak boleh menyalahgunakan kewenangan.\n\nPada awalnya, Prabowo meminta Bank Indonesia (BI) tetap mengutamakan kepentingan bangsa dalam menjalankan tugasnya, meskipun bank sentral memiliki status independen. Prabowo kemudian turut mengapresiasi kepemimpinan Gubernur BI Destry Damayanti yang dinilai mampu membangun koordinasi dan kerja sama dengan lembaga pemerintahan lainnya.\n\n\"Ada pandangan seolah-olah BI itu independen. Memang kita menghendaki BI itu independen, benar, tapi Bangsa Indonesia juga membutuhkan bank yang selalu menjaga kepentingan bangsa,\" ujar Prabowo.\n\nMenurutnya, pekerjaan bank sentral tidak ringan, terutama karena harus mengelola kebijakan di negara dengan wilayah dan perekonomian yang besar. Karena itu, para pemimpin lembaga keuangan negara perlu memiliki wawasan nasionalisme dan jiwa patriotisme."
   },
   {
    "source": "radenintan",
@@ -911,7 +978,7 @@
    "link": "https://www.radenintan.ac.id/tutup-rangkaian-ngopi-ftk-uin-ril-dan-komisi-viii-dpr-ri-perluas-jangkauan-pendidikan-islam/",
    "pubDate": "Thu, 26 Nov 2026 11:45:08 +0000",
    "description": "Bandar Lampung (Humas UIN RIL) – Fakultas Tarbiyah dan Keguruan (FTK) UIN RIL (RIL) bersama Komisi VIII DPR RI dan...",
-   "fetched_at": "2026-11-29T10:41:40+07:00",
+   "fetched_at": "2026-11-29T18:56:00+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -926,7 +993,7 @@
    "link": "https://www.radenintan.ac.id/ftk-uin-ril-dan-komisi-viii-dpr-ri-bahas-transformasi-dan-masa-depan-ptki/",
    "pubDate": "Thu, 26 Nov 2026 11:40:41 +0000",
    "description": "Bandar Lampung (Humas UIN RIL) – Perguruan Tinggi Keagamaan Islam (PTKI) perlu mengubah orientasi pendidikan dari sekadar penyusunan mata kuliah...",
-   "fetched_at": "2026-11-29T10:41:40+07:00",
+   "fetched_at": "2026-11-29T18:56:00+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -937,92 +1004,182 @@
   {
    "source": "fajar",
    "getter": "auto",
-   "title": "Anggota DPR Unru Baso Lengkapi Dukungan Sugiono Jadi Wakil Presiden",
-   "link": "https://fajar.co.id/2026/11/29/anggota-dpr-unru-baso-lengkapi-dukungan-sugiono-jadi-wakil-presiden/",
-   "pubDate": "Sun, 29 Nov 2026 06:39:20 +0000",
-   "description": "FAJAR.CO.ID — Di tengah dinamika politik nasional dan tantangan Indonesia yang semakin kompleks, Anggota DPR...",
-   "fetched_at": "2026-11-29T10:41:34+07:00",
+   "title": "Pemilihan Wapres Pengganti Gibran di MPR, Anies Baswedan: Votinglah Secara Terbuka",
+   "link": "https://fajar.co.id/2026/11/29/pemilihan-wapres-pengganti-gibran-di-mpr-anies-baswedan-votinglah-secara-terbuka/",
+   "pubDate": "Sun, 29 Nov 2026 15:28:21 +0000",
+   "description": "Tokoh Nasional, Politisi, sekaligus Calon Presiden di Pemilu 2024, Anies Baswedan. (Dokumentasi: Istimewa).",
+   "fetched_at": "2026-11-29T18:55:56+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 111,
-   "content": "FAJAR.CO.ID — Di tengah dinamika politik nasional dan tantangan Indonesia yang semakin kompleks, Anggota DPR..."
+   "content_chars": 107,
+   "content": "Tokoh Nasional, Politisi, sekaligus Calon Presiden di Pemilu 2024, Anies Baswedan. (Dokumentasi: Istimewa)."
+  },
+  {
+   "source": "fajar",
+   "getter": "auto",
+   "title": "Anies Baswedan Dorong Voting Terbuka di MPR: Suara Wakil Rakyat Bukan Milik Pribadi",
+   "link": "https://fajar.co.id/2026/11/29/anies-baswedan-dorong-voting-terbuka-di-mpr-suara-wakil-rakyat-bukan-milik-pribadi/",
+   "pubDate": "Sun, 29 Nov 2026 15:06:05 +0000",
+   "description": "FAJAR.CO.ID, JAKARTA &#8212; Anies Baswedan mendorong transparansi dalam mekanisme pemilihan Wakil Presiden (Wapres) pengganti Gibran...",
+   "fetched_at": "2026-11-29T18:55:56+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 136,
+   "content": "FAJAR.CO.ID, JAKARTA &#8212; Anies Baswedan mendorong transparansi dalam mekanisme pemilihan Wakil Presiden (Wapres) pengganti Gibran..."
+  },
+  {
+   "source": "fajar",
+   "getter": "auto",
+   "title": "Anies Baswedan Minta MPR Gelar Voting Terbuka saat Pemilihan Wapres 11 Desember 2026",
+   "link": "https://fajar.co.id/2026/11/29/anies-baswedan-minta-mpr-gelar-voting-terbuka-saat-pemilihan-wapres-11-desember-2026/",
+   "pubDate": "Sun, 29 Nov 2026 14:23:31 +0000",
+   "description": "FAJAR.CO.ID, JAKARTA – Mantan Gubernur DKI Jakarta Anies Baswedan meminta Majelis Permusyawaratan Rakyat (MPR) RI...",
+   "fetched_at": "2026-11-29T18:55:56+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 116,
+   "content": "FAJAR.CO.ID, JAKARTA – Mantan Gubernur DKI Jakarta Anies Baswedan meminta Majelis Permusyawaratan Rakyat (MPR) RI..."
+  },
+  {
+   "source": "wartaekonomi",
+   "getter": "auto",
+   "title": "Mentan Amran: 2027 Indonesia Tak Akan Impor Beras Lagi, Ini Syarat dan Hitungannya",
+   "link": "https://wartaekonomi.co.id/read651232/mentan-amran-2027-indonesia-tak-akan-impor-beras-lagi-ini-syarat-dan-hitungannya",
+   "pubDate": "Mon, 30 Nov 2026 01:40:00 +0700",
+   "description": "Menteri Pertanian (Mentan) Andi Amran Sulaiman optimistis pemerintah kembali tidak akan mengimpor beras pada tahun 2027. Begini perhitungannya",
+   "fetched_at": "2026-11-29T18:55:54+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 142,
+   "content": "Menteri Pertanian (Mentan) Andi Amran Sulaiman optimistis pemerintah kembali tidak akan mengimpor beras pada tahun 2027. Begini perhitungannya"
+  },
+  {
+   "source": "wartaekonomi",
+   "getter": "auto",
+   "title": "Kawal Kasus Perundungan Silva, Komisi III DPR Bakal ke Malang",
+   "link": "https://wartaekonomi.co.id/read651228/kawal-kasus-perundungan-silva-komisi-iii-dpr-bakal-ke-malang",
+   "pubDate": "Mon, 30 Nov 2026 00:30:00 +0700",
+   "description": "Kunjungan itu bertujuan mengawal pemenuhan keadilan bagi Silva dan keluarganya serta memastikan para pelaku mendapatkan hukuman berat sesuai hukum yang berlaku.",
+   "fetched_at": "2026-11-29T18:55:54+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 160,
+   "content": "Kunjungan itu bertujuan mengawal pemenuhan keadilan bagi Silva dan keluarganya serta memastikan para pelaku mendapatkan hukuman berat sesuai hukum yang berlaku."
   },
   {
    "source": "beritajatim",
    "getter": "auto",
-   "title": "Fraksi PDIP Desak Pemprov Jatim Jaga Akses Modal UMKM di Tengah BI-Rate 6 Persen",
-   "link": "https://beritajatim.com/fraksi-pdip-desak-pemprov-jatim-jaga-akses-modal-umkm-di-tengah-bi-rate-6-persen",
-   "pubDate": "Sun, 29 Nov 2026 10:12:02 +0000",
-   "description": "<a href=\"https://beritajatim.com/fraksi-pdip-desak-pemprov-jatim-jaga-akses-modal-umkm-di-tengah-bi-rate-6-persen\" title=\"Fraksi PDIP Desak Pemprov Jatim Jaga Akses Modal UMKM di Tengah BI-Rate 6 Persen\" rel=\"nofollow\"><img width=\"1536\" height=\"1024\" src=\"https://beritajatim.com/wp-content/uploads/2026/11/IMG_9764.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async",
-   "fetched_at": "2026-11-29T10:41:31+07:00",
+   "title": "Komisi III DPR RI Besok ke Malang, Kawal Keadilan Kasus Almarhumah Silva",
+   "link": "https://beritajatim.com/komisi-iii-dpr-ri-besok-ke-malang-kawal-keadilan-kasus-almarhumah-silva",
+   "pubDate": "Sun, 29 Nov 2026 13:56:39 +0000",
+   "description": "<a href=\"https://beritajatim.com/komisi-iii-dpr-ri-besok-ke-malang-kawal-keadilan-kasus-almarhumah-silva\" title=\"Komisi III DPR RI Besok ke Malang, Kawal Keadilan Kasus Almarhumah Silva\" rel=\"nofollow\"><img width=\"520\" height=\"368\" src=\"https://beritajatim.com/wp-content/uploads/2026/11/4-666-1.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"https://be",
+   "fetched_at": "2026-11-29T18:55:53+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
    "content_chars": 500,
-   "content": "<a href=\"https://beritajatim.com/fraksi-pdip-desak-pemprov-jatim-jaga-akses-modal-umkm-di-tengah-bi-rate-6-persen\" title=\"Fraksi PDIP Desak Pemprov Jatim Jaga Akses Modal UMKM di Tengah BI-Rate 6 Persen\" rel=\"nofollow\"><img width=\"1536\" height=\"1024\" src=\"https://beritajatim.com/wp-content/uploads/2026/11/IMG_9764.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async"
+   "content": "<a href=\"https://beritajatim.com/komisi-iii-dpr-ri-besok-ke-malang-kawal-keadilan-kasus-almarhumah-silva\" title=\"Komisi III DPR RI Besok ke Malang, Kawal Keadilan Kasus Almarhumah Silva\" rel=\"nofollow\"><img width=\"520\" height=\"368\" src=\"https://beritajatim.com/wp-content/uploads/2026/11/4-666-1.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"https://be"
+  },
+  {
+   "source": "beritajatim",
+   "getter": "auto",
+   "title": "Pemkab Jember Fokus Pelayanan Publik dan Infrasstruktur pada 2027",
+   "link": "https://beritajatim.com/pemkab-jember-fokus-pelayanan-publik-dan-infrasstruktur-pada-2027",
+   "pubDate": "Sun, 29 Nov 2026 13:48:24 +0000",
+   "description": "<a href=\"https://beritajatim.com/pemkab-jember-fokus-pelayanan-publik-dan-infrasstruktur-pada-2027\" title=\"Pemkab Jember Fokus Pelayanan Publik dan Infrasstruktur pada 2027\" rel=\"nofollow\"><img width=\"585\" height=\"389\" src=\"https://beritajatim.com/wp-content/uploads/2026/11/4-669-1.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"https://beritajatim.com",
+   "fetched_at": "2026-11-29T18:55:53+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 500,
+   "content": "<a href=\"https://beritajatim.com/pemkab-jember-fokus-pelayanan-publik-dan-infrasstruktur-pada-2027\" title=\"Pemkab Jember Fokus Pelayanan Publik dan Infrasstruktur pada 2027\" rel=\"nofollow\"><img width=\"585\" height=\"389\" src=\"https://beritajatim.com/wp-content/uploads/2026/11/4-669-1.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"https://beritajatim.com"
+  },
+  {
+   "source": "akurat",
+   "getter": "auto",
+   "title": "Presiden Prabowo: Saya Dicaci Maki Listyo Sigit, Dia Mau Bunuh Saya",
+   "link": "https://www.akurat.co/hukum/910788/presiden-prabowo-saya-dicaci-maki-listyo-sigit-dia-mau-bunuh-saya",
+   "pubDate": "Sun, 29 Nov 2026 22:16:49 +0700",
+   "description": "",
+   "fetched_at": "2026-11-29T18:55:53+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 0,
+   "content": ""
   },
   {
    "source": "harianjogja",
    "getter": "auto",
-   "title": "Pemerintah Perluas Layanan Ring Jantung, Target Operasi di 38 Provinsi",
-   "link": "https://news.harianjogja.com/r-1280753/pemerintah-perluas-layanan-ring-jantung-target-operasi-di-38-provinsi",
-   "pubDate": "Sun, 29 Nov 2026 17:27:02 +0700",
-   "description": "Pemerintah memperluas layanan ring jantung ke 210 kabupaten/kota. Layanan operasi jantung terbuka kini tersedia di 30 provinsi.",
-   "fetched_at": "2026-11-29T10:41:29+07:00",
+   "title": "Harga Minyak Dunia 2027 Diprediksi Masih Bergejolak, APBN Perlu Waspada",
+   "link": "https://ekbis.harianjogja.com/r-1280795/harga-minyak-dunia-2027-diprediksi-masih-bergejolak-apbn-perlu-waspada",
+   "pubDate": "Sun, 29 Nov 2026 23:37:02 +0700",
+   "description": "Harga minyak dunia 2027 diprediksi berkisar US$85-US$95 per barel. Pemerintah diminta menyiapkan skenario APBN yang lebih hati-hati.",
+   "fetched_at": "2026-11-29T18:55:51+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 127,
-   "content": "Pemerintah memperluas layanan ring jantung ke 210 kabupaten/kota. Layanan operasi jantung terbuka kini tersedia di 30 provinsi."
+   "content_chars": 132,
+   "content": "Harga minyak dunia 2027 diprediksi berkisar US$85-US$95 per barel. Pemerintah diminta menyiapkan skenario APBN yang lebih hati-hati."
   },
   {
    "source": "jpnn",
    "getter": "auto",
-   "title": "Partai Hanura Incar Tiga Kursi DPR RI dari Jawa Barat pada Pemilu 2029",
-   "link": "https://www.jpnn.com/news/partai-hanura-incar-tiga-kursi-dpr-ri-dari-jawa-barat-pada-pemilu-2029",
-   "pubDate": "Sun, 29 Nov 2026 17:29:29 +0700",
-   "description": "<img src=\"https://cloud.jpnn.com/photo/arsip/normal/2026/11/29/ketua-tim-task-force-dpp-sekaligus-wakil-ketua-umum-partai-h-78cj.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, BANDUNG - Partai Hanura mulai membenahi infrastruktur partai lebih awal menjelang verifikasi Komisi Pemilihan Umum (KPU) pada 2027 guna mengejar target minimal 4,5 juta suara nasional dalam <a href=\"https://www.jpnn.com/tag/pemilu-2029\" title=\"Semua artikel tentang Pemilu 2029\">Pemilu 2029",
-   "fetched_at": "2026-11-29T10:41:27+07:00",
+   "title": "Ketum Golkar Bahlil Bicara Calon Wapres di Hadapan Prabowo",
+   "link": "https://www.jpnn.com/news/ketum-golkar-bahlil-bicara-calon-wapres-di-hadapan-prabowo",
+   "pubDate": "Sun, 29 Nov 2026 22:58:35 +0700",
+   "description": "<img src=\"https://cloud.jpnn.com/photo/galeri/watermark/2026/06/29/menteri-esdm-bahlil-lahadalia-menyampaikan-keterangan-pers-u-nbxz.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, BOGOR - Ketua Umum Partai Golkar <a href=\"https://www.jpnn.com/tag/bahlil-lahadalia\" title=\"Semua artikel tentang Bahlil Lahadalia\">Bahlil Lahadalia</a> di hadapan Presiden <a href=\"https://www.jpnn.com/tag/prabowo\" title=\"Semua artikel tentang Prabowo\">Prabowo</a> Subianto berbicara&n",
+   "fetched_at": "2026-11-29T18:55:49+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
    "content_chars": 500,
-   "content": "<img src=\"https://cloud.jpnn.com/photo/arsip/normal/2026/11/29/ketua-tim-task-force-dpp-sekaligus-wakil-ketua-umum-partai-h-78cj.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, BANDUNG - Partai Hanura mulai membenahi infrastruktur partai lebih awal menjelang verifikasi Komisi Pemilihan Umum (KPU) pada 2027 guna mengejar target minimal 4,5 juta suara nasional dalam <a href=\"https://www.jpnn.com/tag/pemilu-2029\" title=\"Semua artikel tentang Pemilu 2029\">Pemilu 2029"
+   "content": "<img src=\"https://cloud.jpnn.com/photo/galeri/watermark/2026/06/29/menteri-esdm-bahlil-lahadalia-menyampaikan-keterangan-pers-u-nbxz.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, BOGOR - Ketua Umum Partai Golkar <a href=\"https://www.jpnn.com/tag/bahlil-lahadalia\" title=\"Semua artikel tentang Bahlil Lahadalia\">Bahlil Lahadalia</a> di hadapan Presiden <a href=\"https://www.jpnn.com/tag/prabowo\" title=\"Semua artikel tentang Prabowo\">Prabowo</a> Subianto berbicara&n"
   },
   {
    "source": "sindonews",
    "getter": "auto",
-   "title": "Saran Anies soal Pemilihan Wapres di MPR: Votinglah Secara Terbuka",
-   "link": "https://nasional.sindonews.com/read/1777625/12/saran-anies-soal-pemilihan-wapres-di-mpr-votinglah-secara-terbuka-1795947086",
-   "pubDate": "Sun, 29 Nov 2026 17:31:06 +0700",
-   "description": "Tokoh nasional yang juga Calon Presiden 2024 Anies Baswedan menyarankan agar pemilihan wakil presiden di MPR RI dilakukan dengan mekanisme voting terbuka.",
-   "fetched_at": "2026-11-29T10:41:25+07:00",
+   "title": "Golkar Ikut Keputusan Prabowo soal Wapres Baru, Bahlil: Dua Sahabat Saya Ini Paten, Pak",
+   "link": "https://nasional.sindonews.com/read/1777713/12/golkar-ikut-keputusan-prabowo-soal-wapres-baru-bahlil-dua-sahabat-saya-ini-paten-pak-1795965089",
+   "pubDate": "Sun, 29 Nov 2026 22:15:36 +0700",
+   "description": "Bahlil Lahadalia menyerahkan sepenuhnya keputusan pemilihan wapres kepada Presiden Prabowo Subianto. Bahlil menilai dua cawapres yang diusulkan ke MPR paten.",
+   "fetched_at": "2026-11-29T18:55:48+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 154,
-   "content": "Tokoh nasional yang juga Calon Presiden 2024 Anies Baswedan menyarankan agar pemilihan wakil presiden di MPR RI dilakukan dengan mekanisme voting terbuka."
+   "content_chars": 157,
+   "content": "Bahlil Lahadalia menyerahkan sepenuhnya keputusan pemilihan wapres kepada Presiden Prabowo Subianto. Bahlil menilai dua cawapres yang diusulkan ke MPR paten."
   },
   {
-   "source": "sindonews",
+   "source": "inews",
    "getter": "auto",
-   "title": "Ibadah Haji 2027, Pemerintah Bentuk Daker Armuzna",
-   "link": "https://nasional.sindonews.com/read/1777601/15/ibadah-haji-2027-pemerintah-bentuk-daker-armuzna-1795939875",
-   "pubDate": "Sun, 29 Nov 2026 15:59:41 +0700",
-   "description": "Kebijakan ini diambil guna mengatasi kendala mobilitas dan mencegah terjadinya kekosongan petugas di titik-titik krusial saat puncak haji berlangsung.",
-   "fetched_at": "2026-11-29T10:41:25+07:00",
+   "title": "Prabowo Ungkap Pemufakatan Jahat Listyo Sigit Cs: Mereka Tak Mau Pemerintah Bekerja untuk Rakyat",
+   "link": "https://www.inews.id/news/nasional/prabowo-ungkap-pemufakatan-jahat-listyo-sigit-cs-mereka-tak-mau-pemerintah-bekerja-untuk-rakyat",
+   "pubDate": "Sun, 29 Nov 2026 22:26:00 +0700",
+   "description": "Presiden Prabowo mengaku kaget adanya dugaan pemufakatan jahat di balik kasus dugaan makar terkait penyadapan ilegal yang menyeret Listyo Sigit Cs.",
+   "fetched_at": "2026-11-29T18:55:48+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 150,
-   "content": "Kebijakan ini diambil guna mengatasi kendala mobilitas dan mencegah terjadinya kekosongan petugas di titik-titik krusial saat puncak haji berlangsung."
+   "content_chars": 147,
+   "content": "Presiden Prabowo mengaku kaget adanya dugaan pemufakatan jahat di balik kasus dugaan makar terkait penyadapan ilegal yang menyeret Listyo Sigit Cs."
   },
   {
    "source": "katadata",
@@ -1031,7 +1188,7 @@
    "link": "https://katadata.co.id/berita/nasional/6b0beb8638da6/anwar-ibrahim-respons-lobi-prabowo-untuk-tambah-cabang-sea-games-2027",
    "pubDate": "Sun, 29 Nov 2026 16:08:00 +0700",
    "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2025/12/18/Update_Perolehan_Medali_SEA_Games_2025-2025_12_18-14_54_16_d1cc346c848b253c99bd5a4d9c039fbb_620x413_thumb.jpg\" alt=\"Update Perolehan Medali SEA Games 2025\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Malaysia membuka peluang penambahan cabang olahraga pada SEA Games 2027 menyusul upaya diplomasi Presiden RI Prabowo Subianto dengan Perdana Menteri Malaysia Anwar Ibrahim.</p>",
-   "fetched_at": "2026-11-29T10:41:24+07:00",
+   "fetched_at": "2026-11-29T18:55:46+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -1042,26 +1199,11 @@
   {
    "source": "katadata",
    "getter": "auto",
-   "title": "Anggota Komisi VII DPR RI Minta Pasokan Jagung untuk Pakan Unggas Dievaluasi",
-   "link": "https://katadata.co.id/berita/nasional/6b0ba678e85c4/anggota-komisi-vii-dpr-ri-minta-pasokan-jagung-untuk-pakan-unggas-dievaluasi",
-   "pubDate": "Sun, 29 Nov 2026 11:46:00 +0700",
-   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/29/Anggota_Komisi_VII_DPR_RI_Bambang_Haryo_Soekartono-2026_11_29-11_13_15_ee657c8c0d39a4b67f747b1005e5d6c1_620x413_thumb.jpg\" alt=\"Anggota Komisi VII DPR RI Bambang Haryo Soekartono\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Anggota Komisi VII DPR RI Bambang Haryo Soekartono menyoroti pasokan jagung untuk industri pakan unggas, yang perlu diimbangi dengan meningkatnya kebutuhan ayam seiring pelaksanaan program MBG.</",
-   "fetched_at": "2026-11-29T10:41:24+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 500,
-   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/29/Anggota_Komisi_VII_DPR_RI_Bambang_Haryo_Soekartono-2026_11_29-11_13_15_ee657c8c0d39a4b67f747b1005e5d6c1_620x413_thumb.jpg\" alt=\"Anggota Komisi VII DPR RI Bambang Haryo Soekartono\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Anggota Komisi VII DPR RI Bambang Haryo Soekartono menyoroti pasokan jagung untuk industri pakan unggas, yang perlu diimbangi dengan meningkatnya kebutuhan ayam seiring pelaksanaan program MBG.</"
-  },
-  {
-   "source": "katadata",
-   "getter": "auto",
    "title": "Wakil Ketua DPR Saan Bantu Pemulihan Tambun Selatan Terdampak Puting Beliung",
    "link": "https://katadata.co.id/berita/daerah/6b0ba9a85f58c/wakil-ketua-dpr-saan-bantu-pemulihan-tambun-selatan-terdampak-puting-beliung",
    "pubDate": "Sun, 29 Nov 2026 11:46:00 +0700",
    "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/29/Wakil_Ketua_DPR_RI_Saan_Mustopa_kiri-2026_11_29-11_26_48_56255483738ff3fbbad36f42c48ee8c2_620x413_thumb.jpg\" alt=\"Wakil Ketua DPR RI Saan Mustopa (kiri) \" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Wakil Ketua DPR Saan Mustopa menyalurkan bantuan bagi warga Tambun Selatan di Kabupaten Bekasi yang terdampak puting beliung. Sekitar 20 rumah serta sejumlah fasilitas umum mengalami kerusakan.</p>",
-   "fetched_at": "2026-11-29T10:41:24+07:00",
+   "fetched_at": "2026-11-29T18:55:46+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -1077,13 +1219,43 @@
    "link": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/6b0b9f15acd72/elektrifikasi-bus-di-daerah-perlu-dukungan-komitmen-pemda",
    "pubDate": "Sun, 29 Nov 2026 10:42:00 +0700",
    "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/29/Bus_listrik_Trans_Semarang-2026_11_29-10_33_18_980606797649c8250bd8cf5d7b43f844_620x413_thumb.jpg\" alt=\"Bus listrik Trans Semarang\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Pemerintah Kota Semarang mengalokasikan minimal 5% dari APBD untuk mendukung program elektrifikasi di sektor transportasi. </p>",
-   "fetched_at": "2026-11-29T10:41:24+07:00",
+   "fetched_at": "2026-11-29T18:55:46+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
    "content_chars": 384,
    "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/29/Bus_listrik_Trans_Semarang-2026_11_29-10_33_18_980606797649c8250bd8cf5d7b43f844_620x413_thumb.jpg\" alt=\"Bus listrik Trans Semarang\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Pemerintah Kota Semarang mengalokasikan minimal 5% dari APBD untuk mendukung program elektrifikasi di sektor transportasi. </p>"
+  },
+  {
+   "source": "republika",
+   "getter": "auto",
+   "title": "MUI Tangguhkan Keterlibatan LDII, DPR Minta Kriteria Pembinaan Dibuka ke Publik",
+   "link": "https://news.republika.co.id/berita/tp9nvi522/mui-tangguhkan-keterlibatan-ldii-dpr-minta-kriteria-pembinaan-dibuka-ke-publik",
+   "pubDate": "Sun, 29 Nov 2026 23:51:00 +0700",
+   "description": "JAKARTA &ndash; Keputusan Musyawarah Kerja Nasional (Mukernas) II Majelis Ulama Indonesia (MUI) 2026 yang menangguhkan keterlibatan individu maupun unsur terafiliasi Lembaga Dakwah Islam Indonesia (LDII) dalam kepengurusan MUI di...",
+   "fetched_at": "2026-11-29T18:55:45+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 232,
+   "content": "JAKARTA &ndash; Keputusan Musyawarah Kerja Nasional (Mukernas) II Majelis Ulama Indonesia (MUI) 2026 yang menangguhkan keterlibatan individu maupun unsur terafiliasi Lembaga Dakwah Islam Indonesia (LDII) dalam kepengurusan MUI di..."
+  },
+  {
+   "source": "republika",
+   "getter": "auto",
+   "title": "Anggota DPR: Jangan Abaikan Hak Keluarga Siswi SMA Malang Dapat Keadilan, Polisi Harus Adil",
+   "link": "https://rejogja.republika.co.id/berita/tp9unx282/anggota-dpr-jangan-abaikan-hak-keluarga-siswi-sma-malang-dapat-keadilan-polisi-harus-adil",
+   "pubDate": "Sun, 29 Nov 2026 23:30:00 +0700",
+   "description": "MALANG -- Anggota Komisi VII DPR RI Novita Hardini meminta aparat penegak hukum mengusut tuntas kasus kematian Silva, siswi SMA di Kota Malang, Jawa Timur. Permintaan itu guna memastikan...",
+   "fetched_at": "2026-11-29T18:55:45+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 189,
+   "content": "MALANG -- Anggota Komisi VII DPR RI Novita Hardini meminta aparat penegak hukum mengusut tuntas kasus kematian Silva, siswi SMA di Kota Malang, Jawa Timur. Permintaan itu guna memastikan..."
   }
  ]
 }
