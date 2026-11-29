@@ -1,22 +1,83 @@
 {
- "updated_at": "2026-11-29T05:28:59+07:00",
+ "updated_at": "2026-11-29T10:34:42+07:00",
  "category": "bencana",
- "count": 6,
+ "count": 10,
  "articles": [
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Banjir Besar Terjang Peru, Ribuan Keluarga Terisolasi | Fokus",
+   "link": "https://www.vidio.com/watch/9777481-banjir-besar-terjang-peru-ribuan-keluarga-terisolasi-fokus",
+   "pubDate": "Sun, 29 Nov 2026 08:42:12 +0700",
+   "description": "Hujan deras yang melanda wilayah Piura, Peru bagian utara, memicu banjir hingga mengisolasi ribuan keluarga. Otoritas setempat mengerahkan tim penyelamat untuk mengevakuasi warga yang terdampak.",
+   "fetched_at": "2026-11-29T02:18:34+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 194,
+   "content": "Hujan deras yang melanda wilayah Piura, Peru bagian utara, memicu banjir hingga mengisolasi ribuan keluarga. Otoritas setempat mengerahkan tim penyelamat untuk mengevakuasi warga yang terdampak."
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Petugas Sisir Titik Longsor, Cari Korban Hilang | Liputan 6",
+   "link": "https://www.vidio.com/watch/9777419-petugas-sisir-titik-longsor-cari-korban-hilang-liputan-6",
+   "pubDate": "Sun, 29 Nov 2026 08:32:31 +0700",
+   "description": "Pencarian hari kedua terhadap seorang warga yang hilang tertimbun longsor di Garut, Jawa Barat, kembali dilakukan tim SAR gabungan pada Sabtu.",
+   "fetched_at": "2026-11-29T02:18:34+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 142,
+   "content": "Pencarian hari kedua terhadap seorang warga yang hilang tertimbun longsor di Garut, Jawa Barat, kembali dilakukan tim SAR gabungan pada Sabtu."
+  },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Longsor Terjang Banjarnegara, 6 Warga Tertimbun Masih Dicari Petugas",
-   "link": "https://www.cnbcindonesia.com/news/20261128205000-4-789380/longsor-terjang-banjarnegara-6-warga-tertimbun-masih-dicari-petugas",
-   "pubDate": "Sat, 28 Nov 2026 20:55:38 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/28/tim-gabungan-tengah-membersihkan-sisa-material-longsor-dengan-alat-berat-di-kabupaten-banjarnegara-provinsi-jawa-tengah-pada-s-1795874059728_169.jpeg?w=1200&amp;q=90\"/> Hujan lebat di Banjarnegara menyebabkan tanah longsor, enam warga tertimbun. Tim gabungan BPBD dan Basarnas terus lakukan pencarian dan evakuasi korban.",
-   "fetched_at": "2026-11-28T21:13:35+07:00",
+   "title": "Gempa M 5,2 Guncang Melonguane Sulut, Ini Keterangan BMKG",
+   "link": "https://www.cnbcindonesia.com/news/20261129084422-4-789426/gempa-m-52-guncang-melonguane-sulut-ini-keterangan-bmkg",
+   "pubDate": "Sun, 29 Nov 2026 08:46:14 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/29/gempa-sulut-1795916647100_169.jpeg?w=1200&amp;q=90\"/> Gempa M 5,2 mengguncang Melonguane, Sulawesi Utara, pada 29/11/2026. Simak!",
+   "fetched_at": "2026-11-29T02:18:26+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 529,
+   "content": "Jakarta, CNBC Indonesia - Gempa dengan kekautan M 5,2 mengguncang wilayah Melonguane, Sulawesi Utara, pada hari ini, Minggu (29/11/2026). BMKG mencatat gempa terjadi pada pukul 08:30:49 WIB.\n\nSumber gempa berada pada kedalaman 10 kilometer. Adapun keterangan awal BMKG menyebut gempa ini tidak berpotensi tsunami.\n\nNamun, BMKG meminta warga tetap waspada. \"Hati-hati terhadap gempa bumi susulan yang mungkin terjadi,\" tulis BMKG dalam keterangannya.\n\nBelum ada laporan lebih lanjut terkait dampak kerusakan akibat gempa tersebut."
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Gempa Beruntun Guncang LA, Pesawat Batal Mendarat-Kaca Bandara Pecah",
+   "link": "https://www.cnbcindonesia.com/news/20261129072104-4-789409/gempa-beruntun-guncang-la-pesawat-batal-mendarat-kaca-bandara-pecah",
+   "pubDate": "Sun, 29 Nov 2026 07:30:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2023/03/28/ilustrasi-gempa-getty-imagesistockphotopetrovich9_169.jpeg?w=1200&amp;q=90\"/> Gempa magnitudo 5,0 mengguncang lepas pantai California, memicu kepanikan di Los Angeles dan membatalkan pendaratan pesawat.",
+   "fetched_at": "2026-11-29T02:18:26+07:00",
+   "categories": [
+    "bencana",
+    "kebakaran"
+   ],
+   "content_status": "full",
+   "content_chars": 3700,
+   "content": "Gempa Beruntun Guncang LA, Pesawat Batal Mendarat-Kaca Bandara Pecah\n\nJakarta, CNBC Indonesia - Gempa bumi berkekuatan M 5.0 yang diikuti serangkaian gempa susulan mengguncang lepas pantai California selatan, Amerika Serikat (AS), pada Sabtu (28/11/2026) waktu setempat. Guncangan kuat tersebut sempat memicu kepanikan di wilayah Los Angeles hingga memaksa sebuah pesawat penumpang membatalkan pendaratan serta memecahkan kaca di bandara setempat.\n\nSurvei Geologi Amerika Serikat (USGS) melaporkan, pusat gempa berada di lepas pantai Manhattan Beach, tidak jauh dari Los Angeles.\n\nBerdasarkan rekaman video dari lokasi kejadian, guncangan awal memaksa pesawat milik maskapai Delta Airlines membatalkan pendaratan (go-around) tepat saat hendak menyentuh landasan pacu Bandara Internasional Los Angeles (LAX). Kru pesawat diperintahkan segera naik kembali untuk mengantisipasi potensi keretakan pada aspal landasan akibat gempa.\n\nWali Kota Los Angeles Karen Bass memuji keputusan cepat tersebut. \"Itu benar-benar tindakan yang tepat, karena bagaimana mereka bisa tahu kondisinya sebelum landasan pacu diperiksa?\" ujarnya kepada Fox News, dikutip dari AFP, Minggu (29/11/2026).\n\nDampak guncangan juga terlihat jelas di area terminal bandara. Gempa susulan dilaporkan menjatuhkan panel plafon berwarna putih dan memecahkan kaca-kaca jendela di salah satu terminal. Kepanikan pun sempat melanda para calon penumpang.\n\n\"Orang-orang ketakutan. Sempat terdengar teriakan kecil dari seorang perempuan, lalu semuanya kembali tenang,\" ungkap Kenna Cramer (27), seorang pengacara asal Maryland yang sedang bersiap terbang pulang ke Washington.\n\nSementara itu, seorang warganet yang berada di lokasi turut menggambarkan suasana mencekam saat guncangan terjadi melalui kolom komentar unggahan resmi Gubernur California. \"Sebagian orang bersikap seolah tidak terjadi apa-apa, sebagian lainnya menangis, dan yang lain tiarap di lantai,\" tulisnya.\n\nSelain di bandara, gempa memicu bunyi alarm mobil di berbagai sudut kota serta mengaktifkan sistem keamanan otomatis di kilang minyak milik Chevron di California selatan. Semburan api dan kepulan asap sempat terlihat membubung dari fasilitas tersebut akibat aktivasi pembakaran gas suar (safety flaring).\n\nManajemen Chevron memastikan semburan api dan asap yang muncul secara berkala itu berada dalam kendali penuh dan \"tidak menimbulkan risiko keselamatan bagi masyarakat.\"\n\nMerespons situasi ini, Departemen Pemadam Kebakaran Los Angeles (LAFD) langsung menetapkan \"mode siaga gempa\". Personel dari lebih dari 100 pos pemadam kebakaran dikerahkan menyisir infrastruktur vital melalui jalur darat, udara, dan laut.\n\n\"Tidak ditemukan kerusakan infrastruktur yang signifikan maupun korban luka di wilayah kota Los Angeles,\" tegas LAFD dalam keterangan resminya usai proses penyisiran rampung.\n\nKantor Layanan Darurat Gubernur California juga terus berkoordinasi dengan otoritas lokal dan mengingatkan warga tetap waspada terhadap potensi gempa susulan yang tidak dapat diprediksi.\n\nSeismolog Caltech, Lucy Jones, menyebutkan bahwa guncangan kali ini merupakan \"salah satu yang terbesar yang pernah dialami wilayah Los Angeles dalam kurun waktu yang cukup lama.\"\n\nSebagai informasi, kawasan Pantai Barat AS-yang dihuni lebih dari 18 juta jiwa di area metropolitan Los Angeles-memang berada di titik pertemuan lempeng tektonik aktif. Wilayah ini memiliki sejarah kelam bencana gempa dahsyat, seperti gempa Northridge tahun 1994 yang menewaskan puluhan orang dengan kerugian miliaran dolar, serta gempa besar San Francisco pada 1906 yang memicu tsunami dan menewaskan lebih dari 3.000 jiwa.\n\nKilang Minyak Semburkan Api dan Status Siaga Penuh (fab/fab) [Gambas:Video CNBC]"
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Anak Krakatau 'Waspada', Pakar Ingatkan Peristiwa Tsunami Selat Sunda",
+   "link": "https://www.cnbcindonesia.com/tech/20261128230122-37-789391/anak-krakatau-waspada-pakar-ingatkan-peristiwa-tsunami-selat-sunda",
+   "pubDate": "Sun, 29 Nov 2026 06:20:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2018/12/28/6b05fc2e-9e36-4f62-b81c-40d038180008_169.jpeg?w=1200&amp;q=90\"/> Badan Geologi menurunkan status Gunungapi Anak Krakatau dari Level III ke Level II. IABI mengingatkan kewaspadaan tetap penting.",
+   "fetched_at": "2026-11-29T02:18:26+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "full",
-   "content_chars": 2636,
-   "content": "Longsor Terjang Banjarnegara, 6 Warga Tertimbun Masih Dicari Petugas\n\nJakarta, CNBC Indonesia - Hujan lebat menyebabkan tanah longsor di Kecamatan Susukan, Kabupaten Banjarnegara, Provinsi Jawa Tengah pada Jumat (27/11/2026) sekitar pukul 22.08 WIB.\n\nBerdasarkan laporan yang dikeluarkan oleh Direktorat Koordinasi Pengendalian Operasi Darurat BNPB sampai hari ini, Sabtu (28/11/2026) pukul 15.30 WIB, ada enam warga yang dilaporkan masih tertimbun material longsor. Keenam warga yang tertimbun merupakan warga Desa Gumelem Kulon.\n\nDalam keterangan resmi yang dirilis BNPB Sabtu malam (pukul 20.34 WIB) disebutkan, Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Banjarnegara bersama tim gabungan masih melakukan pencarian dan evakuasi korban terdampak, penanganan medis dan pendataan warga terdampak, serta mengerahkan alat berat dan peralatan penyelamatan untuk penanganan darurat di lokasi.\n\nSelain melanda Desa Gumelem Kulon, material longsor turut menimbun rumah warga yang terletak di Desa Gumelem Wetan dan Desa Panerusan Wetan.\n\nPeristiwa ini menyebabkan sebagian warga mengungsi, sebanyak 55 Kepala Keluarga (KK) atau 170 jiwa mengungsi, dengan rincian 31 KK mengungsi di bangunan kolam renang Desa Gumelem Wetan dan 24 KK mengungsi di tempat kerabat yang lebih aman.\n\nPenanganan di lokasi melibatkan BPBD Kabupaten Banjarnegara, Basarnas Pos Wonosobo, Damkar Kabupaten Banyumas, PMI Banjarnegara, Dinsos Banjarnegara, Pemerintah Kecamatan Susukan, Pemerintah Desa Gumelem Wetan, Gumelem Kulon dan Panerusan Wetan, Koramil Susukan, Polsek Susukan, TRC PB Susukan, TRC Wilayah Barat, Baznas Banjarnegara, MDMC Banjarnegara, BAGANA Banjarnegara, Pramuli Purbalingga, dan warga masyarakat.\n\n\"BNPB mengimbau masyarakat dan pemerintah daerah tetap waspada terhadap potensi tanah longsor susulan, mengingat kondisi cuaca masih hujan dan tanah dalam kondisi jenuh air,\" kata Plt. Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB Berton SP Panjaitan.\n\n\"Warga yang tinggal di sekitar lereng tebing, perbukitan, dan daerah rawan longsor diimbau untuk siaga, menjauhi area longsor, serta segera melapor kepada BPBD dan pemerintah daerah setempat apabila terjadi retakan tanah, pergerakan tanah, atau tanda-tanda longsor lainnya,\" tegasnya.\n\nSejumlah tim gabungan melakukan evakuasi dan menemukan satu warga tertimbun longsor di Kabupaten Banjarnegara, Provinsi Jawa Tengah pada Sabtu (28/11/2026). (BPBD Kabupaten Banjarnegara) Foto: Sejumlah tim gabungan melakukan evakuasi dan menemukan satu warga tertimbun longsor di Kabupaten Banjarnegara, Provinsi Jawa Tengah pada Sabtu (28/11/2026). (BPBD Kabupaten Banjarnegara)"
+   "content_chars": 4905,
+   "content": "Anak Krakatau 'Waspada', Pakar Ingatkan Peristiwa Tsunami Selat Sunda\n\nJakarta, CNBC Indonesia - Badan Geologi Kementerian ESDM secara resmi menurunkan status Gunungapi Anak Krakatau dari Level III (Siaga) menjadi Level II (Waspada). Penetapan status baru ini berdasarkan evaluasi perkembangan aktivitas Gunungapi Anak Krakatau selama periode 18-25 November 2026.\n\nIkatan Ahli Bencana Indonesia (IABI) menyambut positif kabar tersebut dan mengapresiasi PVMBG, Badan Geologi, Kementerian ESDM, serta seluruh petugas pengamatan Gunungapi Anak Krakatau. Kendati demikian, IABI mengingatkan masyarakat dan pemangku kepentingan untuk tidak mengendurkan kewaspadaan terhadap potensi bahaya, termasuk ancaman tsunami nontektonik.\n\nKetua Bidang Komunikasi, Edukasi, dan Literasi IABI, Daryono menegaskan, penurunan status aktivitas vulkanik yang ditetapkan sejak Kamis, 26 November 2026 pukul 11.00 WIB tersebut, tidak berarti ancaman bahaya di kawasan Selat Sunda telah hilang sepenuhnya.\n\n\"Dalam perspektif mitigasi bencana, penurunan status aktivitas bukan berarti hilangnya ancaman bahaya. Anak Krakatau merupakan gunung api aktif dengan dinamika yang dapat berubah sewaktu-waktu,\" kata Daryono dalam keterangannya, dikutip Minggu (29/11/2026).\n\nLebih lanjut, Daryono mengingatkan bahwa peristiwa tsunami Selat Sunda 22 Desember 2018 akibat longsoran tubuh gunung api menjadi pelajaran penting untuk terus memperkuat pemantauan aktivitas vulkanik, stabilitas lereng, keandalan sistem peringatan dini tsunami nontektonik, serta kesiapsiagaan masyarakat pesisir.\n\n\"Penurunan status aktivitas gunung api patut disyukuri, tetapi tidak boleh menjadi alasan untuk mengendurkan mitigasi dan kesiapsiagaan. Aktivitas vulkanik dapat mereda, tetapi upaya pengurangan risiko bencana harus tetap berkelanjutan,\" kata Daryono.\n\nSebelumnya, Badan Geologi Kementerian ESDM mengumumkan penurunan tingkat aktivitas Gunungapi Anak Krakatau melalui surat bernomor 1954.Lap/GL.03/BGL/2026. Secara ilmiah, penurunan status ke Level II didukung oleh sejumlah parameter terukur, sebagai berikut:\n\nSeiring kondisi yang lebih landai, masyarakat di pesisir Banten dan Lampung diimbau untuk tetap tenang dan dapat beraktivitas seperti biasa. Namun, baik IABI maupun Badan Geologi menegaskan bahwa kepatuhan terhadap rekomendasi PVMBG tetap menjadi prioritas.\n\nBerikut adalah enam rekomendasi ketat yang wajib dipatuhi masyarakat dan wisatawan selama status Level II (Waspada) berlaku:\n\nBadan Geologi menegaskan bahwa tingkat aktivitas Gunungapi Anak Krakatau akan terus dievaluasi secara berkala atau sewaktu-waktu jika terjadi perubahan aktivitas yang signifikan hingga laporan evaluasi berikutnya diterbitkan.\n\nAktivitas Vulkanik Gunungapi Anak Krakatau Melandai Visual dan Satelit: Kepulan asap kawah berwarna putih hingga kelabu teramati setinggi 5-20 meter. Pemantauan Satelit Sentinel tidak mendeteksi adanya emisi gas sulfur dioksida (SO2 ) maupun anomali panas di sekitar kawah. Kegempaan Turun Drastis: Terekam 3 kali gempa Hembusan, 1 kali gempa Tornillo, 2 kali gempa Low Frequency, 11 kali gempa Hybrid/Fase Banyak, 6 kali gempa Tremor Menerus, dan 2 kali Gempa Tektonik Jauh. Gempa Vulkanik Dangkal dan Dalam nihil, mengindikasikan tidak adanya suplai magma baru dari kedalaman. Energi Seismik dan Deformasi Stabil: Nilai rata-rata amplitudo Real-time Seismic Amplitude Measurement (RSAM) menunjukkan penurunan energi kegempaan. Data tiltmeter di Stasiun Tanjung pun kembali menurun sejak 21 November 2026 tanpa indikasi deformasi tubuh gunung api yang signifikan. 6 Rekomendasi Badan Geologi pada Level II (Waspada) Larangan Radius 2 Kilometer: Masyarakat, pengunjung, wisatawan, dan pendaki dilarang memasuki serta beraktivitas di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. Larangan di Sekitar Pulau Baru: Masyarakat dan wisatawan dilarang mendekati atau beraktivitas dalam radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau. Waspada Erupsi Sekunder: Meningkatkan kewaspadaan terhadap ancaman lontaran batu pijar, hujan abu lebat, serta potensi erupsi sekunder akibat kontak panas lava dengan air laut maupun air hujan dalam radius 2 km. Tidak Terpancing Isu Tsunami: Masyarakat di pesisir Banten dan Lampung diminta tidak panik dan tidak mempercayai isu liar terkait erupsi Anak Krakatau yang akan memicu tsunami, dengan tetap mengikuti arahan BPBD setempat. Layanan Informasi Resmi: Masyarakat dapat mengakses informasi terkini melalui PVMBG di nomor (022) 7272606 (Bandung) atau Pos Pengamatan Gunungapi Krakatau di nomor (0254) 651449 / 085846324506 (Pasauran, Banten). Pemantauan Kanal Digital: Memantau perkembangan aktivitas gunung api secara berkala melalui media sosial resmi Badan Geologi serta situs web PVMBG (geologi.esdm.go.id/pvmbg), Magma Indonesia (magma.esdm.go.id), dan Portal Mitigasi Bencana (vsi.esdm.go.id/portalmbg). (fab/fab) [Gambas:Video CNBC]"
   },
   {
    "source": "partainasdem",
@@ -25,7 +86,7 @@
    "link": "https://partainasdem.id/2026/11/28/hadapi-cuaca-ekstrem-wibi-andrino-ingatkan-mitigasi-banjir-dan-86-titik-rawan-longsor-di-jaksel/",
    "pubDate": "Sat, 28 Nov 2026 00:04:00 +0000",
    "description": "JAKARTA (28 November): Wakil Ketua DPRD DKI Jakarta Wibi Andrino menekankan pentingnya langkah-langkah taktis untuk memitigasi banjir dan longsor dalam menghadapi musim penghujan serta cuaca ekstrem. Hal tersebut disampaikan Wibi saat rapat koordinasi penanganan banjir Komisi D DPRD DKI Jakarta bersama Wali Kota Jakarta Selatan Syafrin Liputo dan Dinas Sumber Daya Air (SDA) DKI Jakarta. [&#8230;]",
-   "fetched_at": "2026-11-28T21:13:30+07:00",
+   "fetched_at": "2026-11-29T02:18:20+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -35,49 +96,34 @@
    "content": "JAKARTA (28 November): Wakil Ketua DPRD DKI Jakarta Wibi Andrino menekankan pentingnya langkah-langkah taktis untuk memitigasi banjir dan longsor dalam menghadapi musim penghujan serta cuaca ekstrem. Hal tersebut disampaikan Wibi saat rapat koordinasi penanganan banjir Komisi D DPRD DKI Jakarta bersama Wali Kota Jakarta Selatan Syafrin Liputo dan Dinas Sumber Daya Air (SDA) DKI Jakarta.\n\nMenurut Wibi, koordinasi dan pembahasan mengenai langkah mitigasi sangat diperlukan agar pemerintah memiliki kesiapan dalam menghadapi potensi bencana selama musim penghujan.\n\n“Kita bisa berdiskusi mengenai langkah-langkah mitigasi musim penghujan dan cuaca ekstrem. Kita harus punya langkah-langkah taktis,” ujar Wibi di Kantor Wali Kota Jaksel, Jumat (27/11).\n\nWibi juga menyoroti peristiwa longsor yang belum lama ini terjadi di wilayah Pejaten Timur, Jakarta Selatan. Berdasarkan hasil rapat, Dinas SDA mencatat terdapat 86 titik yang berpotensi mengalami longsor di Jakarta Selatan.\n\n“Tentu kita ingin menanyakan, langkah apa yang DPRD DKI Jakarta, Wali Kota Jakarta Selatan, serta para pemangku kepentingan terkait bisa kerjakan untuk mengatasi atau memitigasi ini,” jelas Wibi.\n\nTerkait penanganan banjir, Wibi mengakui bahwa pompa bergerak (mobile pump) dan pompa lainnya telah menjadi bagian dari upaya penanganan yang dimiliki Jakarta Selatan. Namun, ia menilai ketersediaan petugas di lapangan juga perlu menjadi perhatian.\n\nSaat ini, Jakarta Selatan hanya memiliki 40 petugas Satgas SDA per kecamatan. Jumlah tersebut dinilai masih terbatas jika dibandingkan dengan wilayah lain yang menurut Kepala Dinas SDA memiliki rata-rata 90 petugas per kecamatan.\n\nLegislator Partai NasDem ini menambahkan, persoalan banjir tidak berdiri sendiri. Penanganannya berkaitan dengan berbagai persoalan lain, mulai dari kondisi saluran air, penumpukan sampah, hingga keberadaan hunian ilegal di bantaran kali.\n\n“Beban berat ini ada di pundak Bapak Syafrin Liputo selaku Wali Kota Jakarta Selatan untuk bisa mengorkestrasikan seluruh dinas terkait. Ini bukan hanya masalah Dinas SDA, tetapi membutuhkan kolaborasi dengan Dinas Tata Ruang ataupun Lingkungan Hidup, misalnya ketika kita bicara masalah sampah yang menumpuk di sungai maupun persoalan sampah di Bantargebang,” jelasnya.\n\nMelalui rapat koordinasi tersebut, Wibi berharap berbagai persoalan yang berkaitan dengan penanganan banjir dapat diurai bersama seluruh pemangku kepentingan. Upaya mitigasi dan koordinasi lintas dinas dinilai penting agar penanganan dapat dilakukan sebelum musim penghujan dan cuaca ekstrem semakin berdampak pada masyarakat.\n\n“Muaranya jelas, penanganan banjir di Jakarta Selatan ini supaya bisa kita cegah saat musim penghujan dan cuaca ekstrem berlangsung,” pungkasnya. (FM/AS)"
   },
   {
-   "source": "harianjogja",
+   "source": "sindonews",
    "getter": "auto",
-   "title": "7 Warga Hilang Tertimbun Longsor di Banjarnegara, SAR Bergerak",
-   "link": "https://jateng.harianjogja.com/r-1280675/7-warga-hilang-tertimbun-longsor-di-banjarnegara-sar-bergerak",
-   "pubDate": "Sat, 28 Nov 2026 22:47:29 +0700",
-   "description": "Longsor menerjang tiga desa di Banjarnegara, Jawa Tengah. Tujuh orang dilaporkan hilang dan masih dalam pencarian tim SAR gabungan.",
-   "fetched_at": "2026-11-28T21:13:13+07:00",
+   "title": "Gempa Magnitudo 5,0 Guncang Los Angeles, Bandara dan Rumah-rumah Rusak",
+   "link": "https://international.sindonews.com/read/1777485/42/gempa-magnitudo-50-guncang-los-angeles-bandara-dan-rumah-rumah-rusak-1795914712",
+   "pubDate": "Sun, 29 Nov 2026 09:00:04 +0700",
+   "description": "Momen detik-detik pesawat batal mendarat di Bandara Internasional Los Angeles terekam kamera. Para penumpang ketakutan.",
+   "fetched_at": "2026-11-29T02:18:07+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 131,
-   "content": "Longsor menerjang tiga desa di Banjarnegara, Jawa Tengah. Tujuh orang dilaporkan hilang dan masih dalam pencarian tim SAR gabungan."
+   "content_chars": 119,
+   "content": "Momen detik-detik pesawat batal mendarat di Bandara Internasional Los Angeles terekam kamera. Para penumpang ketakutan."
   },
   {
-   "source": "inews",
+   "source": "sindonews",
    "getter": "auto",
-   "title": "Detik-Detik Longsor Maut di Banjarnegara, Warga Sempat Lihat Tanah Bergerak",
-   "link": "https://www.inews.id/regional/jateng/detik-detik-longsor-maut-di-banjarnegara-warga-sempat-lihat-tanah-bergerak",
-   "pubDate": "Sun, 29 Nov 2026 01:04:00 +0700",
-   "description": "Warga sempat melihat tanah bergerak dan memperingatkan penduduk sebelum longsor menerjang Banjarnegara, menewaskan satu orang dan membuat enam lainnya hilang.",
-   "fetched_at": "2026-11-28T21:13:11+07:00",
+   "title": "Angin Puting Beliung Terbangkan Atap Sekolah di Serpong, 6 Rumah Rusak",
+   "link": "https://daerah.sindonews.com/read/1777465/6/angin-puting-beliung-terbangkan-atap-sekolah-di-serpong-6-rumah-rusak-1795911097",
+   "pubDate": "Sun, 29 Nov 2026 08:20:44 +0700",
+   "description": "Hujan deras disertai angin kencang puting beliung melanda kawasan Serpong, Kota Tangerang Selatan (Tangsel), Banten pada Sabtu 28 November 2026 kemarin.",
+   "fetched_at": "2026-11-29T02:18:07+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 158,
-   "content": "Warga sempat melihat tanah bergerak dan memperingatkan penduduk sebelum longsor menerjang Banjarnegara, menewaskan satu orang dan membuat enam lainnya hilang."
-  },
-  {
-   "source": "inews",
-   "getter": "auto",
-   "title": "Gempa M6,7 Guncang Kamchatka Rusia, BMKG: Tak Berpotensi Tsunami di Indonesia",
-   "link": "https://www.inews.id/news/nasional/gempa-m67-guncang-kamchatka-rusia-bmkg-tak-berpotensi-tsunami-di-indonesia",
-   "pubDate": "Sat, 28 Nov 2026 21:39:00 +0700",
-   "description": "Gempa M6,7 mengguncang Semenanjung Kamchatka, Rusia, Sabtu malam. BMKG memastikan gempa tidak berpotensi tsunami di Indonesia.",
-   "fetched_at": "2026-11-28T21:13:11+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 126,
-   "content": "Gempa M6,7 mengguncang Semenanjung Kamchatka, Rusia, Sabtu malam. BMKG memastikan gempa tidak berpotensi tsunami di Indonesia."
+   "content_chars": 152,
+   "content": "Hujan deras disertai angin kencang puting beliung melanda kawasan Serpong, Kota Tangerang Selatan (Tangsel), Banten pada Sabtu 28 November 2026 kemarin."
   },
   {
    "source": "antara",
@@ -86,13 +132,28 @@
    "link": "https://www.antaranews.com/video/5885663/pendampingan-psikologis-untuk-korban-longsor-di-banjarnegara",
    "pubDate": "Sun, 29 Nov 2026 00:37:17 +0700",
    "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/11/SANS_PENDAMPINGAN-PSIKOLOGIS-UNTUK-KORBAN-LONGSOR-DI-BANJARNEGARA.jpg\" align=\"left\" border=\"0\" />ANTARA - Polres Banjarnegara bersama relawan memberikan pendampingan psikologis untuk korban longsor&nbsp;di Kecamatan ...",
-   "fetched_at": "2026-11-28T21:12:46+07:00",
+   "fetched_at": "2026-11-29T02:17:34+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
    "content_chars": 278,
    "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/11/SANS_PENDAMPINGAN-PSIKOLOGIS-UNTUK-KORBAN-LONGSOR-DI-BANJARNEGARA.jpg\" align=\"left\" border=\"0\" />ANTARA - Polres Banjarnegara bersama relawan memberikan pendampingan psikologis untuk korban longsor&nbsp;di Kecamatan ..."
+  },
+  {
+   "source": "liputan6",
+   "getter": "getter2",
+   "title": "Angin Kencang Terjang Serpong, Atap Sekolah Timpa Rumah Warga",
+   "link": "https://www.liputan6.com/news/read/8344522/angin-kencang-terjang-serpong-atap-sekolah-timpa-rumah-warga",
+   "pubDate": "Sat, 28 Nov 2026 23:30:32 +0700",
+   "description": "Hujan deras disertai angin kencang menyebabkan atap bangunan SMK Techno Media Serpong beterbangan.",
+   "fetched_at": "2026-11-29T02:17:33+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 98,
+   "content": "Hujan deras disertai angin kencang menyebabkan atap bangunan SMK Techno Media Serpong beterbangan."
   }
  ]
 }
