@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29T08:37:05Z",
+  "generated_at": "2026-11-29T17:40:36Z",
   "source": "SANS Internet Storm Center (DShield)",
   "source_url": "https://isc.sans.edu/",
   "window": "100 sumber penyerang teratas + 10 IP teratas 24 jam (SANS DShield)",
-  "total_reports_today": 3959316,
-  "total_sources_today": 92791,
+  "total_reports_today": 10650936,
+  "total_sources_today": 145176,
   "countries": [
     {
       "c": "US",
-      "n": 873997,
-      "ips": 92
+      "n": 871113,
+      "ips": 90
     },
     {
       "c": "ES",
@@ -32,6 +32,11 @@
       "ips": 6
     },
     {
+      "c": "BG",
+      "n": 8153,
+      "ips": 1
+    },
+    {
       "c": "RU",
       "n": 7310,
       "ips": 1
@@ -39,6 +44,11 @@
     {
       "c": "GB",
       "n": 1658,
+      "ips": 1
+    },
+    {
+      "c": "CN",
+      "n": 1482,
       "ips": 1
     }
   ]
