@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T17:40:36Z",
+  "generated_at": "2026-11-29T23:58:06Z",
   "source": "SANS Internet Storm Center (DShield)",
   "source_url": "https://isc.sans.edu/",
   "window": "100 sumber penyerang teratas + 10 IP teratas 24 jam (SANS DShield)",
-  "total_reports_today": 10650936,
-  "total_sources_today": 145176,
+  "total_reports_today": 14738124,
+  "total_sources_today": 175537,
   "countries": [
     {
       "c": "US",
-      "n": 871113,
+      "n": 872951,
       "ips": 90
     },
     {
