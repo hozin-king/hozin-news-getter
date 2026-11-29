@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T09:51:52+07:00",
+ "updated_at": "2026-11-29T18:32:55+07:00",
  "sumber_gagal": [
   "Lewatmana: kamera offline (endpoint /camvidurl kosong)",
   "Travoy: tidak terjangkau; kamera Jasa Marga tercover via BPJT",
@@ -3262,13 +3262,6 @@
      "lon": -6.9044992
     },
     {
-     "nama": "KM 261 JALUR A",
-     "lokasi": "KM 261 JALUR A",
-     "stream": "https://pptrlive.co.id/memfs/a730a136-4d68-4e54-bed5-0de76014d272.m3u8",
-     "lat": -6.904737,
-     "lon": 108.9926
-    },
-    {
      "nama": "KM 261 JALUR B",
      "lokasi": "KM 261 JALUR B",
      "stream": "https://pptrlive.co.id/memfs/d7277184-e582-4b9d-bf0c-262bd7e7f023.m3u8",
@@ -3295,13 +3288,6 @@
      "stream": "https://pptrlive.co.id/memfs/d779afed-62ef-4d56-93cd-7c1584ed3ca4.m3u8",
      "lat": 1.090549415,
      "lon": -6.8975503
-    },
-    {
-     "nama": "KM 274 JALUR A",
-     "lokasi": "KM 274 JALUR A",
-     "stream": "https://pptrlive.co.id/memfs/d1b42cca-422e-4df6-a59a-3083d4ea7434.m3u8",
-     "lat": -6.926089,
-     "lon": 109.0969
     },
     {
      "nama": "KM 306 + 700 JALUR B",
