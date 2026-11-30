@@ -1,22 +1,68 @@
 {
- "updated_at": "2026-11-30T04:09:03+07:00",
+ "updated_at": "2026-11-30T10:07:00+07:00",
  "category": "bencana",
- "count": 3,
+ "count": 7,
  "articles": [
   {
    "source": "vidio",
    "getter": "auto",
-   "title": "Detik-Detik Tim SAR Evakuasi Bayi 5 Bulan dari Reruntuhan Longsor di Banjarnegara | BERUT",
-   "link": "https://www.vidio.com/watch/9778544-detik-detik-tim-sar-evakuasi-bayi-5-bulan-dari-reruntuhan-longsor-di-banjarnegara-berut",
-   "pubDate": "Mon, 30 Nov 2026 01:00:14 +0700",
-   "description": "BANJARNEGARA, KOMPAS.TV - Bayi berusia 5 bulan selamat dari reruntuhan longsor di Banjarnegara, Jawa Tengah. Sementara itu, 5 korban lain ditemukan dalam keadaan meninggal dunia.\n\nTim SAR gabungan terus mencari korban di bawah material longsor yang melanda 3 desa di Kecamatan Susukan, Banjarnegara, Jawa Tengah. Pencarian di Desa Gumelem Wetan berbuah manis. Tim SAR berhasil menyelamatkan bayi berusia 5 bulan di bawah timbunan reruntuhan rumah.\n\nKondisi bayi ini dalam keadaan baik dan telah dibaw",
-   "fetched_at": "2026-11-29T18:56:20+07:00",
+   "title": "Longsor Banjarnegara, Lima Korban Tewas Ditemukan | Liputan 6",
+   "link": "https://www.vidio.com/watch/9778924-longsor-banjarnegara-lima-korban-tewas-ditemukan-liputan-6",
+   "pubDate": "Mon, 30 Nov 2026 07:47:15 +0700",
+   "description": "Pencarian korban tanah longsor di Banjarnegara, Jawa Tengah membuahkan hasil. Tim SAR gabungan menemukan empat korban dalam kondisi meninggal dunia, sehingga total lima korban tewas telah ditemukan.",
+   "fetched_at": "2026-11-30T01:14:50+07:00",
+   "categories": [
+    "bencana",
+    "hukum-kriminal"
+   ],
+   "content_status": "partial",
+   "content_chars": 198,
+   "content": "Pencarian korban tanah longsor di Banjarnegara, Jawa Tengah membuahkan hasil. Tim SAR gabungan menemukan empat korban dalam kondisi meninggal dunia, sehingga total lima korban tewas telah ditemukan."
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Hujan Deras Picu Banjir Bandang & Longsor di Empat Kabupaten | Liputan 6",
+   "link": "https://www.vidio.com/watch/9778923-hujan-deras-picu-banjir-bandang-longsor-di-empat-kabupaten-liputan-6",
+   "pubDate": "Mon, 30 Nov 2026 07:46:02 +0700",
+   "description": "Hujan deras yang mengguyur sejumlah wilayah di Pulau Jawa memicu bencana banjir dan tanah longsor di empat kabupaten. Di Pemalang dan Cilacap, Jawa Tengah, banjir bandang serta jebolnya tanggul sungai merendam ratusan rumah warga. Sementara di Cianjur dan Garut, Jawa Barat, luapan sungai dan longsor merendam permukiman hingga memutus akses jalan provinsi.",
+   "fetched_at": "2026-11-30T01:14:50+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 500,
-   "content": "BANJARNEGARA, KOMPAS.TV - Bayi berusia 5 bulan selamat dari reruntuhan longsor di Banjarnegara, Jawa Tengah. Sementara itu, 5 korban lain ditemukan dalam keadaan meninggal dunia.\n\nTim SAR gabungan terus mencari korban di bawah material longsor yang melanda 3 desa di Kecamatan Susukan, Banjarnegara, Jawa Tengah. Pencarian di Desa Gumelem Wetan berbuah manis. Tim SAR berhasil menyelamatkan bayi berusia 5 bulan di bawah timbunan reruntuhan rumah.\n\nKondisi bayi ini dalam keadaan baik dan telah dibaw"
+   "content_chars": 357,
+   "content": "Hujan deras yang mengguyur sejumlah wilayah di Pulau Jawa memicu bencana banjir dan tanah longsor di empat kabupaten. Di Pemalang dan Cilacap, Jawa Tengah, banjir bandang serta jebolnya tanggul sungai merendam ratusan rumah warga. Sementara di Cianjur dan Garut, Jawa Barat, luapan sungai dan longsor merendam permukiman hingga memutus akses jalan provinsi."
+  },
+  {
+   "source": "timesindonesia",
+   "getter": "auto",
+   "title": "Diguyur Hujan Lebat, Banjir dan Longsor Sempat Putus Dua Jalur Provinsi di Cianjur",
+   "link": "https://timesindonesia.co.id/peristiwa-daerah/620088/diguyur-hujan-lebat-banjir-dan-longsor-sempat-putus-dua-jalur-provinsi-di-cianjur",
+   "pubDate": "Mon, 30 Nov 2026 07:09:00 +0000",
+   "description": "Banjir dan tanah longsor di Kabupaten Cianjur sempat melumpuhkan akses dua ruas jalan provinsi di Kecamatan Sindangbarang dan Cibinong. Kini jalur telah kembali normal setelah dibersihkan petugas BPBD.",
+   "fetched_at": "2026-11-30T01:14:43+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "full",
+   "content_chars": 2031,
+   "content": "Guyuran hujan berintensitas lebat dalam beberapa hari terakhir memicu bencana banjir dan tanah longsor di sejumlah titik wilayah Kabupaten Cianjur, Provinsi Jawa Barat.\n\nDampak bencana hidrometeorologi tersebut sempat melumpuhkan kelancaran arus kendaraan di dua ruas jalan provinsi yang berada di Kecamatan Sindangbarang serta Kecamatan Cibinong.\n\nDi Kecamatan Sindangbarang, meluapnya air dari muara Sungai Cikadu merendam permukaan jalan provinsi sehingga akses lalu lintas terputus sementara. Selain menggenangi jalan raya, luapan banjir juga masuk ke sedikitnya 15 rumah penduduk di sekitar lokasi.\n\nPada waktu yang berdekatan, tebing di pinggir jalan provinsi kawasan Kecamatan Cibinong mengalami longsor. Timbunan tanah dan material tebing menutup sebagian badan jalan sehingga menghambat perjalanan para pengendara.\n\nSekretaris Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Cianjur Asep Sudrajat menjelaskan bahwa situasi di kedua titik bencana kini telah kembali normal seusai tim di lapangan merampungkan penyedotan serta pembersihan material.\n\n\"Alhamdulillah, saat ini kondisi di kedua lokasi sudah kembali normal. Luapan air sudah surut, sementara material longsoran yang menutupi badan jalan juga telah dievakuasi oleh petugas sehingga akses kendaraan sudah dapat dilalui kembali,\" katanya dalam keterangan yang diterima, Senin (30/11/2026).\n\nMeski jalur transportasi sudah terbuka, BPBD mengingatkan penduduk di kawasan rawan bencana maupun para pengendara agar tetap meningkatkan kewaspadaan terhadap ancaman cuaca buruk susulan.\n\n\"Kami mengimbau kepada masyarakat dan para pengguna jalan agar selalu berhati-hati dan meningkatkan kewaspadaan, terutama saat hujan turun. Jika kondisi tidak memungkinkan, sebaiknya segera mencari tempat berteduh yang lebih aman dan menghindari lokasi-lokasi rawan bencana,\" ujarnya.\n\nWarga juga diminta proaktif segera melapor kepada aparat setempat apabila melihat tanda-tanda awal potensi bencana di lingkungannya agar langkah penanganan darurat dapat segera dijalankan. (*)"
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Data Center Mulai Ditolak di Dunia, Warga Jepang Ramai-Ramai Protes",
+   "link": "https://www.cnbcindonesia.com/news/20261130075357-4-789558/data-center-mulai-ditolak-di-dunia-warga-jepang-ramai-ramai-protes",
+   "pubDate": "Mon, 30 Nov 2026 08:00:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/10/16/data-center-reutersdaniele-mascolo-1792125100511_169.jpeg?w=1200&amp;q=90\"/> Warga Jepang menolak pembangunan pusat data dekat permukiman akibat kebisingan dan risiko lingkungan. Pemerintah siapkan pedoman untuk mencegah konflik.",
+   "fetched_at": "2026-11-30T01:14:41+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "full",
+   "content_chars": 4054,
+   "content": "Data Center Mulai Ditolak di Dunia, Warga Jepang Ramai-Ramai Protes\n\nJakarta, CNBC Indonesia - Ledakan pembangunan pusat data (data center) di Jepang mulai memicu penolakan warga. Pasalnya, fasilitas tersebut semakin banyak dibangun di dekat kawasan permukiman.\n\nKebisingan generator, asap pembakaran bahan bakar, hingga risiko lingkungan membuat masyarakat khawatir terhadap dampak industri yang selama ini diandalkan untuk mendorong pertumbuhan ekonomi negara tersebut.\n\n\"Setiap pagi saat saya melangkah keluar, seluruh pemandangan saya tertutup oleh bangunan-bangunan itu. Rasanya menyesakkan,\" ujar Susumu Goto, pensiunan mekanik berusia 76 tahun yang tinggal di Kashiwa, timur laut Tokyo, seperti dikutip Reuters, Senin (30/11/2026).\n\nRumah Goto kini berhadapan langsung dengan dua gedung pusat data setinggi 31 meter milik perusahaan pengelola aset asal Hong Kong, PAG.\n\nJepang menjadi tujuan investasi pusat data berkat regulasi yang relatif longgar dan stabilitas politik. Namun, sekitar 60% fasilitas tersebut terkonsentrasi di dalam dan sekitar metropolitan Tokyo yang dihuni sekitar 37 juta orang, sehingga memicu gesekan dengan masyarakat setempat. Pemerintah dan kelompok industri kini menyiapkan pedoman untuk mencegah konflik, dengan rencana aksi yang ditargetkan rampung akhir tahun ini.\n\nPenolakan juga muncul di Distrik Koto, Tokyo, tempat perusahaan asal Singapura, Empyrion Digital, membangun pusat data setinggi 51 meter yang ditargetkan selesai pada 2029. Gedung apartemen milik warga bernama Ayano Sasaki hanya berjarak 3,7 meter dari lokasi proyek, yang direncanakan memiliki tangki bawah tanah berisi 1,2 juta liter bahan bakar minyak berat.\n\n\"Sungguh luar biasa bahwa bangunan seperti ini bisa didirikan di sini tanpa adanya peraturan khusus,\" kata Sasaki, perawat berusia 37 tahun.\n\nKekhawatiran warga semakin besar karena kawasan tersebut rawan banjir dan termasuk wilayah dengan risiko gempa bumi tinggi. Mereka bahkan telah mengajukan petisi kepada pemerintah Tokyo agar menetapkan aturan mengikat terkait kebisingan, panas, keamanan bahan bakar, dan lokasi pembangunan pusat data.\n\nGangguan operasional juga dirasakan Goto. Ia mengaku harus menutup jendela atau meninggalkan rumah ketika generator cadangan diuji karena suara bising dan udara panas yang dihasilkan.\n\nDalam dua bulan terakhir, pengujian generator di fasilitas dekat rumahnya berlangsung sekitar 110 jam. PAG menyatakan telah memasang penghalang suara, membatasi jam pengujian, serta mengadakan pertemuan rutin dengan warga untuk membahas keluhan mereka.\n\nWarga Inzai, kota di antara Tokyo dan Bandara Narita, memilih menempuh jalur hukum untuk menolak pembangunan pusat data. Junichi Takeda bersama sejumlah warga menggugat pemerintah kota dan perusahaan inspeksi bangunan Japan ERI terkait proyek pusat data berkapasitas 32 megawatt milik perusahaan Inggris, Colt Data Centre Services, yang hanya berjarak 11 meter dari apartemennya.\n\nPara penggugat menilai proyek tersebut keliru dikategorikan sebagai perkantoran, bukan pabrik atau gudang. Mereka berpendapat, klasifikasi yang tidak tepat itu membuat pusat data dapat dibangun di lokasi yang seharusnya tidak mengizinkan fasilitas semacam itu.\n\n\"Jepang belum menetapkan undang-undang yang memadai. Itulah sebabnya kita melihat pusat data berskala besar direncanakan di kawasan permukiman atau di depan stasiun kereta,\" ujar pengacara warga, Satoshi Oikawa. Menurutnya, kondisi tersebut mengancam kehidupan dan hak masyarakat sekitar. Pemerintah Kota Inzai dan Japan ERI menolak berkomentar karena perkara masih berjalan.\n\nDi sisi lain, prospek bisnis pusat data Jepang masih menjanjikan. Konsultan JLL memperkirakan nilai pasar industri tersebut meningkat dari US$23,4 miliar (sekitar Rp427,62 triliun) pada 2024 menjadi US$33,4 miliar (sekitar Rp610,22 triliun) pada 2030, dengan pertumbuhan rata-rata 6,7% per tahun.\n\nNamun, meningkatnya penolakan warga dan gugatan hukum kini menjadi tantangan bagi ekspansi industri tersebut, terutama terkait lemahnya aturan penempatan fasilitas di dekat permukiman."
   },
   {
    "source": "partainasdem",
@@ -25,7 +71,7 @@
    "link": "https://partainasdem.id/2026/11/28/hadapi-cuaca-ekstrem-wibi-andrino-ingatkan-mitigasi-banjir-dan-86-titik-rawan-longsor-di-jaksel/",
    "pubDate": "Sat, 28 Nov 2026 00:04:00 +0000",
    "description": "JAKARTA (28 November): Wakil Ketua DPRD DKI Jakarta Wibi Andrino menekankan pentingnya langkah-langkah taktis untuk memitigasi banjir dan longsor dalam menghadapi musim penghujan serta cuaca ekstrem. Hal tersebut disampaikan Wibi saat rapat koordinasi penanganan banjir Komisi D DPRD DKI Jakarta bersama Wali Kota Jakarta Selatan Syafrin Liputo dan Dinas Sumber Daya Air (SDA) DKI Jakarta. [&#8230;]",
-   "fetched_at": "2026-11-29T18:56:07+07:00",
+   "fetched_at": "2026-11-30T01:14:35+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -35,20 +81,34 @@
    "content": "JAKARTA (28 November): Wakil Ketua DPRD DKI Jakarta Wibi Andrino menekankan pentingnya langkah-langkah taktis untuk memitigasi banjir dan longsor dalam menghadapi musim penghujan serta cuaca ekstrem. Hal tersebut disampaikan Wibi saat rapat koordinasi penanganan banjir Komisi D DPRD DKI Jakarta bersama Wali Kota Jakarta Selatan Syafrin Liputo dan Dinas Sumber Daya Air (SDA) DKI Jakarta.\n\nMenurut Wibi, koordinasi dan pembahasan mengenai langkah mitigasi sangat diperlukan agar pemerintah memiliki kesiapan dalam menghadapi potensi bencana selama musim penghujan.\n\n“Kita bisa berdiskusi mengenai langkah-langkah mitigasi musim penghujan dan cuaca ekstrem. Kita harus punya langkah-langkah taktis,” ujar Wibi di Kantor Wali Kota Jaksel, Jumat (27/11).\n\nWibi juga menyoroti peristiwa longsor yang belum lama ini terjadi di wilayah Pejaten Timur, Jakarta Selatan. Berdasarkan hasil rapat, Dinas SDA mencatat terdapat 86 titik yang berpotensi mengalami longsor di Jakarta Selatan.\n\n“Tentu kita ingin menanyakan, langkah apa yang DPRD DKI Jakarta, Wali Kota Jakarta Selatan, serta para pemangku kepentingan terkait bisa kerjakan untuk mengatasi atau memitigasi ini,” jelas Wibi.\n\nTerkait penanganan banjir, Wibi mengakui bahwa pompa bergerak (mobile pump) dan pompa lainnya telah menjadi bagian dari upaya penanganan yang dimiliki Jakarta Selatan. Namun, ia menilai ketersediaan petugas di lapangan juga perlu menjadi perhatian.\n\nSaat ini, Jakarta Selatan hanya memiliki 40 petugas Satgas SDA per kecamatan. Jumlah tersebut dinilai masih terbatas jika dibandingkan dengan wilayah lain yang menurut Kepala Dinas SDA memiliki rata-rata 90 petugas per kecamatan.\n\nLegislator Partai NasDem ini menambahkan, persoalan banjir tidak berdiri sendiri. Penanganannya berkaitan dengan berbagai persoalan lain, mulai dari kondisi saluran air, penumpukan sampah, hingga keberadaan hunian ilegal di bantaran kali.\n\n“Beban berat ini ada di pundak Bapak Syafrin Liputo selaku Wali Kota Jakarta Selatan untuk bisa mengorkestrasikan seluruh dinas terkait. Ini bukan hanya masalah Dinas SDA, tetapi membutuhkan kolaborasi dengan Dinas Tata Ruang ataupun Lingkungan Hidup, misalnya ketika kita bicara masalah sampah yang menumpuk di sungai maupun persoalan sampah di Bantargebang,” jelasnya.\n\nMelalui rapat koordinasi tersebut, Wibi berharap berbagai persoalan yang berkaitan dengan penanganan banjir dapat diurai bersama seluruh pemangku kepentingan. Upaya mitigasi dan koordinasi lintas dinas dinilai penting agar penanganan dapat dilakukan sebelum musim penghujan dan cuaca ekstrem semakin berdampak pada masyarakat.\n\n“Muaranya jelas, penanganan banjir di Jakarta Selatan ini supaya bisa kita cegah saat musim penghujan dan cuaca ekstrem berlangsung,” pungkasnya. (FM/AS)"
   },
   {
-   "source": "katadata",
+   "source": "harianjogja",
    "getter": "auto",
-   "title": "Wakil Ketua DPR Saan Bantu Pemulihan Tambun Selatan Terdampak Puting Beliung",
-   "link": "https://katadata.co.id/berita/daerah/6b0ba9a85f58c/wakil-ketua-dpr-saan-bantu-pemulihan-tambun-selatan-terdampak-puting-beliung",
-   "pubDate": "Sun, 29 Nov 2026 11:46:00 +0700",
-   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/29/Wakil_Ketua_DPR_RI_Saan_Mustopa_kiri-2026_11_29-11_26_48_56255483738ff3fbbad36f42c48ee8c2_620x413_thumb.jpg\" alt=\"Wakil Ketua DPR RI Saan Mustopa (kiri) \" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Wakil Ketua DPR Saan Mustopa menyalurkan bantuan bagi warga Tambun Selatan di Kabupaten Bekasi yang terdampak puting beliung. Sekitar 20 rumah serta sejumlah fasilitas umum mengalami kerusakan.</p>",
-   "fetched_at": "2026-11-29T18:55:46+07:00",
+   "title": "BMKG Catat 480 Gempa Bumi Guncang Sulawesi Utara pada Oktober 2026",
+   "link": "https://news.harianjogja.com/r-1280812/bmkg-catat-480-gempa-bumi-guncang-sulawesi-utara-pada-oktober-2026",
+   "pubDate": "Mon, 30 Nov 2026 06:57:41 +0700",
+   "description": "BMKG mencatat 480 gempa bumi tektonik di Sulawesi Utara dan sekitarnya selama Oktober 2026, didominasi gempa dangkal.",
+   "fetched_at": "2026-11-30T01:14:15+07:00",
    "categories": [
-    "bencana",
-    "pemerintahan"
+    "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 477,
-   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/29/Wakil_Ketua_DPR_RI_Saan_Mustopa_kiri-2026_11_29-11_26_48_56255483738ff3fbbad36f42c48ee8c2_620x413_thumb.jpg\" alt=\"Wakil Ketua DPR RI Saan Mustopa (kiri) \" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Wakil Ketua DPR Saan Mustopa menyalurkan bantuan bagi warga Tambun Selatan di Kabupaten Bekasi yang terdampak puting beliung. Sekitar 20 rumah serta sejumlah fasilitas umum mengalami kerusakan.</p>"
+   "content_chars": 117,
+   "content": "BMKG mencatat 480 gempa bumi tektonik di Sulawesi Utara dan sekitarnya selama Oktober 2026, didominasi gempa dangkal."
+  },
+  {
+   "source": "antara",
+   "getter": "getter2",
+   "title": "Pos PGA: Karangetang empat kali erupsi hingga pukul 24.00 Wita",
+   "link": "https://www.antaranews.com/berita/5887107/pos-pga-karangetang-empat-kali-erupsi-hingga-pukul-2400-wita",
+   "pubDate": "Mon, 30 Nov 2026 04:19:15 +0700",
+   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/11/30/1002209017.jpg\" align=\"left\" border=\"0\" />Pos Pengamatan Gunung Api (PGA) dalam laporan aktivitas Karangetang hingga Minggu (29/12) pukul 24.00 Wita menyebutkan, ...",
+   "fetched_at": "2026-11-30T01:11:14+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 227,
+   "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/11/30/1002209017.jpg\" align=\"left\" border=\"0\" />Pos Pengamatan Gunung Api (PGA) dalam laporan aktivitas Karangetang hingga Minggu (29/12) pukul 24.00 Wita menyebutkan, ..."
   }
  ]
 }
