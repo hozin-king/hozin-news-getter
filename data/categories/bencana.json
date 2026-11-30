@@ -1,68 +1,143 @@
 {
- "updated_at": "2026-11-30T10:07:00+07:00",
+ "updated_at": "2026-11-30T21:51:13+07:00",
  "category": "bencana",
- "count": 7,
+ "count": 11,
  "articles": [
   {
-   "source": "vidio",
+   "source": "pesisirselatankab",
    "getter": "auto",
-   "title": "Longsor Banjarnegara, Lima Korban Tewas Ditemukan | Liputan 6",
-   "link": "https://www.vidio.com/watch/9778924-longsor-banjarnegara-lima-korban-tewas-ditemukan-liputan-6",
-   "pubDate": "Mon, 30 Nov 2026 07:47:15 +0700",
-   "description": "Pencarian korban tanah longsor di Banjarnegara, Jawa Tengah membuahkan hasil. Tim SAR gabungan menemukan empat korban dalam kondisi meninggal dunia, sehingga total lima korban tewas telah ditemukan.",
-   "fetched_at": "2026-11-30T01:14:50+07:00",
-   "categories": [
-    "bencana",
-    "hukum-kriminal"
-   ],
-   "content_status": "partial",
-   "content_chars": 198,
-   "content": "Pencarian korban tanah longsor di Banjarnegara, Jawa Tengah membuahkan hasil. Tim SAR gabungan menemukan empat korban dalam kondisi meninggal dunia, sehingga total lima korban tewas telah ditemukan."
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Hujan Deras Picu Banjir Bandang & Longsor di Empat Kabupaten | Liputan 6",
-   "link": "https://www.vidio.com/watch/9778923-hujan-deras-picu-banjir-bandang-longsor-di-empat-kabupaten-liputan-6",
-   "pubDate": "Mon, 30 Nov 2026 07:46:02 +0700",
-   "description": "Hujan deras yang mengguyur sejumlah wilayah di Pulau Jawa memicu bencana banjir dan tanah longsor di empat kabupaten. Di Pemalang dan Cilacap, Jawa Tengah, banjir bandang serta jebolnya tanggul sungai merendam ratusan rumah warga. Sementara di Cianjur dan Garut, Jawa Barat, luapan sungai dan longsor merendam permukiman hingga memutus akses jalan provinsi.",
-   "fetched_at": "2026-11-30T01:14:50+07:00",
+   "title": "Kesadaran Kecil, Perlindungan Besar dalam Menghadapi Bencana",
+   "link": "https://pesisirselatankab.go.id/berita/kesadaran-kecil-perlindungan-besar-dalam-menghadapi-bencana",
+   "pubDate": "Mon, 30 Nov 2026 08:45:18 +0700",
+   "description": "Bencana alam sering kali datang tanpa dapat dipastikan waktu dan dampaknya. Hujan dengan intensitas tinggi yang berlangsung dalam waktu lama, misalnya, dapat meningkatkan risiko banjir dan tanah longsor, terutama di wilayah yang memiliki kondisi geografis rentan. Dalam situasi seperti ini, kesiapan…",
+   "fetched_at": "2026-11-30T09:59:34+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 357,
-   "content": "Hujan deras yang mengguyur sejumlah wilayah di Pulau Jawa memicu bencana banjir dan tanah longsor di empat kabupaten. Di Pemalang dan Cilacap, Jawa Tengah, banjir bandang serta jebolnya tanggul sungai merendam ratusan rumah warga. Sementara di Cianjur dan Garut, Jawa Barat, luapan sungai dan longsor merendam permukiman hingga memutus akses jalan provinsi."
+   "content_chars": 300,
+   "content": "Bencana alam sering kali datang tanpa dapat dipastikan waktu dan dampaknya. Hujan dengan intensitas tinggi yang berlangsung dalam waktu lama, misalnya, dapat meningkatkan risiko banjir dan tanah longsor, terutama di wilayah yang memiliki kondisi geografis rentan. Dalam situasi seperti ini, kesiapan…"
   },
   {
-   "source": "timesindonesia",
+   "source": "vidio",
    "getter": "auto",
-   "title": "Diguyur Hujan Lebat, Banjir dan Longsor Sempat Putus Dua Jalur Provinsi di Cianjur",
-   "link": "https://timesindonesia.co.id/peristiwa-daerah/620088/diguyur-hujan-lebat-banjir-dan-longsor-sempat-putus-dua-jalur-provinsi-di-cianjur",
-   "pubDate": "Mon, 30 Nov 2026 07:09:00 +0000",
-   "description": "Banjir dan tanah longsor di Kabupaten Cianjur sempat melumpuhkan akses dua ruas jalan provinsi di Kecamatan Sindangbarang dan Cibinong. Kini jalur telah kembali normal setelah dibersihkan petugas BPBD.",
-   "fetched_at": "2026-11-30T01:14:43+07:00",
+   "title": "Gladian ESAR Wanadri Perkuat Kolaborasi Tim SAR Hadapi Bencana Alam | SAPA SIANG",
+   "link": "https://www.vidio.com/watch/9779440-gladian-esar-wanadri-perkuat-kolaborasi-tim-sar-hadapi-bencana-alam-sapa-siang",
+   "pubDate": "Mon, 30 Nov 2026 15:26:39 +0700",
+   "description": "JAWA BARAT, KOMPAS.TV - Gladian ESAR Wanadri 2026 digelar di kawasan Taman Nasional Gunung Gede Pangrango, Jawa Barat, untuk melatih kesiapsiagaan relawan SAR menghadapi bencana.\n\nSelama sepekan, peserta menjalani latihan navigasi, pencarian, pertolongan, evakuasi, hingga koordinasi dan komunikasi di medan hutan dan pegunungan.\n\nLatihan ini melibatkan berbagai unsur untuk memperkuat kemampuan teknis serta kolaborasi dalam operasi pencarian dan pertolongan.\n\nMelalui kegiatan ini, kompetensi poten",
+   "fetched_at": "2026-11-30T09:59:23+07:00",
    "categories": [
     "bencana"
    ],
-   "content_status": "full",
-   "content_chars": 2031,
-   "content": "Guyuran hujan berintensitas lebat dalam beberapa hari terakhir memicu bencana banjir dan tanah longsor di sejumlah titik wilayah Kabupaten Cianjur, Provinsi Jawa Barat.\n\nDampak bencana hidrometeorologi tersebut sempat melumpuhkan kelancaran arus kendaraan di dua ruas jalan provinsi yang berada di Kecamatan Sindangbarang serta Kecamatan Cibinong.\n\nDi Kecamatan Sindangbarang, meluapnya air dari muara Sungai Cikadu merendam permukaan jalan provinsi sehingga akses lalu lintas terputus sementara. Selain menggenangi jalan raya, luapan banjir juga masuk ke sedikitnya 15 rumah penduduk di sekitar lokasi.\n\nPada waktu yang berdekatan, tebing di pinggir jalan provinsi kawasan Kecamatan Cibinong mengalami longsor. Timbunan tanah dan material tebing menutup sebagian badan jalan sehingga menghambat perjalanan para pengendara.\n\nSekretaris Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Cianjur Asep Sudrajat menjelaskan bahwa situasi di kedua titik bencana kini telah kembali normal seusai tim di lapangan merampungkan penyedotan serta pembersihan material.\n\n\"Alhamdulillah, saat ini kondisi di kedua lokasi sudah kembali normal. Luapan air sudah surut, sementara material longsoran yang menutupi badan jalan juga telah dievakuasi oleh petugas sehingga akses kendaraan sudah dapat dilalui kembali,\" katanya dalam keterangan yang diterima, Senin (30/11/2026).\n\nMeski jalur transportasi sudah terbuka, BPBD mengingatkan penduduk di kawasan rawan bencana maupun para pengendara agar tetap meningkatkan kewaspadaan terhadap ancaman cuaca buruk susulan.\n\n\"Kami mengimbau kepada masyarakat dan para pengguna jalan agar selalu berhati-hati dan meningkatkan kewaspadaan, terutama saat hujan turun. Jika kondisi tidak memungkinkan, sebaiknya segera mencari tempat berteduh yang lebih aman dan menghindari lokasi-lokasi rawan bencana,\" ujarnya.\n\nWarga juga diminta proaktif segera melapor kepada aparat setempat apabila melihat tanda-tanda awal potensi bencana di lingkungannya agar langkah penanganan darurat dapat segera dijalankan. (*)"
+   "content_status": "partial",
+   "content_chars": 500,
+   "content": "JAWA BARAT, KOMPAS.TV - Gladian ESAR Wanadri 2026 digelar di kawasan Taman Nasional Gunung Gede Pangrango, Jawa Barat, untuk melatih kesiapsiagaan relawan SAR menghadapi bencana.\n\nSelama sepekan, peserta menjalani latihan navigasi, pencarian, pertolongan, evakuasi, hingga koordinasi dan komunikasi di medan hutan dan pegunungan.\n\nLatihan ini melibatkan berbagai unsur untuk memperkuat kemampuan teknis serta kolaborasi dalam operasi pencarian dan pertolongan.\n\nMelalui kegiatan ini, kompetensi poten"
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Antisipasi Banjir di Ibu Kota | Liputan 6",
+   "link": "https://www.vidio.com/watch/9779406-antisipasi-banjir-di-ibu-kota-liputan-6",
+   "pubDate": "Mon, 30 Nov 2026 15:13:21 +0700",
+   "description": "Tak hanya di daerah, banjir juga jadi ancaman bagi Jakarta ketika hujan tiba. Pemkot mulai mengeruk dan menormalisasi belasan sungai serta memitigasi bencana banjir ketika curah hujan meningkat.",
+   "fetched_at": "2026-11-30T09:59:23+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 194,
+   "content": "Tak hanya di daerah, banjir juga jadi ancaman bagi Jakarta ketika hujan tiba. Pemkot mulai mengeruk dan menormalisasi belasan sungai serta memitigasi bencana banjir ketika curah hujan meningkat."
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Siaga Bencana, Mendagri Tito Larang Kepala Daerah ke Luar Negeri saat Libur Nataru | Liputan 6",
+   "link": "https://www.vidio.com/watch/9779436-siaga-bencana-mendagri-tito-larang-kepala-daerah-ke-luar-negeri-saat-libur-nataru-liputan-6",
+   "pubDate": "Mon, 30 Nov 2026 15:13:15 +0700",
+   "description": "Menteri Dalam Negeri Tito Karnavian melarang seluruh kepala daerah bepergian ke luar negeri selama libur Natal 2026 dan Tahun Baru 2027. \n\nKebijakan yang berlaku mulai 22 Desember 2026 hingga 3 Januari 2027 ini bertujuan memastikan kepala daerah tetap siaga dalam mengantisipasi potensi bencana, seperti banjir dan longsor, bersama Forkopimda. \n\nLarangan tersebut disampaikan Tito usai Rapat Koordinasi Penanganan dan Antisipasi Bencana Banjir di Kantor Kemendagri, Jakarta Pusat, Senin (30/11).",
+   "fetched_at": "2026-11-30T09:59:23+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 495,
+   "content": "Menteri Dalam Negeri Tito Karnavian melarang seluruh kepala daerah bepergian ke luar negeri selama libur Natal 2026 dan Tahun Baru 2027. \n\nKebijakan yang berlaku mulai 22 Desember 2026 hingga 3 Januari 2027 ini bertujuan memastikan kepala daerah tetap siaga dalam mengantisipasi potensi bencana, seperti banjir dan longsor, bersama Forkopimda. \n\nLarangan tersebut disampaikan Tito usai Rapat Koordinasi Penanganan dan Antisipasi Bencana Banjir di Kantor Kemendagri, Jakarta Pusat, Senin (30/11)."
+  },
+  {
+   "source": "antarafoto",
+   "getter": "auto",
+   "title": "Siaga darurat penanggulangan bencana di Riau",
+   "link": "https://www.antarafoto.com/id/view/2918207/siaga-darurat-penanggulangan-bencana-di-riau",
+   "pubDate": "Mon, 30 Nov 2026 16:55:02 +0700",
+   "description": "Warga melintasi banjir yang merendam kawasan permukiman penduduk di Pekanbaru, Riau, Senin (30/11/2026). Pemerintah Provinsi Riau menetapkan status Siaga Darurat Penanggulangan Bencana Hidrometeorologi Basah tahun 2026 selama 67 hari kedepan hingga 31 Januari 2027 sebagai langkah antisipasi menghadapi potensi bencana hidrometeorologi seperti banjir dan longsor menyusul meningkatnya curah hujan di Provinsi tersebut. ANTARA FOTO/Rony Muharrman/agr",
+   "fetched_at": "2026-11-30T09:59:19+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 449,
+   "content": "Warga melintasi banjir yang merendam kawasan permukiman penduduk di Pekanbaru, Riau, Senin (30/11/2026). Pemerintah Provinsi Riau menetapkan status Siaga Darurat Penanggulangan Bencana Hidrometeorologi Basah tahun 2026 selama 67 hari kedepan hingga 31 Januari 2027 sebagai langkah antisipasi menghadapi potensi bencana hidrometeorologi seperti banjir dan longsor menyusul meningkatnya curah hujan di Provinsi tersebut. ANTARA FOTO/Rony Muharrman/agr"
+  },
+  {
+   "source": "antarafoto",
+   "getter": "auto",
+   "title": "Siaga darurat penanggulangan bencana di Riau",
+   "link": "https://www.antarafoto.com/id/view/2918203/siaga-darurat-penanggulangan-bencana-di-riau",
+   "pubDate": "Mon, 30 Nov 2026 16:55:02 +0700",
+   "description": "Petugas BPBD Kota Pekanbaru membantu warga keluar dari rumahnya yang terendam banjir di kawasan permukiman penduduk di Pekanbaru, Riau, Senin (30/11/2026). Pemerintah Provinsi Riau menetapkan status Siaga Darurat Penanggulangan Bencana Hidrometeorologi Basah tahun 2026 selama 67 hari kedepan hingga 31 Januari 2027 sebagai langkah antisipasi menghadapi potensi bencana hidrometeorologi seperti banjir dan longsor menyusul meningkatnya curah hujan di Provinsi tersebut. ANTARA FOTO/Rony Muharrman/agr",
+   "fetched_at": "2026-11-30T09:59:19+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 500,
+   "content": "Petugas BPBD Kota Pekanbaru membantu warga keluar dari rumahnya yang terendam banjir di kawasan permukiman penduduk di Pekanbaru, Riau, Senin (30/11/2026). Pemerintah Provinsi Riau menetapkan status Siaga Darurat Penanggulangan Bencana Hidrometeorologi Basah tahun 2026 selama 67 hari kedepan hingga 31 Januari 2027 sebagai langkah antisipasi menghadapi potensi bencana hidrometeorologi seperti banjir dan longsor menyusul meningkatnya curah hujan di Provinsi tersebut. ANTARA FOTO/Rony Muharrman/agr"
+  },
+  {
+   "source": "antarafoto",
+   "getter": "auto",
+   "title": "Siaga darurat penanggulangan bencana di Riau",
+   "link": "https://www.antarafoto.com/id/view/2918199/siaga-darurat-penanggulangan-bencana-di-riau",
+   "pubDate": "Mon, 30 Nov 2026 16:55:02 +0700",
+   "description": "Petugas BPBD Kota Pekanbaru membantu warga keluar dari rumahnya yang terendam banjir di kawasan permukiman penduduk di Pekanbaru, Riau, Senin (30/11/2026). Pemerintah Provinsi Riau menetapkan status Siaga Darurat Penanggulangan Bencana Hidrometeorologi Basah tahun 2026 selama 67 hari kedepan hingga 31 Januari 2027 sebagai langkah antisipasi menghadapi potensi bencana hidrometeorologi seperti banjir dan longsor menyusul meningkatnya curah hujan di Provinsi tersebut. ANTARA FOTO/Rony Muharrman/agr",
+   "fetched_at": "2026-11-30T09:59:19+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 500,
+   "content": "Petugas BPBD Kota Pekanbaru membantu warga keluar dari rumahnya yang terendam banjir di kawasan permukiman penduduk di Pekanbaru, Riau, Senin (30/11/2026). Pemerintah Provinsi Riau menetapkan status Siaga Darurat Penanggulangan Bencana Hidrometeorologi Basah tahun 2026 selama 67 hari kedepan hingga 31 Januari 2027 sebagai langkah antisipasi menghadapi potensi bencana hidrometeorologi seperti banjir dan longsor menyusul meningkatnya curah hujan di Provinsi tersebut. ANTARA FOTO/Rony Muharrman/agr"
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Data Center Mulai Ditolak di Dunia, Warga Jepang Ramai-Ramai Protes",
-   "link": "https://www.cnbcindonesia.com/news/20261130075357-4-789558/data-center-mulai-ditolak-di-dunia-warga-jepang-ramai-ramai-protes",
-   "pubDate": "Mon, 30 Nov 2026 08:00:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/10/16/data-center-reutersdaniele-mascolo-1792125100511_169.jpeg?w=1200&amp;q=90\"/> Warga Jepang menolak pembangunan pusat data dekat permukiman akibat kebisingan dan risiko lingkungan. Pemerintah siapkan pedoman untuk mencegah konflik.",
-   "fetched_at": "2026-11-30T01:14:41+07:00",
+   "title": "Antisipasi Bencana, Tito Minta Kepala Daerah Siaga Saat Nataru",
+   "link": "https://www.cnbcindonesia.com/news/20261130161545-4-789801/antisipasi-bencana-tito-minta-kepala-daerah-siaga-saat-nataru",
+   "pubDate": "Mon, 30 Nov 2026 16:20:20 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/30/kemendagri-1796030398053_169.jpeg?w=1200&amp;q=90\"/> Mendagri Tito Karnavian meminta kepala daerah tetap siaga selama libur Nataru. Mereka harus antisipasi bencana hidrometeorologi dan pimpin Forkopimda.",
+   "fetched_at": "2026-11-30T09:59:17+07:00",
+   "categories": [
+    "bencana",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3878,
+   "content": "Antisipasi Bencana, Tito Minta Kepala Daerah Siaga Saat Nataru\n\nJakarta, CNBC Indonesia - Menteri Dalam Negeri (Mendagri), Muhammad Tito Karnavian meminta kepala daerah untuk tidak meninggalkan wilayahnya masing-masing selama libur Natal dan Tahun Baru (Nataru). Kepala daerah diminta tetap siaga dan menyiapkan langkah antisipasi bencana, menyusul prakiraan Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengenai potensi hujan dengan intensitas ringan hingga lebat di sejumlah daerah.\n\nTito mengingatkan, kepala daerah tidak bisa bekerja sendiri dalam melakukan mitigasi bencana. Sebagai ketua Forum Koordinasi Pimpinan Daerah (Forkopimda) sesuai Peraturan Pemerintah (PP) Nomor 12 Tahun 2022 tentang Forkopimda, kepala daerah dapat mengoordinasikan upaya mitigasi bencana di wilayahnya dengan melibatkan Tentara Nasional Indonesia (TNI), Kepolisian Negara Republik Indonesia (Polri), serta berbagai unsur pemerintah pusat di daerah.\n\nHal tersebut disampaikan Tito saat Rapat Koordinasi Penanganan Daerah yang Mengalami Bencana Banjir dan Antisipasi Terjadinya Bencana Banjir berlangsung secara hybrid di Gedung Sasana Bhakti Praja (SBP), Kantor Pusat Kementerian Dalam Negeri (Kemendagri), Jakarta, Senin (30/11/2026).\n\nTito menambahkan, selama nataru, masyarakat diperbolehkan untuk berlibur. Sementara itu, kepala daerah harus memimpin Forkopimda.\n\n\"Kepala daerah tidak ada yang ke luar negeri ya selama Natal-Tahun Baru. Masyarakat boleh berlibur, kepala daerah tidak boleh berlibur, dia harus memimpin Forkopimda,\" terang Tito dalam keterangannya, Senin (30/11/2026).\n\nSebagai tindak lanjut hasil rapat terbatas yang dipimpin langsung oleh Presiden Prabowo Subianto pada 9 November 2026, Tito mengimbau daerah mulai mengantisipasi potensi bencana hidrometeorologi, seperti banjir dan longsor. Ia juga meminta masyarakat tetap tenang karena pemerintah pusat telah menyiapkan langkah antisipasi.\n\n\"Masyarakat tidak perlu untuk panik, khawatir, dan lain-lain. [Yang] kita lakukan adalah pemerintah pusat dan daerah mempersiapkan, mengantisipasi kalau terjadi keadaan bencana,\" tuturnya.\n\nDalam kesempatan tersebut, Tito merinci persiapan pemerintah untuk mengantisipasi bencana hidrometeorologi. Badan Nasional Penanggulangan Bencana (BNPB) dan Badan Nasional Pencarian dan Pertolongan (Basarnas) telah memaparkan langkah-langkah kesiapsiagaan dalam forum tersebut. TNI dan Polri juga telah memberikan instruksi kepada jajarannya untuk turut bergerak bersama pemerintah daerah (Pemda).\n\nPerum Bulog telah memberikan instruksi kepada jajarannya. Sementara itu, Badan Pangan Nasional (Bapanas) menyusun prosedur penggunaan cadangan beras untuk penanganan bencana. Adapun Badan Gizi Nasional (BGN) siap mengaktifkan Satuan Pelayanan Pemenuhan Gizi (SPPG) sebagai dapur umum bagi para penyintas jika terjadi krisis, seperti saat bencana di Aceh tahun lalu.\n\n\"Termasuk operasi modifikasi cuaca untuk mengurangi potensi bencana di darat, hujan di darat. Ya, hujan itu dijatuhkan di laut,\" pungkas Tito.\n\nTurut hadir secara langsung maupun virtual dalam forum tersebut sejumlah pimpinan dan perwakilan kementerian/lembaga yang menyampaikan paparan serta arahan. Mereka di antaranya Kepala Basarnas Mohammad Syafii, Kepala BNPB Kristomei Sianturi, Kepala Badan Pengendalian Pembangunan dan Investigasi Khusus (Bappisus) Aris Marsudiyanto, Kepala Badan Komunikasi Pemerintah (Bakom) Syahganda Nainggolan, Kepala BMKG Teuku Faisal Fathani, Wakil Menteri Sosial (Wamensos) Agus Jabo Priyono, serta perwakilan TNI, Polri, Kementerian Pekerjaan Umum (PU), Kementerian Kesehatan (Kemenkes), Perum Bulog, dan BGN.\n\nHadir pula Wakil Menteri Dalam Negeri (Wamendagri) Akhmad Wiyagus, Sekretaris Jenderal (Sekjen) Kemendagri Tomsi Tohir, serta pejabat Kemendagri lainnya. Forum ini juga diikuti secara virtual oleh para kepala daerah atau pejabat yang mewakili serta jajaran Forkopimda."
+  },
+  {
+   "source": "darilaut",
+   "getter": "auto",
+   "title": "Gempa Bumi M7,4 di Alaska Memicu Tsunami",
+   "link": "https://darilaut.id/berita/gempa-bumi-m74-di-alaska-memicu-tsunami",
+   "pubDate": "Mon, 30 Nov 2026 06:40:51 +0000",
+   "description": "<p>Darilaut &#8211; Gempa bumi berkekuatan magnitudo (M)7,4 terjadi di wilayah Kepulauan Aleut bagian barat, Alaska. Gempa yang terjadi akibat sesar geser tersebut memicu peringatan tsunami. National Weather Service (Layanan Cuaca Nasional) melaporkan peringatan tsunami di Alaska tetap berlaku. Peringatan tsunami berarti tsunami dengan genangan air yang signifikan mungkin terjadi atau sedang berlangsung. Tsunami merupakan rangkaian [&#8230;]</p>\n<p>The post <a href=\"https://darilaut.id/berita/ge",
+   "fetched_at": "2026-11-30T09:59:16+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "full",
-   "content_chars": 4054,
-   "content": "Data Center Mulai Ditolak di Dunia, Warga Jepang Ramai-Ramai Protes\n\nJakarta, CNBC Indonesia - Ledakan pembangunan pusat data (data center) di Jepang mulai memicu penolakan warga. Pasalnya, fasilitas tersebut semakin banyak dibangun di dekat kawasan permukiman.\n\nKebisingan generator, asap pembakaran bahan bakar, hingga risiko lingkungan membuat masyarakat khawatir terhadap dampak industri yang selama ini diandalkan untuk mendorong pertumbuhan ekonomi negara tersebut.\n\n\"Setiap pagi saat saya melangkah keluar, seluruh pemandangan saya tertutup oleh bangunan-bangunan itu. Rasanya menyesakkan,\" ujar Susumu Goto, pensiunan mekanik berusia 76 tahun yang tinggal di Kashiwa, timur laut Tokyo, seperti dikutip Reuters, Senin (30/11/2026).\n\nRumah Goto kini berhadapan langsung dengan dua gedung pusat data setinggi 31 meter milik perusahaan pengelola aset asal Hong Kong, PAG.\n\nJepang menjadi tujuan investasi pusat data berkat regulasi yang relatif longgar dan stabilitas politik. Namun, sekitar 60% fasilitas tersebut terkonsentrasi di dalam dan sekitar metropolitan Tokyo yang dihuni sekitar 37 juta orang, sehingga memicu gesekan dengan masyarakat setempat. Pemerintah dan kelompok industri kini menyiapkan pedoman untuk mencegah konflik, dengan rencana aksi yang ditargetkan rampung akhir tahun ini.\n\nPenolakan juga muncul di Distrik Koto, Tokyo, tempat perusahaan asal Singapura, Empyrion Digital, membangun pusat data setinggi 51 meter yang ditargetkan selesai pada 2029. Gedung apartemen milik warga bernama Ayano Sasaki hanya berjarak 3,7 meter dari lokasi proyek, yang direncanakan memiliki tangki bawah tanah berisi 1,2 juta liter bahan bakar minyak berat.\n\n\"Sungguh luar biasa bahwa bangunan seperti ini bisa didirikan di sini tanpa adanya peraturan khusus,\" kata Sasaki, perawat berusia 37 tahun.\n\nKekhawatiran warga semakin besar karena kawasan tersebut rawan banjir dan termasuk wilayah dengan risiko gempa bumi tinggi. Mereka bahkan telah mengajukan petisi kepada pemerintah Tokyo agar menetapkan aturan mengikat terkait kebisingan, panas, keamanan bahan bakar, dan lokasi pembangunan pusat data.\n\nGangguan operasional juga dirasakan Goto. Ia mengaku harus menutup jendela atau meninggalkan rumah ketika generator cadangan diuji karena suara bising dan udara panas yang dihasilkan.\n\nDalam dua bulan terakhir, pengujian generator di fasilitas dekat rumahnya berlangsung sekitar 110 jam. PAG menyatakan telah memasang penghalang suara, membatasi jam pengujian, serta mengadakan pertemuan rutin dengan warga untuk membahas keluhan mereka.\n\nWarga Inzai, kota di antara Tokyo dan Bandara Narita, memilih menempuh jalur hukum untuk menolak pembangunan pusat data. Junichi Takeda bersama sejumlah warga menggugat pemerintah kota dan perusahaan inspeksi bangunan Japan ERI terkait proyek pusat data berkapasitas 32 megawatt milik perusahaan Inggris, Colt Data Centre Services, yang hanya berjarak 11 meter dari apartemennya.\n\nPara penggugat menilai proyek tersebut keliru dikategorikan sebagai perkantoran, bukan pabrik atau gudang. Mereka berpendapat, klasifikasi yang tidak tepat itu membuat pusat data dapat dibangun di lokasi yang seharusnya tidak mengizinkan fasilitas semacam itu.\n\n\"Jepang belum menetapkan undang-undang yang memadai. Itulah sebabnya kita melihat pusat data berskala besar direncanakan di kawasan permukiman atau di depan stasiun kereta,\" ujar pengacara warga, Satoshi Oikawa. Menurutnya, kondisi tersebut mengancam kehidupan dan hak masyarakat sekitar. Pemerintah Kota Inzai dan Japan ERI menolak berkomentar karena perkara masih berjalan.\n\nDi sisi lain, prospek bisnis pusat data Jepang masih menjanjikan. Konsultan JLL memperkirakan nilai pasar industri tersebut meningkat dari US$23,4 miliar (sekitar Rp427,62 triliun) pada 2024 menjadi US$33,4 miliar (sekitar Rp610,22 triliun) pada 2030, dengan pertumbuhan rata-rata 6,7% per tahun.\n\nNamun, meningkatnya penolakan warga dan gugatan hukum kini menjadi tantangan bagi ekspansi industri tersebut, terutama terkait lemahnya aturan penempatan fasilitas di dekat permukiman."
+   "content_chars": 1433,
+   "content": "Darilaut – Gempa bumi berkekuatan magnitudo (M)7,4 terjadi di wilayah Kepulauan Aleut bagian barat, Alaska. Gempa yang terjadi akibat sesar geser tersebut memicu peringatan tsunami.\n\nNational Weather Service (Layanan Cuaca Nasional) melaporkan peringatan tsunami di Alaska tetap berlaku. Peringatan tsunami berarti tsunami dengan genangan air yang signifikan mungkin terjadi atau sedang berlangsung.\n\nTsunami merupakan rangkaian gelombang yang tetap berbahaya selama berjam-jam setelah gelombang pertama tiba. Gelombang pertama belum tentu yang terbesar.\n\nMenurut U.S. Geological Survey (Survei Geologi AS) gempa bumi berkekuatan M 7,4 pada 30 November 2026 di Kepulauan Rat, bagian barat Kepulauan Aleut, Alaska, terjadi akibat sesar geser (strike-slip faulting) pada kedalaman dangkal di dalam zona subduksi Alaska-Aleut.\n\nAnalisis mekanisme fokus untuk peristiwa ini menunjukkan bahwa pergeseran terjadi pada sesar dengan kemiringan curam yang mengarah ke barat daya, atau pada sesar dengan kemiringan curam yang mengarah ke utara-barat laut, kata USGS.\n\nDi lokasi gempa ini, kata USGS, Lempeng Pasifik bergerak ke arah barat laut relatif terhadap Lempeng Amerika Utara dengan kecepatan sekitar 7 cm/tahun.\n\nLempeng Pasifik mulai menunjam ke dalam mantel di Palung Aleut, sekitar 100 km di sebelah selatan lokasi gempa ini.\n\nMenginformasikan berbagai perihal tentang laut, pesisir, ikan, kapal, berita terkini dan lain sebagainya."
   },
   {
    "source": "partainasdem",
@@ -71,7 +146,7 @@
    "link": "https://partainasdem.id/2026/11/28/hadapi-cuaca-ekstrem-wibi-andrino-ingatkan-mitigasi-banjir-dan-86-titik-rawan-longsor-di-jaksel/",
    "pubDate": "Sat, 28 Nov 2026 00:04:00 +0000",
    "description": "JAKARTA (28 November): Wakil Ketua DPRD DKI Jakarta Wibi Andrino menekankan pentingnya langkah-langkah taktis untuk memitigasi banjir dan longsor dalam menghadapi musim penghujan serta cuaca ekstrem. Hal tersebut disampaikan Wibi saat rapat koordinasi penanganan banjir Komisi D DPRD DKI Jakarta bersama Wali Kota Jakarta Selatan Syafrin Liputo dan Dinas Sumber Daya Air (SDA) DKI Jakarta. [&#8230;]",
-   "fetched_at": "2026-11-30T01:14:35+07:00",
+   "fetched_at": "2026-11-30T09:59:09+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -81,34 +156,22 @@
    "content": "JAKARTA (28 November): Wakil Ketua DPRD DKI Jakarta Wibi Andrino menekankan pentingnya langkah-langkah taktis untuk memitigasi banjir dan longsor dalam menghadapi musim penghujan serta cuaca ekstrem. Hal tersebut disampaikan Wibi saat rapat koordinasi penanganan banjir Komisi D DPRD DKI Jakarta bersama Wali Kota Jakarta Selatan Syafrin Liputo dan Dinas Sumber Daya Air (SDA) DKI Jakarta.\n\nMenurut Wibi, koordinasi dan pembahasan mengenai langkah mitigasi sangat diperlukan agar pemerintah memiliki kesiapan dalam menghadapi potensi bencana selama musim penghujan.\n\n“Kita bisa berdiskusi mengenai langkah-langkah mitigasi musim penghujan dan cuaca ekstrem. Kita harus punya langkah-langkah taktis,” ujar Wibi di Kantor Wali Kota Jaksel, Jumat (27/11).\n\nWibi juga menyoroti peristiwa longsor yang belum lama ini terjadi di wilayah Pejaten Timur, Jakarta Selatan. Berdasarkan hasil rapat, Dinas SDA mencatat terdapat 86 titik yang berpotensi mengalami longsor di Jakarta Selatan.\n\n“Tentu kita ingin menanyakan, langkah apa yang DPRD DKI Jakarta, Wali Kota Jakarta Selatan, serta para pemangku kepentingan terkait bisa kerjakan untuk mengatasi atau memitigasi ini,” jelas Wibi.\n\nTerkait penanganan banjir, Wibi mengakui bahwa pompa bergerak (mobile pump) dan pompa lainnya telah menjadi bagian dari upaya penanganan yang dimiliki Jakarta Selatan. Namun, ia menilai ketersediaan petugas di lapangan juga perlu menjadi perhatian.\n\nSaat ini, Jakarta Selatan hanya memiliki 40 petugas Satgas SDA per kecamatan. Jumlah tersebut dinilai masih terbatas jika dibandingkan dengan wilayah lain yang menurut Kepala Dinas SDA memiliki rata-rata 90 petugas per kecamatan.\n\nLegislator Partai NasDem ini menambahkan, persoalan banjir tidak berdiri sendiri. Penanganannya berkaitan dengan berbagai persoalan lain, mulai dari kondisi saluran air, penumpukan sampah, hingga keberadaan hunian ilegal di bantaran kali.\n\n“Beban berat ini ada di pundak Bapak Syafrin Liputo selaku Wali Kota Jakarta Selatan untuk bisa mengorkestrasikan seluruh dinas terkait. Ini bukan hanya masalah Dinas SDA, tetapi membutuhkan kolaborasi dengan Dinas Tata Ruang ataupun Lingkungan Hidup, misalnya ketika kita bicara masalah sampah yang menumpuk di sungai maupun persoalan sampah di Bantargebang,” jelasnya.\n\nMelalui rapat koordinasi tersebut, Wibi berharap berbagai persoalan yang berkaitan dengan penanganan banjir dapat diurai bersama seluruh pemangku kepentingan. Upaya mitigasi dan koordinasi lintas dinas dinilai penting agar penanganan dapat dilakukan sebelum musim penghujan dan cuaca ekstrem semakin berdampak pada masyarakat.\n\n“Muaranya jelas, penanganan banjir di Jakarta Selatan ini supaya bisa kita cegah saat musim penghujan dan cuaca ekstrem berlangsung,” pungkasnya. (FM/AS)"
   },
   {
-   "source": "harianjogja",
+   "source": "bloombergtechnoz",
    "getter": "auto",
-   "title": "BMKG Catat 480 Gempa Bumi Guncang Sulawesi Utara pada Oktober 2026",
-   "link": "https://news.harianjogja.com/r-1280812/bmkg-catat-480-gempa-bumi-guncang-sulawesi-utara-pada-oktober-2026",
-   "pubDate": "Mon, 30 Nov 2026 06:57:41 +0700",
-   "description": "BMKG mencatat 480 gempa bumi tektonik di Sulawesi Utara dan sekitarnya selama Oktober 2026, didominasi gempa dangkal.",
-   "fetched_at": "2026-11-30T01:14:15+07:00",
+   "title": "PU Soroti Penanganan Hulu Sungai Cegah Banjir Berulang",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129306/pu-soroti-penanganan-hulu-sungai-cegah-banjir-berulang",
+   "pubDate": "Mon, 30 Nov 2026 16:00:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2026/04/image-20260421160306.jpeg\" /> Normalisasi sungai yang telah dilakukan di bagian hilir berpotensi tidak memberikan hasil optimal apabila kondisi kawasan hulu belum ditata.",
+   "fetched_at": "2026-11-30T09:59:05+07:00",
    "categories": [
     "bencana"
    ],
-   "content_status": "partial",
-   "content_chars": 117,
-   "content": "BMKG mencatat 480 gempa bumi tektonik di Sulawesi Utara dan sekitarnya selama Oktober 2026, didominasi gempa dangkal."
-  },
-  {
-   "source": "antara",
-   "getter": "getter2",
-   "title": "Pos PGA: Karangetang empat kali erupsi hingga pukul 24.00 Wita",
-   "link": "https://www.antaranews.com/berita/5887107/pos-pga-karangetang-empat-kali-erupsi-hingga-pukul-2400-wita",
-   "pubDate": "Mon, 30 Nov 2026 04:19:15 +0700",
-   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/11/30/1002209017.jpg\" align=\"left\" border=\"0\" />Pos Pengamatan Gunung Api (PGA) dalam laporan aktivitas Karangetang hingga Minggu (29/12) pukul 24.00 Wita menyebutkan, ...",
-   "fetched_at": "2026-11-30T01:11:14+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 227,
-   "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/11/30/1002209017.jpg\" align=\"left\" border=\"0\" />Pos Pengamatan Gunung Api (PGA) dalam laporan aktivitas Karangetang hingga Minggu (29/12) pukul 24.00 Wita menyebutkan, ..."
+   "content_status": "full",
+   "content_chars": 1378,
+   "video_type": "youtube",
+   "video_id": "n-Fv976AHtE",
+   "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
+   "content": "Pengendara melintasi banjir di jalan Siaga Raya, Jakarta Selatan, Selasa (21/4/2026). (Bloomberg Technoz/Andrean Kristianto)\n\nBloomberg Technoz, Jakarta - Kementerian Pekerjaan Umum (PU) menilai penanganan banjir melalui normalisasi sungai tidak akan efektif apabila tidak dibarengi dengan pembenahan wilayah hulu. Penanganan yang hanya berfokus pada bagian hilir sungai berisiko membuat banjir kembali terjadi meski normalisasi telah dilakukan.\n\nDirektur Jenderal Sumber Daya Air Kementerian Pekerjaan Umum, Arnold Aristoteles Paplapna Ritiauw menegaskan, penanganan kawasan hulu sungai menjadi salah satu aspek penting untuk mengantisipasi bencana hidrometeorologi, khususnya banjir.\n\n\"Apapun yang kita kerjakan hari ini, kalau dari hulunya tidak diperbaiki, tidak ditata dengan baik, maka yang kita kerjakan hari ini akan sia-sia,\" ujar Arnold dalam rapat koordinasi bersama Kemendagri, Senin (30/11/2026).\n\nMenurutnya, berdasarkan hasil evaluasi Kementerian PU, normalisasi sungai yang telah dilakukan di bagian hilir berpotensi tidak memberikan hasil optimal apabila kondisi kawasan hulu belum ditata dengan baik.\n\nDia menjelaskan, persoalan tersebut dapat memicu terjadinya backwater atau aliran balik air di bagian hulu ketika hujan dan banjir terjadi. Akibatnya, kondisi sungai dapat kembali seperti semula dan menyebabkan pekerjaan normalisasi harus dilakukan berulang."
   }
  ]
 }
