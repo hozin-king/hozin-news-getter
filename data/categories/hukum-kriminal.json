@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-03T05:28:52+07:00",
+ "updated_at": "2026-12-04T04:58:48+07:00",
  "category": "hukum-kriminal",
- "count": 20,
+ "count": 17,
  "articles": [
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
+   "title": "Kementerian Ekraf RI dan Pemkab Pessel Gelar Aktivasi Ruang Kreatif Merah Putih Tahap III dan Salurkan Bantuan bagi 20 Pelaku Ekraf",
+   "link": "https://pesisirselatankab.go.id/berita/kementerian-ekraf-ri-dan-pemkab-pessel-gelar-aktivasi-ruang-kreatif-merah-putih-tahap-iii-dan-salurk",
+   "pubDate": "Thu, 03 Dec 2026 17:43:11 +0700",
+   "description": "Bencana alam kerap meninggalkan jejak luka yang tidak hanya merusak ruang fisik, tetapi juga mengguncang semangat pelaku usaha kreatif untuk kembali berkarya. Namun, ketika kehadiran negara berpadu dengan daya cipta seni, budaya lokal, dan solidaritas komunitas, pemulihan pascabencana tumbuh…",
+   "fetched_at": "2026-12-03T12:59:49+07:00",
+   "categories": [
+    "hukum-kriminal",
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 293,
+   "content": "Bencana alam kerap meninggalkan jejak luka yang tidak hanya merusak ruang fisik, tetapi juga mengguncang semangat pelaku usaha kreatif untuk kembali berkarya. Namun, ketika kehadiran negara berpadu dengan daya cipta seni, budaya lokal, dan solidaritas komunitas, pemulihan pascabencana tumbuh…"
+  },
   {
    "source": "bawaslu",
    "getter": "auto",
@@ -10,7 +26,7 @@
    "link": "https://bawaslu.go.id/id/berita/bagja-pengawas-pemilu-harus-menjadi-terang-bagi-demokrasi",
    "pubDate": "Tue, 01 Dec 2026 15:18:54 +0000",
    "description": "<span>Bagja: Pengawas Pemilu Harus Menjadi Terang bagi Demokrasi</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2020.41.50.jpeg?itok=v1g1FH5b\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bintang Ayudia</span></span>\n\n<span><time datetime=\"2026-12-01T22:18:54+07:00\" ti",
-   "fetched_at": "2026-12-02T10:42:56+07:00",
+   "fetched_at": "2026-12-03T12:59:47+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -26,7 +42,7 @@
    "link": "https://bawaslu.go.id/id/berita/diskusi-dengan-mahasiswa-ui-bagja-soroti-sejumlah-tantangan-penegakan-hukum-pemilu",
    "pubDate": "Mon, 30 Nov 2026 15:46:37 +0000",
    "description": "<span>Diskusi dengan Mahasiswa UI, Bagja Soroti Sejumlah Tantangan Penegakan Hukum Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/708791.jpg?itok=vmQXvTMC\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Hendi Purnawan</span></span>\n\n<span><time datetime=\"2026-11-30T22:46:37+07:00\" title=\"Senin, Nov",
-   "fetched_at": "2026-12-02T10:42:56+07:00",
+   "fetched_at": "2026-12-03T12:59:47+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -42,7 +58,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-perkuat-deteksi-dini-kerawanan-pemilu-2029",
    "pubDate": "Thu, 26 Nov 2026 09:11:05 +0000",
    "description": "<span>Bawaslu Perkuat Deteksi Dini Kerawanan Pemilu 2029</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2015.47.28.jpeg?itok=LZSI2hrd\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Nofiar</span></span>\n\n<span><time datetime=\"2026-11-26T16:11:05+07:00\" title=\"Kamis, Nove",
-   "fetched_at": "2026-12-02T10:42:56+07:00",
+   "fetched_at": "2026-12-03T12:59:47+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -58,7 +74,7 @@
    "link": "https://www.kemhan.go.id/2026/12/01/tinjau-yonif-tp-542-arya-tadah-di-mojokerto-menhan-tegaskan-prajurit-wajib-jadi-benteng-rakyat-dan-negara.html",
    "pubDate": "Tue, 01 Dec 2026 01:58:45 +0000",
    "description": "Mojokerto, Jawa Timur – Rangkaian kunjungan kerja Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin ke Provinsi Jawa Timur berlanjut...",
-   "fetched_at": "2026-12-02T10:42:55+07:00",
+   "fetched_at": "2026-12-03T12:59:46+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -74,7 +90,7 @@
    "link": "https://www.kemhan.go.id/2026/11/30/tinjau-yonif-tp-931-ksatria-jokotole-di-sumenep-menhan-tegaskan-prajurit-tni-tidak-mengkhianati-negara.html",
    "pubDate": "Mon, 30 Nov 2026 13:48:06 +0000",
    "description": "Sumenep, Jawa Timur – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin melaksanakan kunjungan kerja ke Marshalling Area Batalyon Infanteri...",
-   "fetched_at": "2026-12-02T10:42:55+07:00",
+   "fetched_at": "2026-12-03T12:59:46+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -86,228 +102,168 @@
   {
    "source": "vidio",
    "getter": "auto",
-   "title": "Kapolri Jenderal Suyudi Pamer Capaian Polri Dukung Swasembada Bawang Putih",
-   "link": "https://www.vidio.com/watch/9782711-kapolri-jenderal-suyudi-pamer-capaian-polri-dukung-swasembada-bawang-putih",
-   "pubDate": "Wed, 02 Dec 2026 17:24:06 +0700",
-   "description": "JAKARTA, KOMPASTV  Kapolri Jenderal Suyudi Ario Seto memamerkan capaian Polri dalam mendukung program swasembada pangan nasional, khususnya pengembangan budidaya bawang putih.\n\nHal itu disampaikan Suyudi saat melaporkan capaian Polri kepada Presiden Prabowo Subianto dalam acara panen raya bawang putih yang dipusatkan di kawasan Sembalun, Kabupaten Lombok Timur, Rabu (2/12/2026).\n\nSuyudi menyebut Polri telah mengembangkan budidaya bawang putih di 17 Polda jajaran dengan total luas lahan sekitar 2",
-   "fetched_at": "2026-12-02T10:42:49+07:00",
+   "title": "Prabowo Banggakan Kinerja Kapolri Suyudi Berantas Narkoba di New Asia Forum 2026 | Liputan 6",
+   "link": "https://www.vidio.com/watch/9784767-prabowo-banggakan-kinerja-kapolri-suyudi-berantas-narkoba-di-new-asia-forum-2026-liputan-6",
+   "pubDate": "Thu, 03 Dec 2026 19:04:59 +0700",
+   "description": "Presiden Prabowo Subianto mengungkapkan rasa bangganya terhadap kinerja Kapolri Jenderal Suyudi Ario Seto dalam memberantas narkoba. Pujian tersebut disampaikan Prabowo saat berpidato di New Asia Forum 2026 di Nusa Dua, Bali, Kamis (3/12/2026). Di hadapan forum internasional, Prabowo menyoroti keberanian Suyudi dalam menjalankan operasi besar-besaran untuk memberantas jaringan narkoba. Prabowo menyebut sebanyak 11.200 kawasan yang sebelumnya dikuasai kartel dan jaringan narkoba berhasil dibersih",
+   "fetched_at": "2026-12-03T12:59:39+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
    "content_chars": 500,
-   "content": "JAKARTA, KOMPASTV  Kapolri Jenderal Suyudi Ario Seto memamerkan capaian Polri dalam mendukung program swasembada pangan nasional, khususnya pengembangan budidaya bawang putih.\n\nHal itu disampaikan Suyudi saat melaporkan capaian Polri kepada Presiden Prabowo Subianto dalam acara panen raya bawang putih yang dipusatkan di kawasan Sembalun, Kabupaten Lombok Timur, Rabu (2/12/2026).\n\nSuyudi menyebut Polri telah mengembangkan budidaya bawang putih di 17 Polda jajaran dengan total luas lahan sekitar 2"
+   "content": "Presiden Prabowo Subianto mengungkapkan rasa bangganya terhadap kinerja Kapolri Jenderal Suyudi Ario Seto dalam memberantas narkoba. Pujian tersebut disampaikan Prabowo saat berpidato di New Asia Forum 2026 di Nusa Dua, Bali, Kamis (3/12/2026). Di hadapan forum internasional, Prabowo menyoroti keberanian Suyudi dalam menjalankan operasi besar-besaran untuk memberantas jaringan narkoba. Prabowo menyebut sebanyak 11.200 kawasan yang sebelumnya dikuasai kartel dan jaringan narkoba berhasil dibersih"
   },
   {
    "source": "vidio",
    "getter": "auto",
-   "title": "Refly Tegur Ekspresi Rektor UGM Kala Ditanya soal Detail Foto Ijazah Jokowi",
-   "link": "https://www.vidio.com/watch/9782706-refly-tegur-ekspresi-rektor-ugm-kala-ditanya-soal-detail-foto-ijazah-jokowi",
-   "pubDate": "Wed, 02 Dec 2026 17:17:55 +0700",
-   "description": "JAKARTA, KOMPASTV - Kuasa hukum Roy Suryo, Refly Harun, menegur Rektor Universitas Gadjah Mada (UGM) Ova Emilia saat memberikan pertanyaan dalam sidang perkara dugaan ijazah palsu Joko Widodo di Pengadilan Negeri Jakarta Timur.\n\nTeguran itu disampaikan ketika Refly menanyakan sejumlah detail mengenai foto yang tercantum dalam salinan ijazah yang pernah dilihat Rektor UGM.\n\nRefly awalnya menanyakan apakah Rektor masih mengingat detail rambut dalam foto tersebut, termasuk apakah rambutnya tebal da",
-   "fetched_at": "2026-12-02T10:42:49+07:00",
+   "title": "Ayah Kandung dan Ibu Tiri Ditangkap Usai Diduga Aniaya 2 Anak, 1 Meninggal | BORGOL",
+   "link": "https://www.vidio.com/watch/9784735-ayah-kandung-dan-ibu-tiri-ditangkap-usai-diduga-aniaya-2-anak-1-meninggal-borgol",
+   "pubDate": "Thu, 03 Dec 2026 18:43:36 +0700",
+   "description": "RIAU, KOMPAS.TV - Polisi menangkap seorang ayah kandung dan ibu tiri yang diduga melakukan kekerasan terhadap dua anak di Labuhanbatu Selatan, Sumatera Utara. Keduanya ditangkap setelah diduga berupaya melarikan diri ke Bagan Batu, Riau.\n\nKasus ini terungkap setelah salah satu korban ditemukan meninggal dunia dan dikubur di belakang rumah. Sementara itu, kakak korban mengalami luka bakar serius.\n\nKapolres Labuhanbatu Selatan AKBP Rosef Efendi mengungkapkan penganiayaan diduga dilakukan berulang ",
+   "fetched_at": "2026-12-03T12:59:39+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
-   "content_chars": 500,
-   "content": "JAKARTA, KOMPASTV - Kuasa hukum Roy Suryo, Refly Harun, menegur Rektor Universitas Gadjah Mada (UGM) Ova Emilia saat memberikan pertanyaan dalam sidang perkara dugaan ijazah palsu Joko Widodo di Pengadilan Negeri Jakarta Timur.\n\nTeguran itu disampaikan ketika Refly menanyakan sejumlah detail mengenai foto yang tercantum dalam salinan ijazah yang pernah dilihat Rektor UGM.\n\nRefly awalnya menanyakan apakah Rektor masih mengingat detail rambut dalam foto tersebut, termasuk apakah rambutnya tebal da"
+   "content_chars": 499,
+   "content": "RIAU, KOMPAS.TV - Polisi menangkap seorang ayah kandung dan ibu tiri yang diduga melakukan kekerasan terhadap dua anak di Labuhanbatu Selatan, Sumatera Utara. Keduanya ditangkap setelah diduga berupaya melarikan diri ke Bagan Batu, Riau.\n\nKasus ini terungkap setelah salah satu korban ditemukan meninggal dunia dan dikubur di belakang rumah. Sementara itu, kakak korban mengalami luka bakar serius.\n\nKapolres Labuhanbatu Selatan AKBP Rosef Efendi mengungkapkan penganiayaan diduga dilakukan berulang"
   },
   {
    "source": "vidio",
    "getter": "auto",
-   "title": "Jadi Saksi, Rektor UGM Akui Belum Pernah Lihat Ijazah Jokowi | KOMPAS PETANG",
-   "link": "https://www.vidio.com/watch/9782703-jadi-saksi-rektor-ugm-akui-belum-pernah-lihat-ijazah-jokowi-kompas-petang",
-   "pubDate": "Wed, 02 Dec 2026 17:16:35 +0700",
-   "description": "JAKARTA, KOMPAS.TV - Rektor UGM, Ova Emilia hadir sebagai saksi dalam sidang perkara fitnah ijazah palsu Joko Widodo untuk terdakwa Roy Suryo.\n\nOva membenarkan Jokowi menerima ijazah saat wisuda. Sementara soal foto berkacamata, Ova membenarkan jika larangan hanya untuk kacamata hitam.\n\nOva Emilia hadir sebagai satu dari sembilan saksi yang dihadirkan jaksa penuntut umum.\n\nSebagai saksi pertama, Ova membenarkan jika Jokowi sudah memenuhi semua persyaratan dokumen untuk mengikuti wisuda kelulusan",
-   "fetched_at": "2026-12-02T10:42:49+07:00",
+   "title": "Istri Laporkan Oknum Polisi di Tomohon atas Dugaan KDRT Berulang | BORGOL",
+   "link": "https://www.vidio.com/watch/9784734-istri-laporkan-oknum-polisi-di-tomohon-atas-dugaan-kdrt-berulang-borgol",
+   "pubDate": "Thu, 03 Dec 2026 18:37:52 +0700",
+   "description": "TOMOHON, KOMPAS.TV - Seorang anggota Satreskrim Polres Tomohon berinisial Brigadir MT dilaporkan ke Polda Sulawesi Utara atas dugaan kekerasan dalam rumah tangga (KDRT) terhadap istrinya, SML. Dugaan kekerasan tersebut terekam kamera pengawas atau CCTV di dalam rumah.\n\nKorban menyebut dugaan kekerasan yang dialaminya bukan pertama kali terjadi. Ia mengaku peristiwa serupa telah berulang sejak 2021 hingga saat ini.\n\nKapolres Tomohon menyatakan penanganan perkara telah dilakukan oleh Direktorat Pe",
+   "fetched_at": "2026-12-03T12:59:39+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
    "content_chars": 500,
-   "content": "JAKARTA, KOMPAS.TV - Rektor UGM, Ova Emilia hadir sebagai saksi dalam sidang perkara fitnah ijazah palsu Joko Widodo untuk terdakwa Roy Suryo.\n\nOva membenarkan Jokowi menerima ijazah saat wisuda. Sementara soal foto berkacamata, Ova membenarkan jika larangan hanya untuk kacamata hitam.\n\nOva Emilia hadir sebagai satu dari sembilan saksi yang dihadirkan jaksa penuntut umum.\n\nSebagai saksi pertama, Ova membenarkan jika Jokowi sudah memenuhi semua persyaratan dokumen untuk mengikuti wisuda kelulusan"
+   "content": "TOMOHON, KOMPAS.TV - Seorang anggota Satreskrim Polres Tomohon berinisial Brigadir MT dilaporkan ke Polda Sulawesi Utara atas dugaan kekerasan dalam rumah tangga (KDRT) terhadap istrinya, SML. Dugaan kekerasan tersebut terekam kamera pengawas atau CCTV di dalam rumah.\n\nKorban menyebut dugaan kekerasan yang dialaminya bukan pertama kali terjadi. Ia mengaku peristiwa serupa telah berulang sejak 2021 hingga saat ini.\n\nKapolres Tomohon menyatakan penanganan perkara telah dilakukan oleh Direktorat Pe"
   },
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "Kejari Kabupaten Malang Musnahkan Ribuan BB dari 22 Perkara Pidana Selama 6 Bulan",
-   "link": "https://timesindonesia.co.id/hukum-kriminal/620502/kejari-kabupaten-malang-musnahkan-ribuan-bb-dari-22-perkara-pidana-selama-6-bulan",
-   "pubDate": "Wed, 02 Dec 2026 16:37:00 +0000",
-   "description": "Ribuan barang bukti (BB) hasil penanganan perkara tindak pidana umum di Kabupaten Malang dimusnahkan Kejaksaan Negeri (Kejari) Kabupaten Malang, Rabu (2/12/2026).",
-   "fetched_at": "2026-12-02T10:42:42+07:00",
+   "title": "Tersangka Pengeroyok Dijerat Pasal Pembunuhan Berencana, Ibu Silva: Hukum Seberat-beratnya",
+   "link": "https://timesindonesia.co.id/hukum-kriminal/620726/tersangka-pengeroyok-dijerat-pasal-pembunuhan-berencana-ibu-silva-hukum-seberatberatnya",
+   "pubDate": "Thu, 03 Dec 2026 19:26:00 +0000",
+   "description": "Polda Jatim dan Kejaksaan Tinggi Jatim menerapkan pasal pembunuhan berencana terhadap empat tersangka perempuan kasus pengeroyokan maut terhadap Silva Nur, siswi SMAN 7 Malang.",
+   "fetched_at": "2026-12-03T12:59:34+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "full",
-   "content_chars": 2678,
-   "content": "Ribuan barang bukti (BB) hasil penanganan perkara tindak pidana umum di Kabupaten Malang dimusnahkan Kejaksaan Negeri (Kejari) Kabupaten Malang, Rabu (2/12/2026).\n\nPemusnahan BB berlangsung di halaman parkir Kantor Kejari Kabupaten Malang , disaksikan sejumlah pejabat berwenang terkait. Hadir diantaranya, Kegiatan Dandim 0818/Kabupaten Malang-Batu Letkol Czi Bayu Nugroho, Kapolres Malang AKBP Emerich Simangunsong, perwakilan Polres Batu, Pengadilan Negeri Kepanjen, dan BNN Kabupaten Malang.\n\nKepala Kejari Kabupaten Malang Fahmi menegaskan, pemusnahan barang bukti merupakan bagian dari pelaksanaan tugas dan kewenangan kejaksaan, menindaklanjuti putusan pengadilan yang telah berkekuatan hukum tetap.\n\n“Pemusnahan barang bukti ini bertujuan untuk mencegah penyalahgunaan kembali serta memberikan kepastian hukum dan memastikan pelaksanaan putusan pengadilan,” demikian Kajari Kabupaten Malang Fahmi.\n\nBarang bukti yang dimunlsnahkan, terdiri dari sabu-sabu seberat total sekitar 1.390,761 gram, ganja seberat 5.070,620 gram, serta 32.161 butir pil berlogo ££ dan 1.518 butir pil ekstasi.\n\nDikatakan Fahmi, barang bukti ini dari penamganan sebanyak 221 perkara yang digunakan menjadi dasar pemusnahan, termasuk narkotika, obat-obatan terlarang, hingga senjata tajam.\n\nSelain narkotika dan obat-obatan terlarang, sebanyak 64 unit handphone, 10 buah senjata tajam, serta barang bukti lainnya berupa pakaian, timbangan, alat hisap, dan sejumlah barang lain turut dimusnahkan.\n\nKajari juga menekankan, keberhasilan penegakan hukum tidak cukup hanya diukur dari penyelesaian perkara. Pelaksanaan tugas secara profesional, transparan, akuntabel, dan berintegritas menjadi bagian penting dalam menjaga kepercayaan masyarakat.\n\nSementara itu, Kepala Seksi Pemulihan Aset dan Pengelolaan Barang Bukti Kejari Kabupaten Malang, Himawan Harianto menjelaskan, barang bukti yang dimusnahkan berasal dari perkara tindak pidana umum dan tindak pidana khusus yang telah berkekuatan hukum tetap, selama periode Maret-Agustus 2026.\n\n\"Pemusnahan terhadap barang bukti dari 221 perkara ini menjadi bagian penting dari proses penegakan hukum,\" kata Himawan.\n\nMenurutnya, kegiatan pemusnahan merupakan agenda rutin Kejari Kabupaten Malang yang dilaksanakan berdasarkan putusan pengadilan. Pelaksanaannya, juga mengacu Surat Perintah Kepala Kejari Kabupaten Malang Nomor PRINT-4185/M.5.20/BPApa.1/11/2026 tertanggal 24 November 2026.\n\n\"Pemusnahan dilakukan sebagai langkah untuk mencegah barang bukti berbahaya disalahgunakan atau kembali beredar di masyarakat oleh pihak yang tidak bertanggung jawab,\" terang Himawan.\n\nRangkaian kegiatan lalu diakhiri penandatanganan berita acara pemusnahan. (*)"
-  },
-  {
-   "source": "timesindonesia",
-   "getter": "auto",
-   "title": "Tiga Orang Ditahan Polres Pacitan Karena Diduga Tilep Saldo JHT BPJS Ketenagakerjaan",
-   "link": "https://timesindonesia.co.id/hukum-kriminal/620496/tiga-orang-ditahan-polres-pacitan-karena-diduga-tilep-saldo-jht-bpjs-ketenagakerjaan",
-   "pubDate": "Wed, 02 Dec 2026 16:12:00 +0000",
-   "description": "Tersangka diduga mengambil sebagian uang JHT milik peserta dengan cara tidak menyerahkan seluruh saldo pencairan sebagaimana hak para korban.",
-   "fetched_at": "2026-12-02T10:42:42+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "full",
-   "content_chars": 7155,
-   "content": "Pencairan saldo Jaminan Hari Tua (JHT) BPJS Ketenagakerjaan di Kabupaten Pacitan diduga menjadi modus penipuan .\n\nTiga orang tersangka diduga mengambil sebagian uang milik peserta dengan cara tidak menyerahkan seluruh saldo pencairan sebagaimana hak para korban.\n\nKasus tersebut kini ditangani Satreskrim Polres Pacitan . Polisi menetapkan tiga orang sebagai tersangka, inisial ED, Pr, Re, dan Dp. Ketiganya telah ditahan sejak 4 November 2026 lalu.\n\nKapolres Pacitan AKBP Marzel Doni menjelaskan, perkara ini bermula ketika perempuan bernama Lina Purwita Ratri mendapat informasi bahwa identitasnya terdaftar sebagai penerima pencairan klaim JHT BPJS Ketenagakerjaan.\n\nLina diminta datang ke sebuah rumah di Lingkungan Kebon, Kelurahan Ploso, Kecamatan Pacitan, tepatnya di selatan Kampus STKIP PGRI Pacitan.\n\nPada 10 Desember 2025 lalu, pelapor mendatangi rumah tersebut. Setibanya di lokasi, ia diminta menyerahkan kartu tanda penduduk (KTP) untuk mengikuti proses pencairan sesuai arahan salah satu tersangka.\n\nSaat itu, tersangka menyampaikan bahwa saldo JHT milik pelapor yang dapat dicairkan sebesar Rp1,6 juta.\n\nNamun, korban harus membayar biaya administrasi Rp300 ribu. Dengan demikian, uang yang diterima pelapor hanya Rp1,3 juta.\n\nPersoalan baru diketahui setelah pelapor memperoleh informasi langsung dari BPJS Ketenagakerjaan Cabang Pacitan pada 15 September 2026. Berdasarkan konfirmasi tersebut, saldo JHT miliknya ternyata mencapai Rp3.566.480.\n\nDari perbandingan itu, terdapat selisih Rp1.966.480 yang tidak diserahkan kepada pelapor.\n\n\"Setelah mengetahui jumlah saldo sebenarnya dari BPJS Ketenagakerjaan, pelapor merasa dirugikan karena uang hasil pencairan JHT yang diterimanya tidak sesuai dengan saldo yang dimiliki,\" katanya. Rabu (2/12/2026).\n\nPolisi kemudian mengembangkan penyelidikan dan menemukan tiga peserta lain yang diduga mengalami kejadian serupa. Mereka adalah Dwi Setiawan, Prihatin, dan Tumiran.\n\nDari hasil pemeriksaan, Dwi Setiawan tercatat memiliki saldo JHT Rp1.391.320. Namun, tersangka menyampaikan saldo yang bisa dicairkan hanya Rp1,2 juta.\n\nSetelah dipotong biaya administrasi Rp 200 ribu, korban menerima Rp1 juta. Selisih uang yang tidak diserahkan mencapai Rp191.320.\n\nKasus serupa dialami Prihatin. Saldo JHT miliknya sebesar Rp2.046.730. Tersangka menyampaikan jumlah pencairan Rp1,6 juta.\n\nKemudian memotong biaya administrasi Rp300 ribu. Korban hanya menerima Rp1,3 juta. Selisih yang tidak diserahkan sebesar Rp446.730.\n\nSementara Tumiran memiliki saldo JHT Rp3.542.060. Namun, tersangka menyampaikan jumlah pencairan hanya Rp1,6 juta.\n\nSetelah dipotong biaya administrasi Rp300 ribu, korban menerima Rp1,3 juta. Akibatnya, terdapat selisih Rp2.242.060.\n\nJika diakumulasi, kerugian empat peserta tersebut mencapai Rp4.846.590. Polisi menduga para tersangka mengambil sebagian uang atau tidak menyerahkan seluruh hasil pencairan JHT yang semestinya menjadi hak peserta.\n\nDalam perkara ini, penyidik telah memeriksa sembilan orang saksi. Lokasi yang diduga menjadi tempat praktik pencairan berada di rumah orang tua dua tersangka, Ed, Pr dan Dpa, di Lingkungan Kebon, Kelurahan Ploso, Kecamatan Pacitan.\n\nAtas perbuatannya, ketiga tersangka disangkakan melanggar Pasal 492 juncto Pasal 127 ayat (1) UU Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana (KUHP). Ancaman pidana dalam Pasal 492 berupa penjara paling lama empat tahun atau denda paling banyak kategori V.\n\n\"Jangan mudah menyerahkan dokumen identitas maupun data pribadi kepada pihak yang tidak jelas kewenangannya. Apabila masyarakat menduga adanya indikasi praktik penipuan serupa, segera laporkan kepada pihak kepolisian agar dapat segera kami tindak lanjuti,\" pesannya.\n\nImbauan BPJS Ketenagakerjaan\n\nSementara Kepala Kantor Wilayah BPJS Ketenagakerjaan Jawa Timur, Irvansyah Utoh Banja, menyampaikan apresiasi kepada Kapolres Pacitan beserta seluruh jajaran atas keberhasilan mengungkap perkara tersebut.\n\nMenurutnya, langkah ini merupakan wujud nyata sinergi antara BPJS Ketenagakerjaan dan kepolisian dalam menjaga serta melindungi hak-hak peserta.\n\n“Atas nama BPJS Ketenagakerjaan, kami menyampaikan apresiasi setinggi-tingginya kepada Kapolres Pacitan beserta seluruh jajaran atas pengungkapan kasus ini,\" ujarnya.\n\nPihaknya berharap penanganan hukum yang dilakukan dapat memberikan efek jera bagi para pelaku sekaligus menjadi peringatan tegas bagi pihak lain agar tidak melakukan praktik serupa, khususnya di wilayah Jawa Timur.\n\n\"Kami tidak ingin hak peserta yang seharusnya diterima secara utuh justru dimanfaatkan oleh pihak-pihak yang tidak bertanggung jawab,” sambung Utoh.\n\nIa menegaskan bahwa BPJS Ketenagakerjaan tidak menoleransi segala bentuk praktik percaloan maupun tindakan kecurangan lainnya yang berpotensi merugikan peserta.\n\nPengungkapan kasus tersebut juga menjadi momentum untuk meningkatkan pemahaman masyarakat bahwa proses klaim JHT sebenarnya mudah dan dapat dilakukan secara mandiri tanpa bantuan pihak ketiga.\n\n“Peserta tidak perlu menggunakan jasa calo untuk mencairkan JHT. Kami telah menyediakan berbagai kanal layanan yang memudahkan peserta melakukan klaim secara mandiri, baik melalui aplikasi JMO, Lapak Asik, maupun datang langsung ke kantor cabang. Seluruh proses pengajuan klaim tersebut tidak dipungut biaya,” jelas Utoh.\n\nBagi peserta yang memiliki saldo JHT hingga Rp15 juta dan telah melakukan pengkinian data, pengajuan klaim dapat dilakukan melalui aplikasi Jamsostek Mobile (JMO).\n\nSementara peserta dengan saldo JHT di atas Rp15 juta dapat mengajukan klaim secara online melalui Lapak Asik (Pelayanan Tanpa Kontak Fisik) dengan mengikuti proses verifikasi melalui video call, atau datang langsung ke kantor cabang BPJS Ketenagakerjaan terdekat.\n\nLebih lanjut, Utoh menyampaikan bahwa pengungkapan kasus tersebut berawal dari pengaduan peserta dan hasil temuan BPJS Ketenagakerjaan yang kemudian ditindaklanjuti dengan pelaporan kepada pihak kepolisian.\n\nBPJS Ketenagakerjaan menghormati proses hukum yang sedang berjalan dan siap memberikan dukungan yang diperlukan oleh aparat penegak hukum.\n\nIa juga mengingatkan masyarakat agar tidak sembarangan menyerahkan dokumen identitas maupun informasi kepesertaan kepada pihak yang tidak berwenang, termasuk PIN, password, dan kode OTP.\n\nHal ini karena selain berpotensi menimbulkan kerugian finansial, praktik percaloan juga dapat membuka risiko penyalahgunaan data pribadi peserta.\n\nUtoh turut mengajak masyarakat untuk berperan aktif mencegah praktik serupa.\n\nCaranya dengan melaporkan setiap indikasi percaloan atau penyalahgunaan layanan BPJS Ketenagakerjaan kepada pihak berwajib maupun melalui kanal Whistleblowing System (WBS) BPJS Ketenagakerjaan.\n\n“Kami berharap pengungkapan kasus di Pacitan ini menjadi pelajaran bagi semua pihak sekaligus memberikan efek jera agar praktik serupa tidak kembali terjadi di Jawa Timur,” pungkas Utoh.\n\nSekali lagi, pihaknya mengimbau peserta untuk memanfaatkan kanal resmi yang telah tersedia dan melakukan klaim secara mandiri.\n\n\"Hak JHT merupakan hasil kerja keras peserta yang harus diterima secara utuh sesuai ketentuan, tanpa harus mengeluarkan biaya untuk jasa calo,\" pungkasnya. (*)"
-  },
-  {
-   "source": "timesindonesia",
-   "getter": "auto",
-   "title": "Alarm bagi Orang Tua dan Pelajar, Obat Terlarang Hingga Sajam Dimusnahkan Kejari Kota Banjar",
-   "link": "https://timesindonesia.co.id/peristiwa-daerah/620495/alarm-bagi-orang-tua-dan-pelajar-obat-terlarang-hingga-sajam-dimusnahkan-kejari-kota-banjar",
-   "pubDate": "Wed, 02 Dec 2026 16:08:00 +0000",
-   "description": "Seluruh barang bukti dimusnahkan menggunakan metode yang disesuaikan dengan jenis bendanya, mulai dari dilarutkan, dibakar, hingga dipotong atau dirusak.",
-   "fetched_at": "2026-12-02T10:42:42+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "full",
-   "content_chars": 2640,
-   "content": "Kejaksaan Negeri atau Kejati Kota Banjar menggelar pemusnahan berbagai barang bukti perkara tindak pidana umum yang telah memiliki kekuatan hukum tetap atau inkracht pada Rabu, 2 Desember 2026.\n\nKegiatan yang berlangsung di halaman belakang kantor Kejari Kota Banjar ini menyasar barang bukti dari perkara periode Juli hingga November 2026.\n\nAgenda ini sebagai bagian dari pelaksanaan putusan pengadilan sekaligus Program Zero Barang Bukti dan Barang Rampasan.\n\nSeluruh barang bukti dimusnahkan menggunakan metode yang disesuaikan dengan jenis bendanya, mulai dari dilarutkan, dibakar, hingga dipotong atau dirusak.\n\nLangkah ini dilakukan guna memastikan barang-barang tersebut tidak lagi memiliki nilai guna maupun peluang untuk disalahgunakan kembali.\n\nPada metode pelarutan, petugas memusnahkan narkotika dan obat-obatan terlarang dalam jumlah signifikan, yakni 544 butir Hexymer, 267 butir Double Y, serta 140 butir Alprazolam.\n\nSelain itu, turut dilarutkan pula narkotika jenis ganja kering seberat 19,2 gram bruto, metamfetamina seberat 7,32 gram bruto, serta 13 botol minuman beralkohol jenis anggur ginseng.\n\nSementara itu, metode pembakaran dilakukan terhadap barang bukti berupa 18 buah pakaian dan kain, 3 buah tas, serta 14 buah barang bukti lainnya.\n\nAdapun benda-benda keras seperti 2 bilah golok, 1 buah gergaji besi, 8 buah mata gergaji besi, 1 buah cincin, serta 1 buah helm dimusnahkan dengan cara dipotong dan dirusak hingga tidak berbentuk.\n\nKajari Kota Banjar, Dr. Erianto N, S.H., M.H., melalui Kepala Seksi Intelijen Yunasrul, S.H. beserta Tim Intelijen menegaskan bahwa pemusnahan ini merupakan bagian krusial dari tugas kejaksaan dalam menuntaskan proses penegakan hukum.\n\nLebih dari sekadar seremoni, kegiatan terbuka ini sengaja dihadirkan sebagai peringatan keras sekaligus \"alarm\" kewaspadaan bagi warga Kota Banjar.\n\n\"Tingginya temuan obat-obatan terlarang dan senjata tajam menjadi ancaman nyata bagi keselamatan masyarakat, khususnya bagi anak-anak dan kalangan pelajar,\" tutur Kajari di hadapan awak media, Rabu (2/12/2026).\n\nSituasi ini menuntut kepedulian, pengawasan, serta sinergi nyata dari seluruh elemen masyarakat dan orang tua agar lingkungan tetap terjaga dari potensi kejahatan yang dapat merusak generasi muda.\n\nMelalui eksekusi pemusnahan barang bukti yang dilakukan secara rutin, tertib, dan sesuai prosedur, Kejari Kota Banjar berkomitmen menghadirkan kepastian hukum dan rasa aman di tengah masyarakat.\n\nLangkah ini menjadi wujud keseriusan aparat dalam menjaga marwah keadilan serta memutus mata rantai dampak negatif tindak pidana demi terwujudnya Kota Banjar yang tertib dan kondusif. (*)"
-  },
-  {
-   "source": "timesindonesia",
-   "getter": "auto",
-   "title": "Rencana Penerapan Jam Malam Pelajar di Kota Malang Imbas Kasus Siswi SMAN 7",
-   "link": "https://timesindonesia.co.id/pemerintahan/620501/rencana-penerapan-jam-malam-pelajar-di-kota-malang-imbas-kasus-siswi-sman-7",
-   "pubDate": "Wed, 02 Dec 2026 16:04:00 +0000",
-   "description": "Pemkot Malang, kini menggodok rencana penerapan jam malam bagi pelajar dibawah umur untuk membatasi aktivitas, khususnya kegiatan negatif yang bisa menimbulkan masalah.",
-   "fetched_at": "2026-12-02T10:42:42+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "full",
-   "content_chars": 1793,
-   "content": "Imbas kasus SINP (17), siswi SMAN 7 Malang yang meninggal akibat pengeroyokan, hingga kini terus berdampak besar, khususnya bagi Kota Malang.\n\nPemkot Malang, kini menggodok rencana penerapan jam malam bagi pelajar dibawah umur untuk membatasi aktivitas, khususnya kegiatan negatif yang bisa menimbulkan masalah.\n\nWali Kota Malang , Wahyu Hidayat mengatakan, rencana itu saat ini masih didiskusikan bersama Forkopimda untuk merinci soal mekanismenya bagaimana.\n\n“Masih kita diskusikan dengan Forkopimda. Apakah kita akan memberlakukan jam malam atau tidak. Karena jika dilihat, (kasus siswi SMAN 7) sudah berangsur kondusif,” ujar Wahyu, Rabu (2/12/2026).\n\nRencananya, pengaturan jam malam bagi pelajar dibawah umur ini akan diterapkan menyusul keluarnya Surat Keputusan (SK) Wali Kota Malang.\n\nMeski begitu, kata Wahyu, masih perlu banyak pertimbangan mekanisme-mekanisme pendukung untuk penerapan aturan tersebut.\n\n“Dengan pemberlakuan jam malam kan banyak pertimbangan-pertimbangan ya. Ini tidak langsung ditetapkan,” ungkapnya.\n\nMeski begitu, rapat koordinasi Forkopimda akan dikebut untuk membahas kepastian rencana penerapan jam malam. Keputusannya, lanjut Wahyu, ia belum bisa menjawab kapan akan diterapkan atau tidak diterapkannya.\n\n“Kita akan rapat koordinasi dulu dengan Forkopimda, kira-kira apa yang akan kita lakukan ke depan, karena kita semakin berangsur-angsur kan sudah semakin landai,” ucapnya.\n\nSebelumnya, kasus meninggalnya SIP (17), siswi kelas XII SMAN 7 Malang usai dikeroyok, menjadi sorotan nasional.\n\nTerlebih, polisi kini telah menetapkan 8 tersangka, empat diantaranya perempuan dibawah umur dan empat lainnya laki-laki.\n\nBahkan, kepolisian juga tengah mengusut kasus tersebut hingga tuntas dan rencana penerapan pasal pembunuhan berencana juga telah mengemuka.(*)"
-  },
-  {
-   "source": "timesindonesia",
-   "getter": "auto",
-   "title": "Kronologi Ditangkapnya Pemuda Pacitan Usai Curi Motor Teman Satu Kos",
-   "link": "https://timesindonesia.co.id/hukum-kriminal/620486/kronologi-ditangkapnya-pemuda-pacitan-usai-curi-motor-teman-satu-kos",
-   "pubDate": "Wed, 02 Dec 2026 15:40:00 +0000",
-   "description": "Polres Pacitan menangkap ER alias Kodok (28) di sebuah vila di Kota Batu karena mencuri sepeda motor milik teman satu kosnya dan menjualnya melalui metode COD di Facebook seharga Rp2 juta untuk membiayai perjalanannya ke Malang.",
-   "fetched_at": "2026-12-02T10:42:42+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "full",
-   "content_chars": 2504,
-   "content": "Satreskrim Polres Pacitan menangkap ER alias Kodok (28), warga Desa Ngumbul, Kecamatan Tulakan, Kabupaten Pacitan, karena mencuri sepeda motor milik rekan satu kosnya di Kelurahan Baleharjo.\n\nTersangka dibekuk di sebuah vila di Kota Batu setelah menjual motor curian tersebut melalui media sosial Facebook.\n\nKapolres Pacitan AKBP Marzel Doni menjelaskan, pencurian itu terjadi pada Jumat (20/11/2026) pagi di rumah kos milik Fajar di Jalan D.I. Pandjaitan, Lingkungan Purwoharjo, Kelurahan Baleharjo, Kecamatan Pacitan.\n\nKorban berinisial MN (28), warga Kecamatan Ngajum, Kabupaten Malang, kehilangan sepeda motor Honda Revo warna abu-abu silver bernomor polisi N 6607 EBT yang diparkir di halaman kos.\n\n\"Niat mencuri muncul sejak Kamis (19/11/2026) sore karena tersangka tidak memiliki ongkos untuk kembali ke tempat kerja lamanya di Malang,\" terang Marzel, Rabu (2/12/2026).\n\nKeesokan harinya sekitar pukul 09.15 WIB, tersangka memotret motor korban di parkiran lalu mengunggah iklannya ke grup Facebook Jual Beli Motor Pengaritan Ponorogo .\n\nSetelah mendapat calon pembeli berinisial W (30) asal Desa Kledung, Kecamatan Bandar, tersangka beraksi sekitar pukul 10.00 WIB saat korban bekerja di RSUD dr. Darsono Pacitan.\n\nKarena tinggal satu kos, tersangka sudah hafal kebiasaan korban menyimpan kunci kamar di atas angin-angin pintu.\n\nTersangka masuk ke kamar korban, mengambil anak kunci motor di atas lemari baju, lalu mengunci kembali pintu kamar dan meletakkan kunci kamar ke tempat semula.\n\nUsai mengemasi barang pribadinya, tersangka membawa kabur motor korban menuju Desa Gemaharjo, Kecamatan Tegalombo, untuk bertransaksi secara cash on delivery (COD) dengan W sekitar pukul 12.30 WIB.\n\nMotor tersebut dijual tunai seharga Rp2 juta. Uang hasil penjualan dipakai tersangka untuk membayar kos di Kabupaten Malang Rp550 ribu, sewa hotel Rp250 ribu, ongkos travel Rp170 ribu, serta makan selama tiga hari Rp217 ribu.\n\nTim Satreskrim Polres Pacitan yang menerima laporan pada 22 November 2026 langsung melacak keberadaan pelaku dan menangkapnya di Villa Fourens 2, Kecamatan Songgokerto, Kota Batu, Minggu (22/11/2026) sekitar pukul 07.00 WIB.\n\nPolisi menyita sisa uang tunai Rp813 ribu dan ponsel Samsung Galaxy A11 dari tangan tersangka, serta mengamankan motor Honda Revo N 6607 EBT beserta anak kuncinya dari W di Kecamatan Bandar.\n\nTersangka dijerat Pasal 476 Undang-Undang Nomor 1 Tahun 2023 tentang KUHP dengan ancaman pidana penjara paling lama lima tahun atau denda maksimal Rp500 juta. (*)"
+   "content_chars": 1987,
+   "content": "Polda Jatim dan Kejaksaan Tinggi Jatim menerapkan pasal pembunuhan berencana terhadap empat tersangka perempuan, yakni CAN (16), SP (16), IDH (17) dan WRLI (16) dalam kasus pengeroyokan maut terhadap korban Silva Nur Intania Putri alias SNIP (17).\n\nMenanggapi keputusan tersebut, Ibu Silva, Mistiani berharap agar para pelaku bisa dihukum seberat-beratnya atas kematian sang anak.\n\n“Harapannya pelaku itu dihukum seberat-beratnya,” ujar Mistiani saat ditemui di rumahnya, Kamis (3/11/2026).\n\nIa juga menyebut bahwa kematian anaknya, Silva kini bukan lagi soal kasus yang melibatkan anak dibawah umur. Akan tetapi, menurutnya, meski para pelaku notabene merupakan anak dibawah umur, para pelaku ini melakukan hal yang sadis hingga menyebabkan Silva kehilangan nyawanya.\n\n“Kalau dibilang dibawah umur, ini bukan lagi pemikiran anak dibawah umur, ini sudah menghilangkan nyawa,” ucapnya.\n\nSebelumnya, Kabid Humas Polda Jatim, Kombes Pol Jules Abraham Abast, memastikan keempat tersangka perempuan dijerat pasal pembunuhan berencana. Pihaknya juga telah berkoordinasi dengan Kejati Jatim soal perkara tersebut.\n\nMaka, empat tersangka perempuan dijerat Pasal 459 juncto Pasal 20 atau Pasal 458 ayat 1 juncto Pasal 20 Undang-Undang Nomor 1 Tahun 2023 tentang KUHP.\n\nSelain itu, penyidik juga menerapkan Pasal 80 ayat 1, 2, dan 3 juncto Pasal 76C Undang-Undang Nomor 35 Tahun 2014 tentang Perlindungan Anak juncto Undang-Undang Nomor 1 Tahun 2026 tentang Penyesuaian Pidana.\n\nSelanjutnya Polda Jatim juga mengembangkan penanganan perkara terhadap empat tersangka laki-laki lainnya RY (18), ASF (17), BYP (19), dan APHS (15) yang melakukan pembiaran terhadap tindakan penganiayaan terhadap korban sampai meninggal dunia.\n\nKeempat tersangka tersebut kini telah ditahan sejak Selasa (1/12/2026) di Rumah Tahanan Polda Jatim dan UPTMP Surabaya. Terhadap empat tersangka, penyidik menerapkan Pasal 80 ayat 1, 2, dan 3 juncto Pasal 76C Undang-Undang Nomor 35 Tahun 2014 tentang Perlindungan Anak. (*)"
   },
   {
    "source": "cnbcindonesia2",
    "getter": "auto",
-   "title": "Tragis, Pasutri Ini Masuk Bui Karena Raup Rp410 Juta dari Judi Mahjong",
-   "link": "https://www.cnbcindonesia.com/lifestyle/20261202133123-33-790474/tragis-pasutri-ini-masuk-bui-karena-raup-rp410-juta-dari-judi-mahjong",
-   "pubDate": "Wed, 02 Dec 2026 17:02:30 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2019/03/08/e2bd976a-fc4f-4e91-8082-d843a94f05b6_169.jpeg?w=1200&amp;q=90\"/> Sepasang suami istri di Singapura dipenjara setelah meraup Rp410 juta dari perjudian mahjong ilegal. Mereka menggelar 657 sesi dalam 15 bulan.",
-   "fetched_at": "2026-12-02T10:42:40+07:00",
+   "title": "Bahaya Rayuan Investasi Untung Instan Setara Jebakan Pinjol dan Judol",
+   "link": "https://www.cnbcindonesia.com/tech/20261203130214-37-790829/bahaya-rayuan-investasi-untung-instan-setara-jebakan-pinjol-dan-judol",
+   "pubDate": "Thu, 03 Dec 2026 19:00:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2025/07/09/ilustrasi-pria-penipu-dok-freepik-1752040087602_169.jpeg?w=1200&amp;q=90\"/> Kasus pinjaman online ilegal masih mengancam. Debora Aprianita mengingatkan pentingnya memahami perbedaan pinjol legal dan ilegal untuk menghindari kerugian.",
+   "fetched_at": "2026-12-03T12:59:33+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "full",
-   "content_chars": 3251,
-   "content": "Tragis, Pasutri Ini Masuk Bui Karena Raup Rp410 Juta dari Judi Mahjong\n\nJakarta, CNBC Indonesia - Sepasang suami istri di Singapura harus mendekam di penjara setelah menjadikan permainan mahjong sebagai sumber penghasilan. Keduanya meraup puluhan ribu dolar Singapura dari penyelenggaraan ratusan sesi perjudian ilegal dalam kurun waktu sekitar satu tahun tiga bulan.\n\nMelansir Channel News Asia (CNA), Rabu (2/12/2026) pasangan bernama Lim Jie (26) dan Raine Chong Yi Tong (22) tercatat menggelar 657 sesi permainan mahjong di sebuah apartemen di Jurong West, Singapura. Dari kegiatan tersebut, keduanya mengumpulkan pendapatan sebesar S$31.536 atau sekitar Rp410 juta (asumsi kurs Rp13.000/S$).Pada Selasa (1/12/2026), pengadilan menjatuhkan hukuman delapan minggu penjara dan denda sebesar S$31.536 kepada Lim. Apabila tidak mampu membayar denda tersebut, Lim harus menjalani tambahan hukuman penjara selama 10 minggu.Sementara itu, istrinya dijatuhi hukuman enam minggu penjara. Keduanya mengaku bersalah atas dakwaan penyelenggaraan tempat perjudian ilegal berdasarkan Undang-Undang Pengendalian Perjudian Singapura (Gambling Control Act).Dalam persidangan terungkap pasangan tersebut mulai menyelenggarakan permainan mahjong pada Juli 2024 di apartemen milik ibu Lim setelah mendapatkan persetujuannya. Awalnya, permainan tradisional China tersebut hanya digelar secara informal bersama teman-teman mereka. Namun, seiring berjalannya waktu, pasangan itu memutuskan untuk memperluas kegiatan tersebut dengan memanfaatkan Telegram.Pada 31 Juli 2024, Chong membuat kanal Telegram publik untuk menjaring lebih banyak pemain. Hingga 10 September 2025, kanal tersebut tercatat memiliki 84 pelanggan.Pasangan tersebut mengenakan biaya sebesar S$12 atau sekitar Rp156 ribu kepada setiap pemain untuk menutupi biaya makanan dan minuman, penggunaan apartemen, serta konsumsi listrik.Sepanjang Juli hingga Desember 2024, keduanya menggelar 353 sesi permainan mahjong. Setiap pemain memiliki modal awal sebesar S$500 atau sekitar Rp6,5 juta.Dalam periode enam bulan tersebut, Lim mengumpulkan pendapatan sebesar S$16.944. Sementara itu, sepanjang Januari hingga September 2025, ia kembali memperoleh S$14.592 dari 304 sesi permainan lainnya.Praktik perjudian ilegal tersebut akhirnya terbongkar setelah polisi menerima laporan dan menggerebek apartemen itu pada 10 September 2025. Polisi menemukan ibu Lim bersama empat orang lainnya di dalam apartemen. Lim dan Chong tiba tak lama kemudian. Keduanya ditangkap beberapa hari setelah penggerebekan tersebut.Wakil Jaksa Penuntut Umum Yeo Kee Hwan mengatakan Singapura telah meningkatkan secara signifikan ancaman hukuman terhadap sejumlah pelanggaran perjudian melalui pemberlakuan Gambling Control Act. Peningkatan hukuman tersebut dilatarbelakangi antara lain oleh meningkatnya aktivitas perjudian daring atau online.Di Singapura, pelaku penyelenggaraan tempat perjudian ilegal dapat dikenai hukuman penjara hingga tujuh tahun dan denda maksimal S$500.000 atau sekitar Rp6,5 miliar. Meski demikian, hakim mengizinkan pasangan suami istri tersebut menjalani hukuman penjara secara bergantian agar anak mereka yang masih balita tetap mendapatkan pengasuhan. Lim akan menjalani hukuman penjara terlebih dahulu."
+   "content_chars": 3168,
+   "content": "Bahaya Rayuan Investasi Untung Instan Setara Jebakan Pinjol dan Judol\n\nJakarta, CNBC Indonesia - Kasus pinjaman online (pinjol) ilegal masih menjadi persoalan yang perlu diwaspadai masyarakat. Bahkan, praktik pinjol ilegal telah menjerat sejumlah karyawan di lingkungan perusahaan hingga membutuhkan pendampingan untuk mengatasinya.\n\nCertified Financial Planner, Debora Aprianita, mengungkapkan bahwa dirinya pernah menangani kasus pinjol ilegal yang melibatkan sekitar 150 karyawan dari satu perusahaan.\n\nMenurut Debora, masyarakat perlu memahami perbedaan antara pinjaman daring legal dan pinjol ilegal. Pinjaman daring legal berada di bawah pengawasan Otoritas Jasa Keuangan (OJK), sedangkan pinjol ilegal tidak memiliki legalitas dari lembaga tersebut.\n\n\"Jadi, teman-teman harus bisa membedakan. Kalau pinjaman daring itu legal di bawah OJK, sedangkan pinjol merupakan pinjaman online ilegal yang tidak memiliki legalitas dari OJK,\" kata Debora saat acara OVO Fintech Academy di Universitas Gadjah Mada (UGM) Yogyakarta, Kamis (3/12/2026).\n\nLebih lanjut ia mengatakan bahwa salah satu persoalan yang dihadapi korban pinjol ilegal adalah tingginya bunga pinjaman. Kondisi tersebut membuat sebagian korban kesulitan untuk keluar dari jeratan utang.\n\nUntuk menghindari risiko terjebak pinjol ilegal maupun judi online, Debora menekankan pentingnya pengendalian diri dalam mengambil keputusan keuangan. Masyarakat juga perlu lebih waspada terhadap fenomena fear of missing out (FOMO), terutama ketika ditawari investasi atau aktivitas trading dengan iming-iming keuntungan besar dalam waktu singkat.\n\nDebora mencontohkan tawaran keuntungan hingga satu juta rupiah per hari atau imbal hasil tertentu yang diklaim bisa diperoleh dengan mudah. Menurutnya, masyarakat perlu berpikir secara logis sebelum tergiur dengan penawaran semacam itu.\n\n\"Secara logika, ada enggak investasi atau trading melalui aplikasi yang tidak kita kenal bisa menghasilkan satu juta per hari kalau kita tidak punya ilmunya? Secara logika itu tidak ada,\" jelasnya.\n\nIa menambahkan, aktivitas trading, baik saham maupun kripto, membutuhkan pengetahuan dan pemahaman yang memadai. Karena itu, masyarakat tidak seharusnya sekadar mengikuti tren atau mencoba instrumen investasi yang belum dikenal tanpa terlebih dahulu mempelajari produknya.\n\n\"Kalau kita mau trading, entah itu saham maupun kripto, kita harus belajar. Caranya adalah dengan memahami produknya,\" ungkap Debora.\n\nLebih lanjut, Debora mengingatkan bahwa masyarakat yang sudah terlanjur terjebak dalam investasi bodong juga berisiko mengalami kerugian finansial dalam jumlah besar.\n\nIa menyinggung kasus robot trading yang sempat terjadi pada 2020. Dalam kasus tersebut, sejumlah korban mengalami kerugian hingga ratusan juta rupiah setelah uang yang mereka investasikan melalui robot trading hilang.\n\nPengalaman tersebut menjadi pengingat bahwa masyarakat perlu berhati-hati sebelum menempatkan uang pada instrumen investasi yang tidak dipahami. Pengendalian diri, pemahaman terhadap produk keuangan, serta sikap kritis terhadap tawaran keuntungan tidak masuk akal menjadi hal penting agar tidak terjebak dalam praktik keuangan ilegal."
   },
   {
    "source": "partainasdem",
    "getter": "auto",
-   "title": "Sahroni Desak Pelaku Kematian Silva Dijerat Pasal Pembunuhan Berencana",
-   "link": "https://partainasdem.id/2026/12/01/sahroni-desak-pelaku-kematian-silva-dijerat-pasal-pembunuhan-berencana/",
-   "pubDate": "Tue, 01 Dec 2026 10:36:18 +0000",
-   "description": "MALANG (1 Desember): Wakil Ketua Komisi III DPR RI Ahmad Sahroni mendesak Polda Jawa Timur menerapkan pasal pembunuhan berencana terhadap seluruh pelaku dalam kasus kematian Silva Nur Intania Putri, korban perundungan dan pengeroyokan di Kota Malang. Sahroni menyampaikan desakan itu saat mengunjungi rumah duka di kawasan Balearjosari, Kecamatan Blimbing, Kota Malang, Senin (30/11). Bersama delapan [&#8230;]",
-   "fetched_at": "2026-12-02T10:42:34+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "partial",
-   "content_chars": 410,
-   "content": "MALANG (1 Desember): Wakil Ketua Komisi III DPR RI Ahmad Sahroni mendesak Polda Jawa Timur menerapkan pasal pembunuhan berencana terhadap seluruh pelaku dalam kasus kematian Silva Nur Intania Putri, korban perundungan dan pengeroyokan di Kota Malang. Sahroni menyampaikan desakan itu saat mengunjungi rumah duka di kawasan Balearjosari, Kecamatan Blimbing, Kota Malang, Senin (30/11). Bersama delapan [&#8230;]"
-  },
-  {
-   "source": "fajar",
-   "getter": "auto",
-   "title": "Peran 5 Pelaku Perundungan Siswi SMPN 23 Makassar, Ada yang Cakar Wajah, Seret Korban, hingga Rekam Kekerasan",
-   "link": "https://fajar.co.id/2026/12/02/peran-5-pelaku-perundungan-siswi-smpn-23-makassar-ada-yang-cakar-wajah-seret-korban-hingga-rekam-kekerasan/",
-   "pubDate": "Wed, 02 Dec 2026 10:09:56 +0000",
-   "description": "FAJAR.CO.ID, MAKASSAR &#8212; Setelah dilakukan gelar perkara, tim penyidik Unit PPA Sat Reskrim Polrestabes Makassar...",
-   "fetched_at": "2026-12-02T10:42:21+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "partial",
-   "content_chars": 120,
-   "content": "FAJAR.CO.ID, MAKASSAR &#8212; Setelah dilakukan gelar perkara, tim penyidik Unit PPA Sat Reskrim Polrestabes Makassar..."
-  },
-  {
-   "source": "wartaekonomi",
-   "getter": "auto",
-   "title": "Irjen Slamet Uliandi Dipecat dari Polri dalam Sidang Etik, Ajukan Banding",
-   "link": "https://wartaekonomi.co.id/read652012/irjen-slamet-uliandi-dipecat-dari-polri-dalam-sidang-etik-ajukan-banding",
-   "pubDate": "Wed, 02 Dec 2026 17:10:00 +0700",
-   "description": "Irjen Slamet Uliandi dipecat dari Polri setelah sidang etik menyatakan dirinya terbukti menyalahgunakan wewenang terkait dugaan penyadapan ilegal.",
-   "fetched_at": "2026-12-02T10:42:19+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "partial",
-   "content_chars": 146,
-   "content": "Irjen Slamet Uliandi dipecat dari Polri setelah sidang etik menyatakan dirinya terbukti menyalahgunakan wewenang terkait dugaan penyadapan ilegal."
-  },
-  {
-   "source": "beritajatim",
-   "getter": "auto",
-   "title": "Curiga Gerak-gerik Suami, Istri di Pamekasan Laporkan Dugaan Perzinahan ke Polisi",
-   "link": "https://beritajatim.com/curiga-gerak-gerik-suami-istri-di-pamekasan-laporkan-dugaan-perzinahan-ke-polisi",
-   "pubDate": "Wed, 02 Dec 2026 10:04:55 +0000",
-   "description": "<a href=\"https://beritajatim.com/curiga-gerak-gerik-suami-istri-di-pamekasan-laporkan-dugaan-perzinahan-ke-polisi\" title=\"Curiga Gerak-gerik Suami, Istri di Pamekasan Laporkan Dugaan Perzinahan ke Polisi\" rel=\"nofollow\"><img width=\"720\" height=\"448\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/IMG_20261202_152902.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decod",
-   "fetched_at": "2026-12-02T10:42:17+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "partial",
-   "content_chars": 500,
-   "content": "<a href=\"https://beritajatim.com/curiga-gerak-gerik-suami-istri-di-pamekasan-laporkan-dugaan-perzinahan-ke-polisi\" title=\"Curiga Gerak-gerik Suami, Istri di Pamekasan Laporkan Dugaan Perzinahan ke Polisi\" rel=\"nofollow\"><img width=\"720\" height=\"448\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/IMG_20261202_152902.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decod"
-  },
-  {
-   "source": "beritajatim",
-   "getter": "auto",
-   "title": "Ratusan Nasabah Geruduk KSPPS Tegal Ijo Mandiri Madiun, Pemilik Diperiksa Polisi",
-   "link": "https://beritajatim.com/ratusan-nasabah-geruduk-kspps-tegal-ijo-mandiri-madiun-pemilik-diperiksa-polisi",
-   "pubDate": "Wed, 02 Dec 2026 09:50:25 +0000",
-   "description": "<a href=\"https://beritajatim.com/ratusan-nasabah-geruduk-kspps-tegal-ijo-mandiri-madiun-pemilik-diperiksa-polisi\" title=\"Ratusan Nasabah Geruduk KSPPS Tegal Ijo Mandiri Madiun, Pemilik Diperiksa Polisi\" rel=\"nofollow\"><img width=\"729\" height=\"463\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/1-43.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcse",
-   "fetched_at": "2026-12-02T10:42:17+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "partial",
-   "content_chars": 500,
-   "content": "<a href=\"https://beritajatim.com/ratusan-nasabah-geruduk-kspps-tegal-ijo-mandiri-madiun-pemilik-diperiksa-polisi\" title=\"Ratusan Nasabah Geruduk KSPPS Tegal Ijo Mandiri Madiun, Pemilik Diperiksa Polisi\" rel=\"nofollow\"><img width=\"729\" height=\"463\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/1-43.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcse"
-  },
-  {
-   "source": "jpnn",
-   "getter": "auto",
-   "title": "Menang Banding, Mantan PM Thailand Thaksin Shinawartra Lolos dari Jerat Pidana",
-   "link": "https://www.jpnn.com/news/menang-banding-mantan-pm-thailand-thaksin-shinawartra-lolos-dari-jerat-pidana",
-   "pubDate": "Wed, 02 Dec 2026 17:27:59 +0700",
-   "description": "<img src=\"https://cloud.jpnn.com/photo/arsip/normal/2026/07/09/presiden-prabowo-subianto-saat-bertemu-perdana-menteri-thail-wca9.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, BANGKOK - Pengadilan Banding Thailand pada Rabu menegaskan pembebasan mantan Perdana Menteri Thaksin Shinawatra atas dakwaan penghinaan terhadap penguasa (lese-majeste) dan kejahatan yang berkaitan dengan pencurian data.",
-   "fetched_at": "2026-12-02T10:42:14+07:00",
+   "title": "Tonny Tesar Kutuk Pembunuhan dan Pembakaran Asrama Mahasiswa Papua di Kendari",
+   "link": "https://partainasdem.id/2026/12/03/tonny-tesar-kutuk-pembunuhan-dan-pembakaran-asrama-mahasiswa-papua-di-kendari/",
+   "pubDate": "Wed, 02 Dec 2026 22:45:00 +0000",
+   "description": "JAKARTA (3 Desember): Anggota Komisi XIII DPR RI dari Fraksi Partai NasDem, Tonny Tesar, mengecam keras pembunuhan seorang mahasiswa Papua serta penyerangan dan pembakaran asrama mahasiswa Papua di Kendari, Sulawesi Tenggara. Ia mendesak aparat penegak hukum mengusut tuntas kasus tersebut dan menangkap seluruh pelaku. Tonny menyampaikan duka cita mendalam atas meninggalnya mahasiswa Papua dalam insiden [&#8230;]",
+   "fetched_at": "2026-12-03T12:59:26+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 430,
-   "content": "<img src=\"https://cloud.jpnn.com/photo/arsip/normal/2026/07/09/presiden-prabowo-subianto-saat-bertemu-perdana-menteri-thail-wca9.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, BANGKOK - Pengadilan Banding Thailand pada Rabu menegaskan pembebasan mantan Perdana Menteri Thaksin Shinawatra atas dakwaan penghinaan terhadap penguasa (lese-majeste) dan kejahatan yang berkaitan dengan pencurian data."
+   "content_chars": 415,
+   "content": "JAKARTA (3 Desember): Anggota Komisi XIII DPR RI dari Fraksi Partai NasDem, Tonny Tesar, mengecam keras pembunuhan seorang mahasiswa Papua serta penyerangan dan pembakaran asrama mahasiswa Papua di Kendari, Sulawesi Tenggara. Ia mendesak aparat penegak hukum mengusut tuntas kasus tersebut dan menangkap seluruh pelaku. Tonny menyampaikan duka cita mendalam atas meninggalnya mahasiswa Papua dalam insiden [&#8230;]"
+  },
+  {
+   "source": "wartaekonomi",
+   "getter": "auto",
+   "title": "Bocoran Tersangka Baru Kasus Makar ke Prabowo: Disebut Pejabat Besar dan Terkenal, Diumumkan Jumat Ini?",
+   "link": "https://wartaekonomi.co.id/read652327/bocoran-tersangka-baru-kasus-makar-ke-prabowo-disebut-pejabat-besar-dan-terkenal-diumumkan-jumat-ini",
+   "pubDate": "Thu, 03 Dec 2026 19:50:00 +0700",
+   "description": "Ketua GCP Kurniawan menyebut tersangka baru kasus dugaan makar terhadap Prabowo merupakan pejabat besar dan terkenal. Namanya disebut diumumkan Jumat.",
+   "fetched_at": "2026-12-03T12:59:14+07:00",
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "partial",
+   "content_chars": 150,
+   "content": "Ketua GCP Kurniawan menyebut tersangka baru kasus dugaan makar terhadap Prabowo merupakan pejabat besar dan terkenal. Namanya disebut diumumkan Jumat."
+  },
+  {
+   "source": "wartaekonomi",
+   "getter": "auto",
+   "title": "Kasus Saham DSSA Makin Panas, Polisi Geledah Lokasi dan Sita Barang Bukti",
+   "link": "https://wartaekonomi.co.id/read652308/kasus-saham-dssa-makin-panas-polisi-geledah-lokasi-dan-sita-barang-bukti",
+   "pubDate": "Thu, 03 Dec 2026 19:40:00 +0700",
+   "description": "Kasus manipulasi saham DSSA memasuki tahap penyidikan kepolisian. OJK mengungkap tiga tersangka berstatus individu dan mendukung pengembangan perkara.",
+   "fetched_at": "2026-12-03T12:59:14+07:00",
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "partial",
+   "content_chars": 150,
+   "content": "Kasus manipulasi saham DSSA memasuki tahap penyidikan kepolisian. OJK mengungkap tiga tersangka berstatus individu dan mendukung pengembangan perkara."
+  },
+  {
+   "source": "wartaekonomi",
+   "getter": "auto",
+   "title": "Absen di Sidang Etik hingga Di-PTDH, Mantan Staf Ahli Sebut Uang Pensiun Cuma Hal Receh bagi Listyo Sigit",
+   "link": "https://wartaekonomi.co.id/read652317/absen-di-sidang-etik-hingga-di-ptdh-mantan-staf-ahli-sebut-uang-pensiun-cuma-hal-receh-bagi-listyo-sigit",
+   "pubDate": "Thu, 03 Dec 2026 19:30:00 +0700",
+   "description": "Listyo Sigit dijatuhi PTDH setelah dua kali absen sidang etik. Mantan staf ahlinya menyebut kehilangan uang pensiun hanya hal receh baginya di Polri.",
+   "fetched_at": "2026-12-03T12:59:14+07:00",
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "partial",
+   "content_chars": 149,
+   "content": "Listyo Sigit dijatuhi PTDH setelah dua kali absen sidang etik. Mantan staf ahlinya menyebut kehilangan uang pensiun hanya hal receh baginya di Polri."
+  },
+  {
+   "source": "akurat",
+   "getter": "auto",
+   "title": "Polda Jatim Terapkan Pasal Pembunuhan Berencana terhadap Empat ABH Kasus Silva",
+   "link": "https://www.akurat.co/hukum/911823/polda-jatim-terapkan-pasal-pembunuhan-berencana-terhadap-empat-abh-kasus-silva",
+   "pubDate": "Thu, 03 Dec 2026 08:38:49 +0700",
+   "description": "",
+   "fetched_at": "2026-12-03T12:59:13+07:00",
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "partial",
+   "content_chars": 0,
+   "content": ""
+  },
+  {
+   "source": "antara",
+   "getter": "getter2",
+   "title": "Kejari Ponorogo musnahkan 35 ribu barang bukti kejahatan dari 64 kasus",
+   "link": "https://www.antaranews.com/video/5896987/kejari-ponorogo-musnahkan-35-ribu-barang-bukti-kejahatan-dari-64-kasus",
+   "pubDate": "Thu, 03 Dec 2026 19:57:36 +0700",
+   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-03-190923.jpg\" align=\"left\" border=\"0\" />ANTARA -&nbsp;Kejaksaan Negeri (Kejari) Ponorogo memusnahkan 35 ribu barang bukti dari sejumlah perkara tindak pidana ...",
+   "fetched_at": "2026-12-03T12:58:32+07:00",
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "partial",
+   "content_chars": 240,
+   "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-03-190923.jpg\" align=\"left\" border=\"0\" />ANTARA -&nbsp;Kejaksaan Negeri (Kejari) Ponorogo memusnahkan 35 ribu barang bukti dari sejumlah perkara tindak pidana ..."
   }
  ]
 }
