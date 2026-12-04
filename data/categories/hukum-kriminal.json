@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-04T17:57:50+07:00",
+ "updated_at": "2026-12-05T02:36:09+07:00",
  "category": "hukum-kriminal",
- "count": 15,
+ "count": 16,
  "articles": [
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
+   "title": "Kementerian Ekraf RI dan Pemkab Pessel Gelar Aktivasi Ruang Kreatif Merah Putih Tahap III dan Salurkan Bantuan bagi 20 Pelaku Ekraf",
+   "link": "https://pesisirselatankab.go.id/berita/kementerian-ekraf-ri-dan-pemkab-pessel-gelar-aktivasi-ruang-kreatif-merah-putih-tahap-iii-dan-salurk",
+   "pubDate": "Thu, 03 Dec 2026 17:43:11 +0700",
+   "description": "Bencana alam kerap meninggalkan jejak luka yang tidak hanya merusak ruang fisik, tetapi juga mengguncang semangat pelaku usaha kreatif untuk kembali berkarya. Namun, ketika kehadiran negara berpadu dengan daya cipta seni, budaya lokal, dan solidaritas komunitas, pemulihan pascabencana tumbuh…",
+   "fetched_at": "2026-12-04T17:10:15+07:00",
+   "categories": [
+    "hukum-kriminal",
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 293,
+   "content": "Bencana alam kerap meninggalkan jejak luka yang tidak hanya merusak ruang fisik, tetapi juga mengguncang semangat pelaku usaha kreatif untuk kembali berkarya. Namun, ketika kehadiran negara berpadu dengan daya cipta seni, budaya lokal, dan solidaritas komunitas, pemulihan pascabencana tumbuh…"
+  },
   {
    "source": "bawaslu",
    "getter": "auto",
@@ -10,7 +26,7 @@
    "link": "https://bawaslu.go.id/id/berita/bagja-pengawas-pemilu-harus-menjadi-terang-bagi-demokrasi",
    "pubDate": "Tue, 01 Dec 2026 15:18:54 +0000",
    "description": "<span>Bagja: Pengawas Pemilu Harus Menjadi Terang bagi Demokrasi</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2020.41.50.jpeg?itok=v1g1FH5b\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bintang Ayudia</span></span>\n\n<span><time datetime=\"2026-12-01T22:18:54+07:00\" ti",
-   "fetched_at": "2026-12-04T08:18:26+07:00",
+   "fetched_at": "2026-12-04T17:10:13+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -26,7 +42,7 @@
    "link": "https://bawaslu.go.id/id/berita/diskusi-dengan-mahasiswa-ui-bagja-soroti-sejumlah-tantangan-penegakan-hukum-pemilu",
    "pubDate": "Mon, 30 Nov 2026 15:46:37 +0000",
    "description": "<span>Diskusi dengan Mahasiswa UI, Bagja Soroti Sejumlah Tantangan Penegakan Hukum Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/708791.jpg?itok=vmQXvTMC\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Hendi Purnawan</span></span>\n\n<span><time datetime=\"2026-11-30T22:46:37+07:00\" title=\"Senin, Nov",
-   "fetched_at": "2026-12-04T08:18:26+07:00",
+   "fetched_at": "2026-12-04T17:10:13+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -42,7 +58,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-perkuat-deteksi-dini-kerawanan-pemilu-2029",
    "pubDate": "Thu, 26 Nov 2026 09:11:05 +0000",
    "description": "<span>Bawaslu Perkuat Deteksi Dini Kerawanan Pemilu 2029</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2015.47.28.jpeg?itok=LZSI2hrd\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Nofiar</span></span>\n\n<span><time datetime=\"2026-11-26T16:11:05+07:00\" title=\"Kamis, Nove",
-   "fetched_at": "2026-12-04T08:18:26+07:00",
+   "fetched_at": "2026-12-04T17:10:13+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -54,184 +70,186 @@
   {
    "source": "vidio",
    "getter": "auto",
-   "title": "Barbuk Baru Kasus Makar! 4 Mobil hingga 58 Handphone Disita Bareskrim Polri",
-   "link": "https://www.vidio.com/watch/9786406-barbuk-baru-kasus-makar-4-mobil-hingga-58-handphone-disita-bareskrim-polri",
-   "pubDate": "Fri, 04 Dec 2026 14:39:03 +0700",
-   "description": "JAKARTA, KOMPAS.TV - Bareskrim Polri menyita sejumlah kendaraan dan handphone yang diduga digunakan dalam kasus dugaan makar.\n\nBarang bukti tersebut meliputi lima unit mobil, sembilan unit sepeda motor, tiga buah laptop dan 58 telepon genggam.\n\nSejumlah barang bukti tersebut diduga digunakan oleh tim surveilence makar.\n\nDirtipidum Bareskrim Polri, Brigjen Polisi Susatyo menjelaskan telepon genggam tersebut merupakan perangkat kerja yang digunakan untuk memetakan dan melakukan profiling terhadap ",
-   "fetched_at": "2026-12-04T08:18:21+07:00",
+   "title": "[FULL] Prabowo Sebut Listyo Sigit Ingin Membunuhnya, Jokowi Bantah Terlibat | BOLA LIAR",
+   "link": "https://www.vidio.com/watch/9786999-full-prabowo-sebut-listyo-sigit-ingin-membunuhnya-jokowi-bantah-terlibat-bola-liar",
+   "pubDate": "Fri, 04 Dec 2026 23:29:55 +0700",
+   "description": "JAKARTA, KOMPAS.TV - Pernyataan Presiden Prabowo Subianto yang menyebut mantan Kapolri Listyo Sigit Prabowo ingin membunuh dirinya menambah panjang polemik kasus dugaan penyadapan ilegal dan makar yang menyeret sejumlah pihak.\n\nPernyataan tersebut memunculkan perdebatan baru. Sejumlah pihak mempertanyakan dasar hukum, konstruksi perkara, hingga kecukupan alat bukti dalam dugaan upaya pembunuhan terhadap Presiden.\n\nTerlebih, laporan awal perkara makar disebut berfokus pada dugaan perampasan kemer",
+   "fetched_at": "2026-12-04T17:10:05+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
-   "content_chars": 499,
-   "content": "JAKARTA, KOMPAS.TV - Bareskrim Polri menyita sejumlah kendaraan dan handphone yang diduga digunakan dalam kasus dugaan makar.\n\nBarang bukti tersebut meliputi lima unit mobil, sembilan unit sepeda motor, tiga buah laptop dan 58 telepon genggam.\n\nSejumlah barang bukti tersebut diduga digunakan oleh tim surveilence makar.\n\nDirtipidum Bareskrim Polri, Brigjen Polisi Susatyo menjelaskan telepon genggam tersebut merupakan perangkat kerja yang digunakan untuk memetakan dan melakukan profiling terhadap"
+   "content_chars": 500,
+   "content": "JAKARTA, KOMPAS.TV - Pernyataan Presiden Prabowo Subianto yang menyebut mantan Kapolri Listyo Sigit Prabowo ingin membunuh dirinya menambah panjang polemik kasus dugaan penyadapan ilegal dan makar yang menyeret sejumlah pihak.\n\nPernyataan tersebut memunculkan perdebatan baru. Sejumlah pihak mempertanyakan dasar hukum, konstruksi perkara, hingga kecukupan alat bukti dalam dugaan upaya pembunuhan terhadap Presiden.\n\nTerlebih, laporan awal perkara makar disebut berfokus pada dugaan perampasan kemer"
   },
   {
-   "source": "cnbcindonesia",
+   "source": "vidio",
    "getter": "auto",
-   "title": "Malaysia Minta RI Waspada, Ada Lonjakan WN Israel di ASEAN",
-   "link": "https://www.cnbcindonesia.com/lifestyle/20261204134830-33-791175/malaysia-minta-ri-waspada-ada-lonjakan-wn-israel-di-asean",
-   "pubDate": "Fri, 04 Dec 2026 15:15:14 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2021/05/07/bandara-internasional-soekarno-hatta-tangerang-banten-cnbc-indonesiaandrean-kristianto-19_169.jpeg?w=1200&amp;q=90\"/> Menteri Dalam Negeri Malaysia, Saifuddin, minta negara tetangga waspada terhadap lonjakan warga Israel.",
-   "fetched_at": "2026-12-04T08:18:10+07:00",
-   "categories": [
-    "hukum-kriminal",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 5488,
-   "content": "Jakarta, CNBC Indonesia - Menteri Dalam Negeri Malaysia, Saifuddin Nasution Ismail, meminta negara-negara tetangga untuk lebih peka terhadap meningkatnya jumlah warga negara Israel yang masuk dan berada di wilayah mereka. Permintaan tersebut disampaikan menyusul adanya lonjakan signifikan warga Israel dalam kurun waktu dua hingga tiga tahun terakhir.\n\nMelansir Straits Times, Saifuddin mengatakan berdasarkan pemantauan badan intelijen, jumlah warga Israel yang memasuki negara-negara di kawasan tersebut telah mencapai puluhan ribu orang. Angka ini dinilai sebagai peningkatan yang belum pernah terjadi sebelumnya.\n\nIa menjelaskan, kedatangan warga Israel tersebut memiliki beragam tujuan, mulai dari menetap saat pensiun, membeli aset, hingga menjalankan kegiatan bisnis.\n\n\"Apakah mereka masuk untuk pensiun, memperoleh aset, atau berbisnis, jumlahnya sangat besar. Kami belum pernah melihat hal seperti ini sebelumnya dan tentu saja perkembangan ini menjadi perhatian intelijen kami,\" kata Saifuddin dalam sesi tanya jawab menteri di Parlemen Malaysia, 3 Desember 2026 lalu.\n\nMeski demikian, Saifuddin mengakui bahwa Malaysia tidak dapat mencegah warga Israel memasuki negara-negara tetangga yang memiliki kedaulatan dan aturan hukum masing-masing. Menurutnya, negara-negara tersebut berhak menentukan kebijakan imigrasi mereka sendiri selama tidak ada peraturan yang melarang kedatangan warga Israel.\n\nNamun, ia menekankan pentingnya kepekaan antarnegara dalam menyikapi perkembangan tersebut sebagai bagian dari hubungan baik dan semangat bertetangga.\n\n\"Dalam semangat bertetangga, kita harus peka terhadap tren yang mulai berkembang ini,\" katanya.\n\nPernyataan tersebut disampaikan setelah anggota parlemen dari oposisi, Mumtaz Md Nawi, menyampaikan kekhawatiran mengenai aktivitas badan intelijen Israel, Mossad, di negara-negara sekitar Malaysia.\n\nMenanggapi hal itu, Saifuddin mengatakan bahwa Kepolisian Cabang Khusus (Special Branch), intelijen militer, serta sejumlah lembaga terkait terus memantau perkembangan tersebut.\n\nMalaysia juga memiliki mekanisme bilateral yang dapat digunakan untuk menyampaikan kekhawatiran kepada negara-negara tetangga, dengan tetap menghormati hukum dan kedaulatan masing-masing negara.\n\nIa kembali menegaskan bahwa peningkatan jumlah warga Israel tersebut baru terlihat dalam dua hingga tiga tahun terakhir. Kondisi serupa, menurutnya, tidak ditemukan dalam lima hingga 10 tahun sebelumnya.\n\nMalaysia Evaluasi Mekanisme Pengembalian Uang Korban Penipuan\n\nSelain menyinggung peningkatan jumlah warga Israel, Saifuddin juga membahas upaya pemerintah Malaysia dalam menangani kasus penipuan keuangan daring atau online scam.\n\nIa mengatakan, pemerintah akan mengkaji kemungkinan perubahan undang-undang yang melibatkan lembaga keuangan untuk mempercepat proses pengembalian uang kepada korban penipuan.\n\nMenurutnya, salah satu persoalan utama yang dihadapi masyarakat adalah lamanya waktu yang dibutuhkan untuk mendapatkan kembali uang setelah melaporkan kasus penipuan kepada pihak berwenang.\n\nSaifuddin menyebut sebagian besar korban merupakan masyarakat biasa yang kehilangan uang dalam jumlah RM5.000, RM10.000, hingga RM15.000.\n\nIa menjelaskan, laporan yang diterima kepolisian melalui National Scam Response Centre (NSRC) akan segera diproses melalui mekanisme yang melibatkan Bank Negara Malaysia dan lembaga keuangan terkait untuk memblokir rekening bank yang digunakan dalam tindak kejahatan.\n\nKecepatan korban dalam menyadari dan melaporkan penipuan menjadi faktor penting untuk menyelamatkan dana yang telah ditransfer.\n\n\"Jika korban menyadarinya dengan cepat, uang mereka masih bisa diselamatkan. Namun, jika terlambat, uang tersebut bisa hilang hanya dalam waktu lima menit,\" ujarnya.\n\nSaifuddin juga menilai perlu adanya perhatian lebih terhadap lamanya bank menahan dana yang berhasil dipulihkan serta kecepatan proses penyelidikan kepolisian agar uang tersebut dapat segera dikembalikan kepada korban.\n\n\"Para korban hanya ingin uang mereka kembali. Itu saja,\" katanya.\n\nLebih lanjut, ia mengungkapkan bahwa NSRC yang beroperasi selama 24 jam melalui layanan hotline 997 kini menerima sekitar 1.200 hingga 1.400 panggilan setiap hari. Jumlah tersebut meningkat tajam dibandingkan sekitar 300 panggilan per hari dua tahun sebelumnya.\n\nUntuk mendukung operasionalnya, pemerintah telah mengalokasikan anggaran sebesar RM20 juta bagi NSRC.\n\nSaifuddin turut mengakui adanya penyalahgunaan izin kunjungan sosial oleh warga asing yang terlibat dalam kejahatan daring.\n\nMenurutnya, pemerintah perlu menyeimbangkan manfaat ekonomi dari kebijakan pelonggaran visa dengan pengawasan dan penegakan hukum yang efektif.\n\nDalam pembahasan yang sama, anggota parlemen dari Barisan Nasional (BN), Mohd Isam Mohd Isa, juga menyoroti pentingnya memperkuat kerja sama internasional untuk memberantas kejahatan siber.\n\nSaifuddin mengatakan, Singapura telah menunjukkan ketertarikan untuk mempelajari mekanisme Malaysia dalam memblokir rekening bank yang berkaitan dengan penipuan. Ia juga menyinggung kebijakan Singapura yang telah menerapkan hukuman cambuk untuk sejumlah tindak pidana penipuan.\n\nSementara itu, terkait kejahatan siber lainnya, Saifuddin mengungkapkan bahwa penindakan terhadap penjualan narkoba secara daring sepanjang 2025 hingga November telah menghasilkan 17 penangkapan dengan barang sitaan senilai RM1,85 juta.\n\nSelain itu, sebanyak 29 orang telah ditangkap dan didakwa terkait pendanaan terorisme dalam periode 2016 hingga 2026."
-  },
-  {
-   "source": "cnbcindonesia",
-   "getter": "auto",
-   "title": "Bea Cukai Gencar Berantas Rokok Ilegal Tapi Muncul Terus, Kenapa?",
-   "link": "https://www.cnbcindonesia.com/news/20261204134830-4-791173/bea-cukai-gencar-berantas-rokok-ilegal-tapi-muncul-terus-kenapa",
-   "pubDate": "Fri, 04 Dec 2026 15:10:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/04/menteri-keuangan-ri-suahasil-nazara-dalam-konferensi-pers-tindak-lanjut-barang-yang-menjadi-milik-negara-bmmn-di-likungan-djbc-1796358218233_169.jpeg?w=1200&amp;q=90\"/> Menteri Keuangan Suahasil Nazara mengungkapkan alasan peredaran dan produksi rokok ilegal terus bermunculan",
-   "fetched_at": "2026-12-04T08:18:10+07:00",
-   "categories": [
-    "hukum-kriminal",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 2850,
-   "content": "Bea Cukai Gencar Berantas Rokok Ilegal Tapi Muncul Terus, Kenapa?\n\nJakarta, CNBC Indonesia - Menteri Keuangan Suahasil Nazara mengungkapkan alasan peredaran dan produksi rokok ilegal terus bermunculan meskipun Direktorat Jenderal Bea dan Cukai telah melakukan penindakan hingga pemusnahan barang bukti.\n\nMenurutnya, fenomena tersebut menunjukkan masih adanya pelaku usaha yang kembali memproduksi barang ilegal setelah sebelumnya dilakukan penangkapan.\n\nSuahasil mengatakan, pemerintah menyadari penindakan dan pemusnahan saja belum cukup untuk menghentikan praktik produksi rokok ilegal. Karena itu, pemerintah terus mencari cara untuk meningkatkan kesadaran pelaku usaha agar mematuhi ketentuan yang berlaku.\n\n\"Ini fakta berulang terus itu. Artinya, meskipun sudah ditangkap, masih ada yang memproduksi lagi. Meskipun sudah dimusnahkan, tapi masih ada yang melakukan produksi barang yang seperti ini lagi,\" ujar Suahasil dalam konferensi pers pemusnahan barang yang menjadi milik negara (BMN) hasil penindakan Bea Cukai di Makassar, Jumat (4/12/2026).\n\nMenurutnya, Kementerian Keuangan bersama aparat penegak hukum dan pemerintah daerah terus berupaya memperluas pemahaman masyarakat mengenai pentingnya kepatuhan terhadap regulasi di bidang cukai.\n\nSalah satu langkah yang ditempuh adalah menggelar kegiatan penindakan dan pemusnahan barang ilegal secara serentak di berbagai wilayah Indonesia.\n\nAdapun pelaksanaan kegiatan secara serentak bertujuan memperluas jangkauan informasi dan meningkatkan kesadaran masyarakat bahwa pemberantasan rokok ilegal merupakan agenda nasional, bukan hanya persoalan di daerah tertentu.\n\n\"Kenapa dibuat serentak? Supaya awareness-nya ini menjadi lebih luas. Teman-teman kalau saya ada sekarang ada di Makassar tapi media Makassar tahu persis ini ada di Sumatera, ada di Kalimantan, ada di Jawa, ada di seluruh wilayah Republik Indonesia,\" jelasnya.\n\nDalam kesempatan yang sama, dia mengungkapkan bahwa Bea Cukai bersama aparat penegak hukum lainnya telah menindak 1,8 miliar batang rokok ilegal sepanjang tahun ini.\n\nSementara itu, dalam kegiatan pemusnahan serentak kali ini, jumlah rokok ilegal yang dimusnahkan mencapai 244 juta batang di seluruh Indonesia.\n\nPemusnahan dilakukan dengan menggunakan fasilitas insinerator untuk memastikan barang ilegal dihancurkan secara tuntas dan prosesnya tidak menimbulkan dampak negatif terhadap lingkungan.\n\nDi sisi lain, Suahasil juga mengimbau pengusaha yang mengetahui keberadaan gudang tersebut untuk langsung melaporkannya agar Bea Cukai dapat segera melakukan penindakan.\n\n\"Kasih tahu saya gudangnya di mana. Anda kasih tahu gudangnya di mana, saya kirim ke Pak Dirjen BC,\" tegasnya.\n\nMenurutnya, pemberantasan rokok ilegal membutuhkan keterlibatan seluruh pihak, mulai dari pemerintah pusat, aparat penegak hukum, pemerintah daerah, pelaku usaha hingga masyarakat."
-  },
-  {
-   "source": "cnbcindonesia2",
-   "getter": "auto",
-   "title": "Update Kerusuhan di Papua, Polri: 62 Warga Meninggal Dunia",
-   "link": "https://www.cnbcindonesia.com/news/20261204140710-4-791186/update-kerusuhan-di-papua-polri-62-warga-meninggal-dunia",
-   "pubDate": "Fri, 04 Dec 2026 14:13:30 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/03/indonesia-conflictpapua-1796273627837_169.jpeg?w=1200&amp;q=90\"/> Polri mengungkapkan 62 korban jiwa akibat kerusuhan di Papua, dengan Wamena menjadi wilayah terdampak terparah. Lebih dari 11.000 warga mengungsi.",
-   "fetched_at": "2026-12-04T08:18:10+07:00",
+   "title": "Tersangka Makar Tedjo Kusumo Kembali Diperiksa di Bareskrim | KOMPAS MALAM",
+   "link": "https://www.vidio.com/watch/9786998-tersangka-makar-tedjo-kusumo-kembali-diperiksa-di-bareskrim-kompas-malam",
+   "pubDate": "Fri, 04 Dec 2026 23:27:59 +0700",
+   "description": "JAKARTA, KOMPAS.TV - Tersangka kasus dugaan tindak pidana makar, Tedjo Kusumo, kembali menjalani pemeriksaan lanjutan di Bareskrim Polri pada Jumat sore (4/12/2026).\n\nTedjo tiba sekitar pukul 17.00 WIB dengan mengenakan rompi tahanan dan turun dari mobil taktis Brimob.\n\nSebelumnya, Tedjo telah ditetapkan sebagai tersangka dalam kasus dugaan makar. Ia juga dijatuhi sanksi pemberhentian tidak dengan hormat (PTDH) dalam sidang kode etik pada 24 November.\n\n#tedjokusumo #bareskrim #makar\n\nBaca Juga J",
+   "fetched_at": "2026-12-04T17:10:05+07:00",
    "categories": [
     "hukum-kriminal"
    ],
-   "content_status": "full",
-   "content_chars": 2934,
-   "content": "Jakarta, CNBC Indonesia - Kepolisian Republik Indonesia (Polri) mengungkapkan korban jiwa akibat rangkaian kerusuhan yang melanda sejumlah wilayah di Papua mencapai 62 orang. Adapun kerusuhan tersebut diduga dipicu oleh penyebaran informasi bohong atau hoaks melalui media sosial.\n\nKepala Divisi Humas Polri Irjen Johnny Eddizon Isir mengungkapkan jumlah korban tersebut berdasarkan hasil pemantauan hingga Jumat (4/12/2026) pukul 13.50 WIT. Wamena menjadi wilayah dengan jumlah korban meninggal dunia terbanyak, yakni 39 orang.\n\n\"Terdata total terdapat 62 warga yang meninggal dunia. Kemudian kurang lebih sekitar 69 orang yang terluka; 54 masyarakat, 2 personel kawan-kawan TNI, dan 13 personel Polri,\" kata Isir dalam jumpa pers di Polda Papua, Jumat (4/12/2026), dikutip dari detikcom.\n\nAtas jatuhnya puluhan korban jiwa dalam rangkaian kerusuhan tersebut, Isir menyampaikan belasungkawa mendalam kepada keluarga korban. Menurutnya, tragedi yang terjadi di Papua bukan hanya menjadi duka masyarakat setempat, melainkan juga seluruh rakyat Indonesia.\n\n\"Dari 62 jumlah saudara-saudara kita yang meninggal, terdapat paling banyak berada di Kota Wamena sebanyak 39 warga. Ini menjadi duka, bukan hanya Papua, tapi duka Indonesia, duka kita semuanya,\" ujarnya.\n\nIsir menambahkan Polri akan berkoordinasi dengan TNI dan pemerintah daerah (pemda) untuk memastikan proses penanganan jenazah para korban berjalan dengan baik. Dukungan tersebut diberikan mulai dari proses pemakaman hingga pemulangan jenazah ke daerah asal sesuai kebutuhan keluarga korban.\n\n\"Khusus terhadap warga yang meninggal dunia, Polri bersama-sama dengan TNI dan pemerintah daerah turut mendukung dan mengawal proses penanganan jenazah termasuk pemakaman serta fasilitasi pemulangan jenazah ke daerah asal masing-masing sesuai kebutuhan dan koordinasi dengan keluarga duka dan pihak terkait,\" tutur Isir.\n\nSelain menimbulkan korban jiwa dan luka-luka, rangkaian kerusuhan tersebut juga menyebabkan ribuan warga meninggalkan tempat tinggal mereka. Berdasarkan pendataan Polri, jumlah warga yang mengungsi hingga saat ini mencapai 11.111 orang.\n\nWamena menjadi wilayah dengan konsentrasi pengungsi terbesar, yakni sekitar 8.722 orang. Sementara itu, sebanyak 1.170 warga tercatat mengungsi di Nabire.\n\nPengungsi juga tersebar di Oksibil, Kabupaten Pegunungan Bintang, dengan jumlah mencapai 771 orang, serta di Kenyam sekitar 448 orang.\n\nIsir menegaskan keselamatan masyarakat menjadi prioritas Polri dalam menangani dampak kerusuhan tersebut, terutama bagi warga yang kehilangan anggota keluarga maupun mereka yang terpaksa meninggalkan tempat tinggalnya.\n\n\"Polri turut merasakan empati yang mendalam kepada masyarakat yang terdampak, khususnya keluarga korban serta warga yang harus meninggalkan tempat tinggalnya untuk mengungsi. Sekali lagi, keselamatan masyarakat menjadi prioritas,\" pungkas Isir.\n\nLebih dari 11.000 Warga Mengungsi (luc/luc) [Gambas:Video CNBC]"
+   "content_status": "partial",
+   "content_chars": 500,
+   "content": "JAKARTA, KOMPAS.TV - Tersangka kasus dugaan tindak pidana makar, Tedjo Kusumo, kembali menjalani pemeriksaan lanjutan di Bareskrim Polri pada Jumat sore (4/12/2026).\n\nTedjo tiba sekitar pukul 17.00 WIB dengan mengenakan rompi tahanan dan turun dari mobil taktis Brimob.\n\nSebelumnya, Tedjo telah ditetapkan sebagai tersangka dalam kasus dugaan makar. Ia juga dijatuhi sanksi pemberhentian tidak dengan hormat (PTDH) dalam sidang kode etik pada 24 November.\n\n#tedjokusumo #bareskrim #makar\n\nBaca Juga J"
   },
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "Polri Kerahkan 1.900 Personel Perkuat Pengamanan di Papua",
-   "link": "https://timesindonesia.co.id/peristiwa/620828/polri-kerahkan-1900-personel-perkuat-pengamanan-di-papua",
-   "pubDate": "Fri, 04 Dec 2026 14:50:00 +0000",
-   "description": "Polri mengerahkan 1.900 personel tambahan untuk empat Polda di Papua guna memperkuat pengamanan dan mempercepat pemulihan situasi pascakericuhan. Pemberangkatan berlangsung bertahap sejak 2 Desember dan diharapkan selesai 5 Desember 2026.",
-   "fetched_at": "2026-12-04T08:18:10+07:00",
+   "title": "PSI Harus Banyak Belajar dari People's Party di Tailan",
+   "link": "https://timesindonesia.co.id/kopi-times-forum-mahasiswa/620903/psi-harus-banyak-belajar-dari-peoples-party-di-tailan",
+   "pubDate": "Fri, 04 Dec 2026 21:34:00 +0000",
+   "description": "PSI punya bahan-bahannya: 4,26 juta pemilih, gagasan anti-korupsi dan anti-intoleransi, model Partai Super Terbuka yang menjadikan tiap anggota pemegang saham, dan dukungan Pak Jokowi.",
+   "fetched_at": "2026-12-04T17:09:56+07:00",
+   "categories": [
+    "hukum-kriminal",
+    "korupsi",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 9467,
+   "content": "November lalu PSI sedang menghadapi ujian besar. Pada 9 November, Raja Juli Antoni, Giring Ganesha, dan Isyana Bagoes Oka, tiga kader terbaik PSI di kabinet Prabowo mundur dari partai; Ketua Umum Kaesang Pangarep menyebutnya pengabdian kepada negara di atas kepentingan partai.\n\nSehari kemudian Mahfud MD, di kanal YouTube-nya, menyebut PSI \"bisa dibubarkan\" jika terbukti terlibat gerakan yang diduga dilakukan mantan Kapolri Listyo Sigit Prabowo, tersangka kasus penyadapan terhadap Presiden, ini tuduhan yang serius.\n\nRangkaian itu bisa dibaca sebagai tanda angin berbalik. Saya membacanya sebagai ujian, dan ujian bisa dijawab dengan kepala dingin. Ketika Mas Gibran Rakabuming Raka mundur dari kursi Wakil Presiden pada 12 November, Pak Jokowi menyebutnya dinamika politik yang wajar dan menegaskan dirinya tetap mendukung pemerintahan Prabowo.\n\nMahfud pun bicara bersyarat: ia tidak mengatakan PSI terbukti terlibat: bagi saya ini opini pribadi yang diliputi motif personal. Sampai kolom ini ditulis belum ada permohonan pembubaran ke Mahkamah Konstitusi, yang berwenang mengajukannya hanya pemerintah, dan PSI adalah partai sah yang belum diputus apapun.\n\nDi Tailan, pembubaran partai bukan sekadar wacana, melainkan peristiwa yang baru-baru ini saja terjadi. Mahkamah Konstitusi Tailan membubarkan Future Forward Party pada 2020.\n\nPenerusnya, Move Forward Party, memenangi pemilu 2023 dengan perolehan 151 kursi, tetapi dihadang ketika hendak membentuk pemerintahan, partai itu kemudian dibubarkan pada 7 Agustus 2024. Dua hari kemudian, 143 anggota parlemennya sudah berkumpul kembali di bawah nama baru: People's Party.\n\nSaya kader PSI, dan justru karena itu saya ingin PSI belajar dari partai tersebut. Bukan karena nasib serupa menanti PSI, melainkan bagaimana cara People's Party bertahan: yang dihancurkan adalah kendaraannya, sedangkan gagasan, anggota, dan basis pemilihnya tetap ada.\n\nPada Pemilu 8 Februari 2026, People's Party meraih suara daftar partai terbanyak: 11,04 juta suara atau 31,52 persen, jauh di atas Bhumjaithai dengan 6,47 juta suara. Mereka juga menyapu bersih 33 kursi Bangkok. Karena kalah di kursi distrik, mereka finis kedua dengan perolehan sekitar 120 kursi, di belakang Bhumjaithai yang konservatif dengan sekitar 190 kursi.\n\nHarga dari apa yang diperoleh People's Party tidak murah: 44 politisi partai ini dan pendahulunya, termasuk pemimpin partai Natthaphong Ruengpanyawut, sedang diadili di Mahkamah Agung Tailan dalam perkara etik karena mengusulkan revisi pasal penghinaan monarki, dengan ancaman larangan berpolitik seumur hidup. Namun jutaan pemilih tidak ikut hilang, dan partainya tetap berdiri di panggung politik.\n\nDari sinilah pelajaran bagi PSI bisa dipetik: bukan dari kemenangannya, melainkan dari cara partai itu bertahan dan memperbaiki diri.\n\nModal yang Sudah Dimiliki PSI\n\nPSI tidak memulai dari nol, dan modal utamanya adalah basis pemilihnya. Pada Pemilu 2024 partai ini meraih 4,26 juta suara atau sekitar 2,8 persen, belum melewati ambang batas parlemen 4 persen, tetapi empat juta lebih warga sudah memilih PSI.\n\nDi survei IPO, angka elektabilitasnya naik dari 1,9 persen pada Agustus menjadi 2,9 persen pada Oktober, sedangkan SMRC mencatat 4,1 persen. Semua survei itu mendahului gejolak November, jadi ujian yang sesungguhnya baru dimulai sekarang.\n\nModal kedua adalah model partainya. Gagasan \"partai super terbuka\" atau \"Super Tbk\" yang diperkenalkan Pak Jokowi dan segera diadopsi PSI berarti partai tak lagi dikuasai segelintir orang; mengutip Ibu Grace Natalie, \"semua orang adalah pemegang saham\". Ketua umum dipilih langsung oleh anggota lewat Pemilihan Raya 2025. Di atas itu ada cita-cita yang dibawa PSI sejak awal: progresif, anti-korupsi, anti-intoleransi, dan terbuka untuk semua.\n\nBagaimana dengan angin kekuasaan? Angin memang bisa berbalik arah, dan partai yang sehat tidak menutup mata akan hal itu. Namun PSI tidak hanya berlayar dengan angin. Pak Jokowi, yang pada 26 September memamerkan kartu anggota PSI dan menyebut dirinya bagian dari \"keluarga besar PSI\", sudah menyatakan akan kerja mati-matian untuk PSI.\n\nDi Lampung pada Juni, ia mengaku berani memastikan PSI lolos ke parlemen pada 2029 jika seluruh jenjang partai bekerja bersama. Bagi kami, itu bukan jaminan, melainkan tugas yang perlu dipastikan berjalan.\n\nPelajaran Pertama: Gagasan di Atas Figur\n\nPeople's Party tidak bertumpu pada satu nama. Ketika para pemimpin Move Forward Party dilarang berpolitik selama sepuluh tahun, yang diwariskan ke partai baru adalah gagasan: anti-korupsi, kesetaraan, dan reformasi militer, termasuk janji menghapus wajib militer yang kembali diusung menjelang Pemilu 2026. Move Forward juga ikut mendorong undang-undang kesetaraan pernikahan, yang berlaku sejak Januari 2025. Gagasan bisa pindah kendaraan; persona seseorang tidak.\n\nPSI punya merek serupa. Menjelang Pemilu 2019, kader PSI mendatangi KPK membawa replika ponsel raksasa untuk menyatakan \"siap disadap\". Survei LPI Juni 2026 mencatat 70,2 responden menilai kedekatan dengan Jokowi menaikkan citra PSI, meski elektabilitas partai di survei yang sama hanya berada di angka 1,9 persen. Tugas kita mengubah citra menjadi suara, dan jalannya adalah gagasan.\n\nPelajaran Kedua: Organisasi Sebelum Musim Kampanye\n\nDalam tiga hari pertama, People's Party menjaring sekitar 50 ribu anggota dan lebih dari 25 juta baht donasi, kebanyak menyumbang 500 baht atau kurang. Setelah kalah di distrik pada Februari 2026, Natthaphong mengakui kerja akar rumput partainya lemah, lalu membentuk \"Relawan Oranye\" di setiap desa untuk menyampaikan masalah warga, melaporkan korupsi lokal, dan menandingi jaringan patronasi lawan.\n\nPSI sudah berada di jalur yang sama. Partai menargetkan struktur hingga tingkat desa dan kelurahan rampung sebelum akhir 2026, dan Mas Kaesang mengingatkan kader bahwa sebelum \"perang\" 2029 ada verifikasi partai politik pada 2027. Pasa kesempatan yang sama di Lampung, Pak Jokowi memuji struktur PSI yang sudah sampai desa, lalu mengingatkan bahawa struktur harus hidup: hadir ketika tetangga berduka, bersukacita, atau sakit. Struktur seperti itu aset yang tak bisa dicabut angin apapun.\n\nPelajaran Ketiga: Setia Pada Prinsip, Apapun Posisinya\n\nPeople's Party memilih bertahan sebagai oposisi. Menjelang Pemilu mereka berjanji tidak membuat aliansi \"abu-abu\" dan menolak dagang sapi politik; setelah kalah, Natthaphong menyatakan partainya tak bisa bergabung dalam pemerintahan pimpinan Bhumjaithai dan akan tetap menjadi oposisi. Harganya juga nyata: berada di luar kabinet, sementara perkara hukum masih membayangi pemimpinnya.\n\nPSI memilih jalan lain, mendukung pemerintahan hasil Pemilu itu adalah hak partai manapun. Saat Wakil Ketua Umum PKB Jazilul Fawaid menduga PSI tak lagi berkoalisi karena tak lagi punya kader di kabinet, Ibu Grace Natalie menjawab bahwa koalisi adalah keputusan partai, bukan orang per orang. Itu sikap kelembagaan yang tepat.\n\nTantangan berikutnya adalah memastikan dukungan kepada pemerintah selalu beriringan dengan kemandirian pada prinsip: anti-korupsi dan anti-intoleransi tidak boleh bergantung pada siapa yang tengah berkuasa.\n\nBelajar Bukan Menjiplak\n\nAnalogi ini punya batas, dan pembaca berhak memahaminya. Pertama, sebabnya berbeda. Move Forward Party dibubarkan karena kampanye mengubah pasal penghinaan monarki; mahkamah menilainya upaya menggulingkan monarki konstitusional, sementara pembelanya menyebutnya hukuman atas gagasan.\n\nSkenario Mahfud untuk PSI hanya berlaku jika keterlibatan PSI dalam gerakan itu terbukti—lagi-lagi ini hanya opini pribadi berbalut motif personal—dan Mahfud, meski mantan Ketua MK, berbicara sebagai komentator di kanal pribadinya.\n\nKedua, People's Party bukan kisah sukses tanpa cela: kursinya turun dari 151 menjadi sekitar 120 dan perkara hukum para pemimpinnya belum selesai. Ketiga, sebagian pengamat membaca mundurnya tiga kader sebagai tanda melemahnya pengaruh Jokowi dan menduga PSI ikut goyah. Itu tafsiran pribadi, bukan fakta.\n\nFakta yang ada: PSI partai legal dan terdaftar, belum ada putusan apapun terhadapnya, dan dalam berbagai survei trennya selalui naik melampaui ambang batas parlemen. Dalam kenyataan, jumlah anggota PSI juga melonjak drastis, disebut mencapai 1,12 juta anggota per desember. Pelajaran dari Tailan tidak bergantung pada salah satu di antaranya.\n\nAngin kekuasan datang dan pergi. Yang tinggal adalah apa yang dibangun di bawahnya: gagasan yang jelas, anggota yang merasa memiliki, relawan di desa, dan keberanian menanggung harga atas sikap.\n\nPSI punya bahan-bahannya: 4,26 juta pemilih, gagasan anti-korupsi dan anti-intoleransi, model Partai Super Terbuka yang menjadikan tiap anggota pemegang saham, dan dukungan Pak Jokowi.\n\nTargetnya jelas, lolos ke Senayan pada 2029, bukan sekadar lolos, tapi jadi juara. Belajar dari Tailan bukan berarti mengharapkan nasib serupa. Artinya bersiap dan bergerak, supaya apapun yang datang, partai ini tetap berdiri, tetap terbuka, dan tetap progresif.\n\n***\n\n*) Oleh : Zahni Hafizh Atsari , Politisi Muda.\n\n*) Tulisan Opini ini sepenuhnya adalah tanggungjawab penulis, tidak menjadi bagian tanggungjawab redaksi timesindonesia.co.id\n\n*) Kopi TIMES atau rubik opini di TIMES Indonesia untuk umum. Panjang naskah maksimal 4.000 karakter atau sekitar 600 kata.\n\n*) Sertakan nama penulis, profesi beserta Foto diri dan nomor telepon yang bisa dihubungi.\n\n*) Naskah dikirim ke https://kopi.times.co.id/\n\n*) Redaksi berhak tidak menayangkan opini yang dikirim."
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Jokowi Jawab Tuduhan Penyadapan, Makar Hingga Pembunuhan",
+   "link": "https://www.cnbcindonesia.com/news/20261204222252-4-791304/jokowi-jawab-tuduhan-penyadapan-makar-hingga-pembunuhan",
+   "pubDate": "Fri, 04 Dec 2026 22:27:31 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/04/presiden-ri-ke-7-joko-widodo-saat-menyampaikan-pesan-terkait-dugaan-penyadapan-dan-makar-telah-menimbulkan-kekhawatiran-dan-be-1796396638600_169.jpeg?w=1200&amp;q=90\"/> Mantan Presiden ke-7 RI Joko Widodo (Jokowi) buka suara terkait sejumlah tuduhan terkait kasus penyadapan, makar, hingga pembunuhan.",
+   "fetched_at": "2026-12-04T17:09:55+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "full",
-   "content_chars": 1625,
-   "content": "Kepolisian Republik Indonesia ( Polri ) mengerahkan sekitar 1.900 personel dalam skema Bawah Kendali Operasi (BKO) untuk memperkuat pengamanan di wilayah Papua guna mengantisipasi gangguan keamanan dan ketertiban masyarakat (kamtibmas). Pemberangkatan telah berlangsung sejak 2 Desember dan diharapkan seluruh personel tiba di lokasi paling lambat besok, Sabtu (5/12).\n\nKepala Divisi Humas Polri, Irjen Pol. Johnny Eddizon Isir, menyampaikan hal tersebut dalam konferensi pers yang dipantau dari Jakarta, Jumat (4/12/2026).\n\n\"Daerah tujuan meliputi Sorong, Manokwari, Nabire, Timika, Jayapura, hingga Wamena,\" ujarnya.\n\nPersonel tersebut akan memperkuat jajaran di empat Polda sekaligus, yaitu Polda Papua, Polda Papua Barat, Polda Papua Tengah , dan Polda Papua Barat Daya. Selain bertugas menjaga keamanan, mereka juga akan mendukung proses pemulihan situasi pascakericuhan yang baru saja terjadi.\n\nBelasungkawa dan Komitmen Perlindungan Warga\n\nIrjen Johnny juga menyampaikan belasungkawa mendalam bagi korban yang meninggal dunia serta warga yang terdampak kerusuhan di Papua.\n\n\"Polri merasakan empati yang mendalam kepada masyarakat yang terdampak, khususnya keluarga korban serta warga yang harus meninggalkan tempat tinggalnya untuk mengungsi,\" katanya.\n\nIa menegaskan keselamatan masyarakat tetap menjadi prioritas utama. Polri bersama TNI dan pemerintah daerah akan terus berupaya memastikan warga terdampak mendapatkan perhatian dan pelayanan yang dibutuhkan.\n\nSebelumnya, sejumlah gelombang personel telah tiba di lokasi penempatan, mencakup 100 personel di Polda Papua Tengah dan 200 personel di Polda Papua Barat."
+   "content_chars": 4297,
+   "content": "Jakarta, CNBC Indonesia - Mantan Presiden ke-7 RI Joko Widodo (Jokowi) buka suara terkait sejumlah tuduhan terkait kasus penyadapan, makar, hingga pembunuhan yang diarahkan kepada dirinya.\n\nMelalui akun Instagramnya @jokowi, pada Jumat (4/12/2026) malam, dia pun memberikan pernyataan lengkap terkait tuduhan tersebut.\n\nJokowi dengan tegas menjawab bahwa dirinya tidak memberikan perintah atau mengarahkan hal-hal tersebut.\n\n\"Saya paham bahwa munculnya dugaan penyadapan dan makar telah menimbulkan kekhawatiran dan berbagai pertanyaan di tengah masyarakat. Publik tentu berhak tahu apa yang sebenarnya terjadi. Saya sendiri baru mengetahui soal dugaan penyadapan dan makar ini setelah informasi berkembang di ruang publik,\" ungkap Jokowi melalui caption pada akun Instagramnya, Jumat (4/12/2026).\n\n\"Kalau ada pihak yang dekat dengan saya dimintai keterangan, saya menghormati proses pemeriksaan yang berjalan. Kita tetap harus menghormati asas praduga tak bersalah. Kesimpulan soal keterlibatan seseorang harus didasarkan pada bukti dan proses hukum. Nama baik seseorang tidak boleh dipertaruhkan karena spekulasi atau asumsi politik,\" jelasnya.\n\n\"Dan untuk menjawab pertanyaan apakah saya yang memberikan perintah atau mengarahkan hal tersebut? Jawaban saya tegas: Tidak,\" tegasnya.\n\nJokowi pun mengunggah video pernyataan lengkapnya terkait hal tersebut. Berikut pernyataan lengkap Jokowi:\n\nSalam sejahtera bagi kita semua. Sebagai bangsa yang besar, kita tentu berharap agar kehidupan berbangsa dan bernegara senantiasa berjalan dengan baik, aman, dan penuh semangat persatuan dan kesatuan.\n\nKita menyadari bahwa saat ini masih banyak tantangan yang harus kita hadapi, seperti dinamika global, perubahan iklim, dan disrupsi teknologi yang membutuhkan perhatian dan kerja keras seluruh elemen bangsa.\n\nOleh karena itu, kita perlu menjaga suasana yang sejuk, mengedepankan kejernihan berpikir, dan melihat setiap persoalan secara objektif berdasarkan fakta-fakta.\n\nSaya memahami bahwa isu-isu yang berkembang belakangan ini dapat memunculkan tanda tanya di tengah masyarakat. Wajar apabila masyarakat ingin mengetahui apa yang sebenarnya terjadi dan mendapatkan kejelasan atas berbagai persoalan tersebut.\n\nTerkait dengan berbagai tuduhan mengenai penyadapan, dugaan makar, maupun pembunuhan, saya ingin menyampaikan dengan tegas bahwa saya tidak sama sekali terkait dalam persoalan-persoalan tersebut. Saya sendiri baru mengetahui adanya dugaan penyadapan dan makar setelah isu ini muncul ke ruang publik. Apabila ada orang-orang terdekat saya dimintai keterangan oleh aparat penegak hukum, itu wajar. Dan saya menghormati proses penegakan hukum yang menjunjung tinggi asas praduga tak bersalah.\n\nKesimpulan mengenai keterlibatan seseorang harus didasarkan pada bukti-bukti dan fakta-fakta hukum melalui proses hukum yang benar. Nama baik seseorang tidak boleh dipertaruhkan hanya karena dugaan atau spekulasi politik, seperti yang kita banyak lihat di media sosial. Dan jika ada pertanyaan apakah saya pernah menyuruh atau memerintahkan hal-hal yang berkaitan dengan penyadapan, makar, dan pembunuhan, saya jawab dengan tegas \"Tidak\".\n\nSaya berharap masyarakat dapat melihat setiap persoalan secara jernih, objektif, dan berdasarkan fakta-fakta, bukan berdasarkan dugaan atau asumsi-asumsi. Masih banyak tantangan yang kita hadapi, baik tantangan dalam negeri dan juga tantangan global yang membutuhkan kerja keras untuk meningkatkan kesejahteraan rakyat, memperkuat ekonomi nasional, meningkatkan kualitas pendidikan, dan mempersiapkan generasi muda agar mampu menghadapi persaingan global.\n\nKarena itu, saya mengajak seluruh elemen bangsa untuk menjaga suasana yang kondusif, saling menghormati dalam mencermati berbagai isu yang dapat mengganggu persatuan nasional. Kita boleh berbeda pandangan. Kita boleh memiliki pilihan politik yang berbeda. Namun, kepentingan bangsa dan negara harus selalu kita tempatkan di atas kepentingan pribadi maupun kelompok.\n\nMari kita terus menjaga kebersamaan, memperkuat persatuan dan kesatuan, serta menempatkan kepentingan bangsa di atas segala perbedaan. Sebab, sebesar apapun tantangan yang kita hadapi, dan seberagam apapun pandangan kita, kita tetap satu bangsa, satu Tanah Air Indonesia. Dan masa depan bangsa ini adalah tanggung jawab kita bersama."
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Sejarah Baru, Pengadilan Jepang Akui Pernikahan Sesama Jenis",
+   "link": "https://www.cnbcindonesia.com/news/20261204173715-4-791264/sejarah-baru-pengadilan-jepang-akui-pernikahan-sesama-jenis",
+   "pubDate": "Fri, 04 Dec 2026 20:50:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/04/japan-lgbtmarriage-1796381267909_169.jpeg?w=1200&amp;q=90\"/> Pengadilan Jepang akui pernikahan sesama jenis luar negeri, menetapkan preseden hukum. Keputusan ini memberikan perlindungan bagi kaum LGBTQ di Jepang.",
+   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "categories": [
+    "hukum-kriminal",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 2808,
+   "content": "Sejarah Baru, Pengadilan Jepang Akui Pernikahan Sesama Jenis\n\nJakarta, CNBC Indonesia - Pengadilan keluarga di Jepang secara resmi mengakui pernikahan sesama jenis yang dilangsungkan di luar negeri. Menurut tim kuasa hukum pasangan terkait, keputusan bersejarah ini berpotensi menjadi putusan pertama dari jenisnya sekaligus menetapkan preseden hukum bagi pernikahan serupa di masa depan.\n\nMengutip Reuters, Jumat (4/12/2026), putusan tersebut dijatuhkan setelah pemerintah kota Amagasaki di Prefektur Hyogo menolak pemberitahuan pernikahan yang diajukan pada tahun 2023 oleh warga negara Jepang, Rei Watanabe-Prosper, bersama pasangannya yang berkewarganegaraan Prancis, Coralie Watanabe-Prosper, yang sebelumnya telah menikah di Prancis pada tahun 2018.\n\nSebagai informasi, Jepang merupakan satu-satunya negara anggota Kelompok Tujuh (G7) yang belum mengakui pernikahan sesama jenis secara hukum.\n\nKonstitusi Jepang merujuk pernikahan sebagai ikatan antara \"kedua jenis kelamin\" dan menyebutkan \"hak yang sama antara suami dan istri\", sehingga legalisasi pernikahan sesama jenis memerlukan perubahan terhadap undang-undang yang berlaku saat ini.\n\nDemi mendapatkan pengakuan hukum sebagai sebuah keluarga di Jepang yang merupakan negara asal Rei, pasangan tersebut akhirnya menempuh jalur hukum pada tahun 2023.\n\nBerdasarkan salinan putusan tertulis yang dilihat Reuters, Pengadilan Keluarga Kobe cabang Amagasaki pada Selasa (1/12/2026) memutuskan bahwa pernikahan mereka sah secara hukum di bawah peraturan Jepang, serta mewajibkan wali kota Amagasaki untuk menerima pemberitahuan pernikahan mereka.\n\nSalah satu anggota tim hukum pasangan tersebut, Takeru Ito, menyampaikan kepada Reuters bahwa putusan ini diyakini sebagai yang pertama di Jepang yang mengakui pernikahan sesama jenis di luar negeri sebagai sah di bawah undang-undang pendaftaran keluarga negara tersebut.\n\n\"Putusan ini merupakan keputusan terobosan yang menawarkan perlindungan hukum bagi kaum LGBTQ yang selama ini menghadapi isolasi dan marginalisasi,\" kata Ito.\n\nIto menjelaskan bahwa keputusan tersebut didasarkan pada pengakuan hakim bahwa pernikahan pasangan itu telah memenuhi seluruh persyaratan hukum di bawah undang-undang Prancis. Selain itu, pernikahan tersebut juga dinilai tidak melanggar persyaratan pernikahan berdasarkan Kitab Undang-Undang Hukum Perdata Jepang.\n\nKendati demikian, pertarungan hukum kasus ini belum sepenuhnya berakhir karena putusan tersebut masih terbuka untuk upaya banding segera dari pihak pemerintah kota. Anggota tim kuasa hukum pasangan lainnya, Shuichi Yoshida, menyatakan bahwa pihaknya tengah bersiap menghadapi langkah perlawanan hukum lanjutan.\n\n\"Putusan ini masih dapat langsung diajukan banding dan kami tengah bersiap menghadapi tantangan hukum dari pihak pemerintah kota,\" ujar Yoshida."
+  },
+  {
+   "source": "fajar",
+   "getter": "auto",
+   "title": "Polisi Jelaskan 5 Tersangka Perundungan SMPN 23 Tidak Ditahan",
+   "link": "https://fajar.co.id/2026/12/04/polisi-jelaskan-5-tersangka-perundungan-smpn-23-tidak-ditahan/",
+   "pubDate": "Fri, 04 Dec 2026 13:10:27 +0000",
+   "description": "FAJAR.CO.ID, MAKASSAR &#8212; Kapolrestabes Makassar, Kombes Pol Arya Perdana, memberikan perkembangan terkait perkara dugaan perundungan...",
+   "fetched_at": "2026-12-04T17:09:32+07:00",
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "partial",
+   "content_chars": 140,
+   "content": "FAJAR.CO.ID, MAKASSAR &#8212; Kapolrestabes Makassar, Kombes Pol Arya Perdana, memberikan perkembangan terkait perkara dugaan perundungan..."
   },
   {
    "source": "wartaekonomi",
    "getter": "auto",
-   "title": "Unggah Narasi Pembakaran Asrama dan 18 Mahasiswa Tewas, Dua Orang Kini Jadi Tersangka",
-   "link": "https://wartaekonomi.co.id/read652514/unggah-narasi-pembakaran-asrama-dan-18-mahasiswa-tewas-dua-orang-kini-jadi-tersangka",
-   "pubDate": "Fri, 04 Dec 2026 14:36:00 +0700",
-   "description": "Bareskrim menangkap dua tersangka penyebar hoaks kericuhan Kendari, termasuk klaim 18 mahasiswa Papua meninggal dunia.",
-   "fetched_at": "2026-12-04T08:17:37+07:00",
+   "title": "Terus Dipojokkan, Jokowi: Berkaitan Makar dan Pembunuhan, Saya Jawab...",
+   "link": "https://wartaekonomi.co.id/read652646/terus-dipojokkan-jokowi-berkaitan-makar-dan-pembunuhan-saya-jawab",
+   "pubDate": "Fri, 04 Dec 2026 23:09:00 +0700",
+   "description": "Menurut Jokowi, tantangan tersebut membutuhkan perhatian seluruh elemen bangsa, terutama dalam upaya meningkatkan kesejahteraan masyarakat,",
+   "fetched_at": "2026-12-04T17:09:30+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
-   "content_chars": 118,
-   "content": "Bareskrim menangkap dua tersangka penyebar hoaks kericuhan Kendari, termasuk klaim 18 mahasiswa Papua meninggal dunia."
+   "content_chars": 139,
+   "content": "Menurut Jokowi, tantangan tersebut membutuhkan perhatian seluruh elemen bangsa, terutama dalam upaya meningkatkan kesejahteraan masyarakat,"
   },
   {
    "source": "beritajatim",
    "getter": "auto",
-   "title": "Kurang dari 24 Jam, Polres Magetan Tangkap Tersangka Pembunuhan di Lembeyan",
-   "link": "https://beritajatim.com/kurang-dari-24-jam-polres-magetan-tangkap-tersangka-pembunuhan-di-lembeyan",
-   "pubDate": "Fri, 04 Dec 2026 08:05:00 +0000",
-   "description": "<a href=\"https://beritajatim.com/kurang-dari-24-jam-polres-magetan-tangkap-tersangka-pembunuhan-di-lembeyan\" title=\"Kurang dari 24 Jam, Polres Magetan Tangkap Tersangka Pembunuhan di Lembeyan\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261204034.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async",
-   "fetched_at": "2026-12-04T08:17:36+07:00",
+   "title": "Polres Mojokerto Kota Luncurkan Aplikasi Anti-Bullying, Bisa Lapor Lewat Barcode",
+   "link": "https://beritajatim.com/polres-mojokerto-kota-luncurkan-aplikasi-anti-bullying-bisa-lapor-lewat-barcode",
+   "pubDate": "Fri, 04 Dec 2026 14:19:08 +0000",
+   "description": "<a href=\"https://beritajatim.com/polres-mojokerto-kota-luncurkan-aplikasi-anti-bullying-bisa-lapor-lewat-barcode\" title=\"Polres Mojokerto Kota Luncurkan Aplikasi Anti-Bullying, Bisa Lapor Lewat Barcode\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261204058.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decod",
+   "fetched_at": "2026-12-04T17:09:28+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
    "content_chars": 500,
-   "content": "<a href=\"https://beritajatim.com/kurang-dari-24-jam-polres-magetan-tangkap-tersangka-pembunuhan-di-lembeyan\" title=\"Kurang dari 24 Jam, Polres Magetan Tangkap Tersangka Pembunuhan di Lembeyan\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261204034.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async"
+   "content": "<a href=\"https://beritajatim.com/polres-mojokerto-kota-luncurkan-aplikasi-anti-bullying-bisa-lapor-lewat-barcode\" title=\"Polres Mojokerto Kota Luncurkan Aplikasi Anti-Bullying, Bisa Lapor Lewat Barcode\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261204058.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decod"
   },
   {
-   "source": "beritajatim",
+   "source": "jpnn",
    "getter": "auto",
-   "title": "Polres Ngawi Ungkap Kasus Perampasan Kalung Emas Lansia 30 Gram, Pelaku Diduga Sudah Incar Korban",
-   "link": "https://beritajatim.com/polres-ngawi-ungkap-kasus-perampasan-kalung-emas-lansia-30-gram-pelaku-diduga-sudah-incar-korban",
-   "pubDate": "Fri, 04 Dec 2026 07:25:51 +0000",
-   "description": "<a href=\"https://beritajatim.com/polres-ngawi-ungkap-kasus-perampasan-kalung-emas-lansia-30-gram-pelaku-diduga-sudah-incar-korban\" title=\"Polres Ngawi Ungkap Kasus Perampasan Kalung Emas Lansia 30 Gram, Pelaku Diduga Sudah Incar Korban\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261204025.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-widt",
-   "fetched_at": "2026-12-04T08:17:36+07:00",
+   "title": "Satu DPO Pengeroyok Maut Remaja Cicendo Ditangkap, Perannya Keterlaluan",
+   "link": "https://www.jpnn.com/news/satu-dpo-pengeroyok-maut-remaja-cicendo-ditangkap-perannya-keterlaluan",
+   "pubDate": "Fri, 04 Dec 2026 22:57:00 +0700",
+   "description": "<img src=\"https://cloud.jpnn.com/photo/arsip/watermark/2026/12/04/kapolrestabes-bandung-kombes-imran-amir-saat-ditemui-di-mapo-swvm.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, JAKARTA - Sebanyak delapan tersangka pengeroyokan maut yang menewaskan RDP (17 tahun) di Kecamatan Cicendo, Kota Bandung, akhirnya lengkap ditangkap.",
+   "fetched_at": "2026-12-04T17:09:24+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
-   "content_chars": 500,
-   "content": "<a href=\"https://beritajatim.com/polres-ngawi-ungkap-kasus-perampasan-kalung-emas-lansia-30-gram-pelaku-diduga-sudah-incar-korban\" title=\"Polres Ngawi Ungkap Kasus Perampasan Kalung Emas Lansia 30 Gram, Pelaku Diduga Sudah Incar Korban\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261204025.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-widt"
-  },
-  {
-   "source": "harianjogja",
-   "getter": "auto",
-   "title": "Pencurian Kabel di Wisata Wonosari, Empat Anak Ditangkap Polisi",
-   "link": "https://jogjapolitan.harianjogja.com/r-1281344/pencurian-kabel-di-wisata-wonosari-empat-anak-ditangkap-polisi",
-   "pubDate": "Fri, 04 Dec 2026 14:37:27 +0700",
-   "description": "Empat anak diduga mencuri kabel di wisata Wunung Giri Sela Kandha dan Ngingrong, Wonosari. Kerugian ditaksir mencapai Rp15 juta.",
-   "fetched_at": "2026-12-04T08:17:23+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "partial",
-   "content_chars": 128,
-   "content": "Empat anak diduga mencuri kabel di wisata Wunung Giri Sela Kandha dan Ngingrong, Wonosari. Kerugian ditaksir mencapai Rp15 juta."
-  },
-  {
-   "source": "harianjogja",
-   "getter": "auto",
-   "title": "Sebar Hoaks 18 Mahasiswa Papua Tewas di Kendari, 2 Orang Ditangkap",
-   "link": "https://news.harianjogja.com/r-1281365/sebar-hoaks-18-mahasiswa-papua-tewas-di-kendari-2-orang-ditangkap",
-   "pubDate": "Fri, 04 Dec 2026 14:07:52 +0700",
-   "description": "Polri menangkap dua pemilik akun media sosial yang menyebarkan hoaks 18 mahasiswa Papua meninggal dunia akibat kericuhan di Kendari.",
-   "fetched_at": "2026-12-04T08:17:23+07:00",
-   "categories": [
-    "hukum-kriminal"
-   ],
-   "content_status": "partial",
-   "content_chars": 132,
-   "content": "Polri menangkap dua pemilik akun media sosial yang menyebarkan hoaks 18 mahasiswa Papua meninggal dunia akibat kericuhan di Kendari."
+   "content_chars": 362,
+   "content": "<img src=\"https://cloud.jpnn.com/photo/arsip/watermark/2026/12/04/kapolrestabes-bandung-kombes-imran-amir-saat-ditemui-di-mapo-swvm.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, JAKARTA - Sebanyak delapan tersangka pengeroyokan maut yang menewaskan RDP (17 tahun) di Kecamatan Cicendo, Kota Bandung, akhirnya lengkap ditangkap."
   },
   {
    "source": "sindonews",
    "getter": "auto",
-   "title": "Polri Ungkap 2 Penyebar Hoaks 18 Mahasiswa Papua Tewas di Kendari dari Bekasi dan Pondok Labu",
-   "link": "https://nasional.sindonews.com/read/1779603/13/polri-ungkap-2-penyebar-hoaks-18-mahasiswa-papua-tewas-di-kendari-dari-bekasi-dan-pondok-labu-1796368359",
-   "pubDate": "Fri, 04 Dec 2026 14:50:50 +0700",
-   "description": "Direktorat Tindak Pidana Siber Bareskrim Polri menangkap dua pelaku yang diduga sebarkan hoaks 18 mahasiswa Papua tewas di Kendari, Sulawesi Tenggara (Sultra).",
-   "fetched_at": "2026-12-04T08:17:21+07:00",
+   "title": "Aris Marsudiyanto: Ajakan Demo hingga Hujatan di Medsos Hilang Setelah Listyo Sigit Ditangkap",
+   "link": "https://nasional.sindonews.com/read/1779805/13/aris-marsudiyanto-ajakan-demo-hingga-hujatan-di-medsos-hilang-setelah-listyo-sigit-ditangkap-1796397140",
+   "pubDate": "Fri, 04 Dec 2026 23:00:51 +0700",
+   "description": "Kepala Bappisus Aris Marsudiyanto menyatakan usai eks Kapolri Listyo Sigit Prabowo dkk ditangkap tak ada lagi ajakan demonstrasi hingga saling hujat di medsos.",
+   "fetched_at": "2026-12-04T17:09:21+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
    "content_chars": 159,
-   "content": "Direktorat Tindak Pidana Siber Bareskrim Polri menangkap dua pelaku yang diduga sebarkan hoaks 18 mahasiswa Papua tewas di Kendari, Sulawesi Tenggara (Sultra)."
+   "content": "Kepala Bappisus Aris Marsudiyanto menyatakan usai eks Kapolri Listyo Sigit Prabowo dkk ditangkap tak ada lagi ajakan demonstrasi hingga saling hujat di medsos."
   },
   {
-   "source": "katadata",
+   "source": "inews",
    "getter": "auto",
-   "title": "Bareskrim Sita 58 Ponsel dan 3 Laptop dari Tim yang Diduga Terlibat Makar",
-   "link": "https://katadata.co.id/berita/nasional/6b12646839585/bareskrim-sita-58-ponsel-dan-3-laptop-dari-tim-yang-diduga-terlibat-makar",
-   "pubDate": "Fri, 04 Dec 2026 13:57:00 +0700",
-   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/24/2026_11_24-13_55_00_9ba3c5a8-e7db-11f1-a46b-0242ac120005_620x413_thumb.jpg\" alt=\"Sidang etik terhadap TK terkait kasus dugaan makar\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Bareskrim Polri menyita 58 ponsel dan tiga laptop milik tim pengintai guna melengkapi penyidikan kasus dugaan makar jaringan tersangka.</p>",
-   "fetched_at": "2026-12-04T08:17:20+07:00",
+   "title": "Terdakwa Korupsi Minyak Mentah Bantah Tudingan Jaksa: Saya Didakwa tapi Tak Tahu Kesalahannya",
+   "link": "https://www.inews.id/news/nasional/terdakwa-korupsi-minyak-mentah-bantah-tudingan-jaksa-saya-didakwa-tapi-tak-tahu-kesalahannya",
+   "pubDate": "Fri, 04 Dec 2026 23:00:00 +0700",
+   "description": "Terdakwa perkara dugaan korupsi tata kelola minyak mentah, Irawan Prakoso mempertanyakan dasar Jaksa Penuntut Umum (JPU) mendakwanya terlibat dalam perkara itu",
+   "fetched_at": "2026-12-04T17:09:21+07:00",
+   "categories": [
+    "hukum-kriminal",
+    "korupsi"
+   ],
+   "content_status": "partial",
+   "content_chars": 159,
+   "content": "Terdakwa perkara dugaan korupsi tata kelola minyak mentah, Irawan Prakoso mempertanyakan dasar Jaksa Penuntut Umum (JPU) mendakwanya terlibat dalam perkara itu"
+  },
+  {
+   "source": "inews",
+   "getter": "auto",
+   "title": "Razia Tempat Hiburan Malam di Jambi, Pemandu Lagu Positif Narkoba",
+   "link": "https://www.inews.id/regional/regional/razia-tempat-hiburan-malam-di-jambi-pemandu-lagu-positif-narkoba",
+   "pubDate": "Fri, 04 Dec 2026 22:04:00 +0700",
+   "description": "Razia tempat hiburan malam di Jambi menjelang Natal dan Tahun Baru 2027 menjaring seorang pemandu lagu yang positif menggunakan narkoba.",
+   "fetched_at": "2026-12-04T17:09:21+07:00",
    "categories": [
     "hukum-kriminal"
    ],
    "content_status": "partial",
-   "content_chars": 397,
-   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/24/2026_11_24-13_55_00_9ba3c5a8-e7db-11f1-a46b-0242ac120005_620x413_thumb.jpg\" alt=\"Sidang etik terhadap TK terkait kasus dugaan makar\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Bareskrim Polri menyita 58 ponsel dan tiga laptop milik tim pengintai guna melengkapi penyidikan kasus dugaan makar jaringan tersangka.</p>"
+   "content_chars": 136,
+   "content": "Razia tempat hiburan malam di Jambi menjelang Natal dan Tahun Baru 2027 menjaring seorang pemandu lagu yang positif menggunakan narkoba."
   }
  ]
 }
