@@ -1,24 +1,19 @@
 {
- "updated_at": "2026-12-05T09:20:09+07:00",
- "mode": "argos",
+ "updated_at": "2026-12-05T18:28:39+07:00",
+ "mode": "google",
  "translated": [
-  "2cbc353e46ae2e7f",
-  "38fe8aa76447ef2f",
-  "a0ccf2991faf3d1d",
-  "c38b5ed9cdd81060",
-  "0fa35d3e1f7ae6ae",
-  "78b4f681ffb38d11",
-  "e0e232e557c48ed1",
-  "320a63f28a1abbcc",
-  "5dcce17646f5f76a"
+  "94fc8fec1ee56aed",
+  "8945bb685195bc17",
+  "3c33ae4fe7d52b76",
+  "25563afd8fdc6e6c",
+  "843c6ee6e58cb414",
+  "159c96805e4caa90",
+  "9735ed9d533dbefb",
+  "919daff4b69c2f2a",
+  "308763cec790119d",
+  "9cc344fd6b93bb3b"
  ],
- "failed": [
-  {
-   "hash": "8945bb685195bc17",
-   "link": "https://www.geeky-gadgets.com/apple-2027-hardware-roadmap-20-devices-iphone-20-smart-glasses/",
-   "reason": "semua mesin gagal: hasil terjemahan mencurigakan (370 vs 1557)"
-  }
- ],
+ "failed": [],
  "held_partial": 3229,
- "candidates": 49
+ "candidates": 47
 }
