@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-05T02:36:09+07:00",
+ "updated_at": "2026-12-05T09:20:10+07:00",
  "category": "pemerintahan",
- "count": 68,
+ "count": 69,
  "articles": [
   {
    "source": "undip",
@@ -10,7 +10,7 @@
    "link": "https://undip.ac.id/post/63320/alumni-undip-memimpin-kampus-bergengsi-dari-binus-hingga-cenderawasih.html",
    "pubDate": "Fri, 04 Dec 2026 02:47:00 +0000",
    "description": "<p>UNDIP, Semarang (4/12) &#8211; Alumni Universitas Diponegoro (UNDIP) menorehkan jejak kepemimpinan di berbagai perguruan tinggi terkemuka di Indonesia, dari BINUS University di Jakarta, Universitas Sebelas Maret di Solo, hingga Universitas Tanjungpura [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63320/alumni-undip-memimpin-kampus-bergengsi-dari-binus-hingga-cenderawasih.html\">Alumni UNDIP Memimpin Kampus Bergengsi: dari BINUS hingga Cenderawasih</a> appeared first on <a href=\"h",
-   "fetched_at": "2026-12-04T17:10:18+07:00",
+   "fetched_at": "2026-12-04T23:56:49+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -25,7 +25,7 @@
    "link": "https://undip.ac.id/post/63324/undip-melejit-raih-juara-i-nasional-umkm-awards-2026.html",
    "pubDate": "Thu, 03 Dec 2026 12:07:10 +0000",
    "description": "<p>UNDIP, Jakarta (3/12) – Keberhasilan Universitas Diponegoro (UNDIP) dalam membangun ekosistem inovasi dan kewirausahaan kembali mendapat pengakuan nasional. UNDIP meraih penghargaan dalam ajang UMKM Awards 2026 yang diselenggarakan oleh Kementerian [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63324/undip-melejit-raih-juara-i-nasional-umkm-awards-2026.html\">UNDIP Melejit, Raih Juara I Nasional UMKM Awards 2026: Bangun Ekosistem Inovasi dan Kewirausahaan hingga Pasar Global</a> a",
-   "fetched_at": "2026-12-04T17:10:18+07:00",
+   "fetched_at": "2026-12-04T23:56:49+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -40,7 +40,7 @@
    "link": "https://undip.ac.id/post/63342/choco-senggi-tep-undip-didukung-kementerian-transmigrasi-keerom.html",
    "pubDate": "Wed, 02 Dec 2026 07:15:45 +0000",
    "description": "<p>UNDIP, Jayapura (2/12) &#8211; Upaya Tim Ekspedisi Patriot Universitas Diponegoro (TEP UNDIP) Tim 11 dalam mengembangkan potensi kakao di Kawasan Transmigrasi Senggi, Kabupaten Keerom, Papua, mendapat apresiasi dari Direktur Pengembangan [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63342/choco-senggi-tep-undip-didukung-kementerian-transmigrasi-keerom.html\">Choco Senggi Karya TEP UNDIP Dapat Dukungan Kementerian Transmigrasi untuk Perluasan Pasar</a> appeared first on <a href=\"h",
-   "fetched_at": "2026-12-04T17:10:18+07:00",
+   "fetched_at": "2026-12-04T23:56:49+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -51,11 +51,26 @@
   {
    "source": "pesisirselatankab",
    "getter": "auto",
+   "title": "Darmansyah Sampaikan Duka Mendalam atas Tragedi Wamena, DPRD Pessel Dukung Upaya Pemulangan Keluarga Korban",
+   "link": "https://pesisirselatankab.go.id/berita/darmansyah-sampaikan-duka-mendalam-atas-tragedi-wamena-dprd-pessel-dukung-upaya-pemulangan-keluarga",
+   "pubDate": "Fri, 04 Dec 2026 14:59:34 +0700",
+   "description": "Tragedi kerusuhan di Wamena, Papua Pegunungan, yang merenggut tiga nyawa dalam satu keluarga asal Nagari Gurun Panjang Utara, Kecamatan Bayang, Kabupaten Pesisir Selatan (Pessel), menyisakan duka mendalam. Peristiwa memilukan tersebut tidak hanya menjadi pukulan berat bagi keluarga korban, tetapi…",
+   "fetched_at": "2026-12-04T23:56:47+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 298,
+   "content": "Tragedi kerusuhan di Wamena, Papua Pegunungan, yang merenggut tiga nyawa dalam satu keluarga asal Nagari Gurun Panjang Utara, Kecamatan Bayang, Kabupaten Pesisir Selatan (Pessel), menyisakan duka mendalam. Peristiwa memilukan tersebut tidak hanya menjadi pukulan berat bagi keluarga korban, tetapi…"
+  },
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
    "title": "Doakan Korban Tragedi Wamena Papua, Bupati Hendrajoni dan Jemaah Masjid Akbar Painan Gelar Salat Gaib",
    "link": "https://pesisirselatankab.go.id/berita/doakan-korban-tragedi-wamena-papua-bupati-hendrajoni-dan-jemaah-masjid-akbar-painan-gelar-salat-gaib",
    "pubDate": "Fri, 04 Dec 2026 13:39:40 +0700",
    "description": "Suasana khusyuk menyelimuti Masjid Akbar Baiturrahman Painan, Jumat (4/12). Bupati Pesisir Selatan Hendrajoni bersama ratusan jemaah melaksanakan salat gaib untuk mendoakan para korban tragedi kemanusiaan yang terjadi di Wamena, Papua, yang turut merenggut nyawa warga asal Kabupaten Pesisir…",
-   "fetched_at": "2026-12-04T17:10:15+07:00",
+   "fetched_at": "2026-12-04T23:56:47+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -70,7 +85,7 @@
    "link": "https://pesisirselatankab.go.id/berita/wasit-dimas-dilempar-ke-laut-tim-opd-terindikasi-curang-bupati-m-syukur-menangkan-awak-media",
    "pubDate": "Fri, 04 Dec 2026 08:50:35 +0700",
    "description": "Suasana penuh tensi namun sarat gelak tawa mewarnai kegiatan family gathering yang digelar Pemerintah Kabupaten (Pemkab) Merangin bersama insan pers di kawasan wisata Pantai Carocok, Painan, Kabupaten Pesisir Selatan, Sumatera Barat, Kamis (3/12). Keakraban dan sportivitas antara jajaran kepala…",
-   "fetched_at": "2026-12-04T17:10:15+07:00",
+   "fetched_at": "2026-12-04T23:56:47+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -79,29 +94,13 @@
    "content": "Suasana penuh tensi namun sarat gelak tawa mewarnai kegiatan family gathering yang digelar Pemerintah Kabupaten (Pemkab) Merangin bersama insan pers di kawasan wisata Pantai Carocok, Painan, Kabupaten Pesisir Selatan, Sumatera Barat, Kamis (3/12). Keakraban dan sportivitas antara jajaran kepala…"
   },
   {
-   "source": "pesisirselatankab",
-   "getter": "auto",
-   "title": "Kementerian Ekraf RI dan Pemkab Pessel Gelar Aktivasi Ruang Kreatif Merah Putih Tahap III dan Salurkan Bantuan bagi 20 Pelaku Ekraf",
-   "link": "https://pesisirselatankab.go.id/berita/kementerian-ekraf-ri-dan-pemkab-pessel-gelar-aktivasi-ruang-kreatif-merah-putih-tahap-iii-dan-salurk",
-   "pubDate": "Thu, 03 Dec 2026 17:43:11 +0700",
-   "description": "Bencana alam kerap meninggalkan jejak luka yang tidak hanya merusak ruang fisik, tetapi juga mengguncang semangat pelaku usaha kreatif untuk kembali berkarya. Namun, ketika kehadiran negara berpadu dengan daya cipta seni, budaya lokal, dan solidaritas komunitas, pemulihan pascabencana tumbuh…",
-   "fetched_at": "2026-12-04T17:10:15+07:00",
-   "categories": [
-    "hukum-kriminal",
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 293,
-   "content": "Bencana alam kerap meninggalkan jejak luka yang tidak hanya merusak ruang fisik, tetapi juga mengguncang semangat pelaku usaha kreatif untuk kembali berkarya. Namun, ketika kehadiran negara berpadu dengan daya cipta seni, budaya lokal, dan solidaritas komunitas, pemulihan pascabencana tumbuh…"
-  },
-  {
    "source": "bawaslu",
    "getter": "auto",
    "title": "Bagja: Pengawas Pemilu Harus Menjadi Terang bagi Demokrasi",
    "link": "https://bawaslu.go.id/id/berita/bagja-pengawas-pemilu-harus-menjadi-terang-bagi-demokrasi",
    "pubDate": "Tue, 01 Dec 2026 15:18:54 +0000",
    "description": "<span>Bagja: Pengawas Pemilu Harus Menjadi Terang bagi Demokrasi</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2020.41.50.jpeg?itok=v1g1FH5b\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bintang Ayudia</span></span>\n\n<span><time datetime=\"2026-12-01T22:18:54+07:00\" ti",
-   "fetched_at": "2026-12-04T17:10:13+07:00",
+   "fetched_at": "2026-12-04T23:56:44+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -117,7 +116,7 @@
    "link": "https://bawaslu.go.id/id/berita/belum-ada-aturan-ai-bawaslu-jadikan-ekosistem-digital-jadi-dimensi-baru-ikp",
    "pubDate": "Tue, 01 Dec 2026 15:03:15 +0000",
    "description": "<span>Belum Ada Aturan AI, Bawaslu Jadikan Ekosistem Digital Jadi Dimensi Baru IKP</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2014.48.32%281%29.jpeg?itok=cOOvQ5TH\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datetime=\"2026-",
-   "fetched_at": "2026-12-04T17:10:13+07:00",
+   "fetched_at": "2026-12-04T23:56:44+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -132,7 +131,7 @@
    "link": "https://bawaslu.go.id/id/berita/bagja-minta-anggota-paw-bawaslu-maluku-tenggara-terlantik-manfaatkan-pengalaman-untuk",
    "pubDate": "Tue, 01 Dec 2026 14:52:45 +0000",
    "description": "<span>Bagja Minta Anggota PAW Bawaslu Maluku Tenggara Terlantik Manfaatkan Pengalaman untuk Perkuat Pengawasan Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2020.23.51.jpeg?itok=bQffq3oY\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n",
-   "fetched_at": "2026-12-04T17:10:13+07:00",
+   "fetched_at": "2026-12-04T23:56:44+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -147,7 +146,7 @@
    "link": "https://bawaslu.go.id/id/berita/lolly-sistem-informasi-ikp-dapat-dipantau-secara-daring",
    "pubDate": "Tue, 01 Dec 2026 06:05:38 +0000",
    "description": "<span>Lolly: Sistem Informasi IKP Dapat Dipantau Secara Daring</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/709407.jpg?itok=UQSk839F\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Reyn Gloria</span></span>\n\n<span><time datetime=\"2026-12-01T13:05:38+07:00\" title=\"Selasa, Desember 1, 2026 - 13:05\">Sel, 1",
-   "fetched_at": "2026-12-04T17:10:13+07:00",
+   "fetched_at": "2026-12-04T23:56:44+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -162,7 +161,7 @@
    "link": "https://bawaslu.go.id/id/berita/diskusi-dengan-mahasiswa-ui-bagja-soroti-sejumlah-tantangan-penegakan-hukum-pemilu",
    "pubDate": "Mon, 30 Nov 2026 15:46:37 +0000",
    "description": "<span>Diskusi dengan Mahasiswa UI, Bagja Soroti Sejumlah Tantangan Penegakan Hukum Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/708791.jpg?itok=vmQXvTMC\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Hendi Purnawan</span></span>\n\n<span><time datetime=\"2026-11-30T22:46:37+07:00\" title=\"Senin, Nov",
-   "fetched_at": "2026-12-04T17:10:13+07:00",
+   "fetched_at": "2026-12-04T23:56:44+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -178,7 +177,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-perkuat-deteksi-dini-kerawanan-pemilu-2029",
    "pubDate": "Thu, 26 Nov 2026 09:11:05 +0000",
    "description": "<span>Bawaslu Perkuat Deteksi Dini Kerawanan Pemilu 2029</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2015.47.28.jpeg?itok=LZSI2hrd\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Nofiar</span></span>\n\n<span><time datetime=\"2026-11-26T16:11:05+07:00\" title=\"Kamis, Nove",
-   "fetched_at": "2026-12-04T17:10:13+07:00",
+   "fetched_at": "2026-12-04T23:56:44+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -194,7 +193,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-tegaskan-tak-dapat-akses-dan-pengawasan-silon-dibatasi-kpu",
    "pubDate": "Mon, 23 Nov 2026 11:58:34 +0000",
    "description": "<span>Bawaslu Tegaskan Tak Dapat Akses dan Pengawasan Silon Dibatasi KPU</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2017.55.41.jpeg?itok=Dmm_68w8\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datetime=\"2026-11-23T18:58:34+07",
-   "fetched_at": "2026-12-04T17:10:13+07:00",
+   "fetched_at": "2026-12-04T23:56:44+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -209,7 +208,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-bantah-lalai-substansi-pasal-18-ayat-3-pkpu-192023-tak-dibahas",
    "pubDate": "Mon, 23 Nov 2026 11:39:49 +0000",
    "description": "<span>Bawaslu Bantah Lalai, Substansi Pasal 18 Ayat (3) PKPU 19/2023 Tak Dibahas</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2017.55.39.jpeg?itok=kWFNJQZ7\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datetime=\"2026-11-23T18:",
-   "fetched_at": "2026-12-04T17:10:13+07:00",
+   "fetched_at": "2026-12-04T23:56:44+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -224,7 +223,7 @@
    "link": "https://www.kemhan.go.id/2026/12/04/kemhan-gelar-dicc-perdana-indonesia-prancis-perkuat-kemitraan-strategis-industri-pertahanan.html",
    "pubDate": "Fri, 04 Dec 2026 01:51:31 +0000",
    "description": "Jakarta – Kementerian Pertahanan Republik Indonesia (Kemhan RI) melalui Direktorat Jenderal Potensi Pertahanan menyelenggarakan pertemuan perdana Defence Industry Cooperation Committee...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -239,7 +238,7 @@
    "link": "https://www.kemhan.go.id/2026/12/03/irjen-kemhan-hadiri-new-asia-forum-2026-di-bali.html",
    "pubDate": "Thu, 03 Dec 2026 15:08:24 +0000",
    "description": "Bali &#8211; lnspektur Jenderal Kementerian Pertahanan (Irjen Kemhan) Letjen TNI Rui F.G.P. Duarte, hadir mewakili Menteri Pertahanan dalam forum internasional...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -254,7 +253,7 @@
    "link": "https://www.kemhan.go.id/2026/12/03/kemhan-ri-jerman-perkuat-kerja-sama-pertahanan-melalui-lecture-and-discussion-strategic-perspectives-and-defence-cooperation.html",
    "pubDate": "Thu, 03 Dec 2026 14:38:30 +0000",
    "description": "Jakarta – Usai melaksanakan courtesy call, Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -269,7 +268,7 @@
    "link": "https://www.kemhan.go.id/2026/12/03/wamenhan-marsekal-tni-yusuf-terima-kunjungan-wakil-menhan-jerman-perkuat-kerja-sama-pertahanan-bilateral.html",
    "pubDate": "Thu, 03 Dec 2026 14:29:48 +0000",
    "description": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal TNI Yusuf Jauhari, mewakili...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -284,7 +283,7 @@
    "link": "https://www.kemhan.go.id/2026/12/03/wamenhan-ri-terima-sekretaris-kemhan-sri-lanka-bahas-pengembangan-kerja-sama-pertahanan.html",
    "pubDate": "Thu, 03 Dec 2026 13:23:31 +0000",
    "description": "Jakarta – Wakil Menteri Pertahanan RI Jenderal TNI Richard T.H. Tampubolon menerima kunjungan kehormatan Sekretaris Kementerian Pertahanan (Kemhan) Sri Lanka,...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -299,7 +298,7 @@
    "link": "https://www.kemhan.go.id/2026/12/03/sinergi-pusat-dan-daerah-di-wamena-menhan-bersama-panglima-tni-kapolri-ka-bin-dan-kasad-rangkul-tokoh-adat-perkuat-persaudaraan-dan-percepat-pemulihan.html",
    "pubDate": "Thu, 03 Dec 2026 11:42:25 +0000",
    "description": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala Badan Intelijen Negara (Ka BIN),...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -314,7 +313,7 @@
    "link": "https://www.kemhan.go.id/2026/12/03/pemerintah-bergerak-cepat-tangani-situasi-wamena-menhan-sjafrie-pimpin-peninjauan-bersama.html",
    "pubDate": "Thu, 03 Dec 2026 04:45:16 +0000",
    "description": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala BIN, Kepala Staf Angkatan Darat...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -329,7 +328,7 @@
    "link": "https://www.kemhan.go.id/2026/12/01/tinjau-yonif-tp-535-nararya-kirana-di-lumajang-menhan-sjafrie-jadikan-satuan-model-percontohan-penanggulangan-bencana.html",
    "pubDate": "Tue, 01 Dec 2026 09:56:07 +0000",
    "description": "Lumajang, Jawa Timur – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin mengunjungi Marshalling Area Batalyon Infanteri Teritorial Pembangunan (Yonif...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -345,7 +344,7 @@
    "link": "https://www.kemhan.go.id/2026/12/01/kementerian-pertahanan-sampaikan-duka-cita-mendalam-atas-meninggalnya-peserta-diklat-sppi-kdkmp-di-sidoarjo.html",
    "pubDate": "Tue, 01 Dec 2026 02:21:04 +0000",
    "description": "SIARAN PERS NOMOR: SP/18/XII/2026/ROINFOHAN Sidoarjo, Jawa Timur – Kementerian Pertahanan Republik Indonesia (Kemhan RI)menyampaikan rasa duka cita yang mendalam atas...",
-   "fetched_at": "2026-12-04T17:10:11+07:00",
+   "fetched_at": "2026-12-04T23:56:43+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -360,7 +359,7 @@
    "link": "https://kemenkopmk.go.id/dwp-kemenko-pmk-deklarasikan-kirana-dorong-keluarga-jadi-ruang-aman-bagi-perempuan-dan-anak",
    "pubDate": "Thu, 03 Dec 2026 11:57:58 +0000",
    "description": "<span property=\"schema:name\">DWP Kemenko PMK Deklarasikan KIRANA, Dorong Keluarga Jadi Ruang Aman bagi Perempuan dan Anak</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-03T11:57:58+00:00\">Thu, 12/03/2026 - 18:57</span>",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -375,7 +374,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-resmi-kantongi-sertifikat-isoiec-270012022-perkuat-benteng-keamanan-informasi-dan-tata",
    "pubDate": "Thu, 03 Dec 2026 11:56:06 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Resmi Kantongi Sertifikat ISO/IEC 27001:2022, Perkuat Benteng Keamanan Informasi dan Tata Kelola Digital</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-03T11:56:06+00:00\">Thu, 12/03/2026 - 18:56</s",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -390,7 +389,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-dorong-perempuan-dan-orang-muda-jadi-penggerak-transisi-energi-berkeadilan-di-muara",
    "pubDate": "Thu, 03 Dec 2026 07:26:23 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Dorong Perempuan dan Orang Muda Jadi Penggerak Transisi Energi Berkeadilan di Muara Enim</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-03T07:26:23+00:00\">Thu, 12/03/2026 - 14:26</span>",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -405,7 +404,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-perkuat-pelibatan-forum-pengurangan-risiko-bencana-prb-untuk-deteksi-dini-zoonosis-0",
    "pubDate": "Thu, 03 Dec 2026 06:39:33 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Perkuat Pelibatan Forum Pengurangan Risiko Bencana (PRB) untuk Deteksi Dini Zoonosis</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-03T06:39:33+00:00\">Thu, 12/03/2026 - 13:39</span>",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -420,7 +419,7 @@
    "link": "https://kemenkopmk.go.id/menko-pmk-ajak-dunia-usaha-eropa-perkuat-kemitraan-pembangunan-manusia-indonesia",
    "pubDate": "Wed, 02 Dec 2026 07:31:00 +0000",
    "description": "<span property=\"schema:name\">Menko PMK Ajak Dunia Usaha Eropa Perkuat Kemitraan Pembangunan Manusia Indonesia</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-02T07:31:00+00:00\">Wed, 12/02/2026 - 14:31</span>",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -435,7 +434,7 @@
    "link": "https://kemenkopmk.go.id/menko-pmk-dorong-kolaborasi-pendidikan-perkuat-karakter-dan-kualitas-sdm",
    "pubDate": "Wed, 02 Dec 2026 03:57:43 +0000",
    "description": "<span property=\"schema:name\">Menko PMK Dorong Kolaborasi Pendidikan Perkuat Karakter dan Kualitas SDM</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-02T03:57:43+00:00\">Wed, 12/02/2026 - 10:57</span>",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -450,7 +449,7 @@
    "link": "https://kemenkopmk.go.id/menko-pmk-sugiono-kesejahteraan-dan-kualitas-guru-prioritas-utama-presiden-prabowo",
    "pubDate": "Sun, 29 Nov 2026 02:45:10 +0000",
    "description": "<span property=\"schema:name\">Menko PMK Sugiono: Kesejahteraan dan Kualitas Guru Prioritas Utama Presiden Prabowo</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-29T02:45:10+00:00\">Sun, 11/29/2026 - 09:45</span>",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -465,7 +464,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-dan-komnas-perempuan-dorong-penguatan-layanan-terpadu-penanganan-kbgo-di-wilayah",
    "pubDate": "Sat, 28 Nov 2026 02:42:52 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK dan Komnas Perempuan Dorong Penguatan Layanan Terpadu Penanganan KBGO di Wilayah Kepulauan</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-28T02:42:52+00:00\">Sat, 11/28/2026 - 09:42</span>",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -480,7 +479,7 @@
    "link": "https://kemenkopmk.go.id/peringati-hakordia-kemenko-pmk-gandeng-kpk-dalam-pengelolaan-konflik-kepentingan",
    "pubDate": "Fri, 27 Nov 2026 07:19:29 +0000",
    "description": "<span property=\"schema:name\">Peringati Hakordia, Kemenko PMK Gandeng KPK dalam Pengelolaan Konflik Kepentingan</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-11-27T07:19:29+00:00\">Fri, 11/27/2026 - 14:19</span>",
-   "fetched_at": "2026-12-04T17:10:07+07:00",
+   "fetched_at": "2026-12-04T23:56:39+07:00",
    "categories": [
     "korupsi",
     "pemerintahan"
@@ -496,7 +495,7 @@
    "link": "https://www.unas.ac.id/berita/bebas-aktif-di-ujung-tanduk-ujian-indonesia-di-antara-pakta-makkah-cptpp-dan-perang-tarif/",
    "pubDate": "Mon, 30 Nov 2026 03:20:56 +0000",
    "description": "*Robi Nurhadi, Ph.D.Dosen Hubungan Internasional FISIP Universitas Nasional* Dalam sepuluh hari terakhir, Indonesia menghadapi tiga ujian sekaligus yang jarang terjadi",
-   "fetched_at": "2026-12-04T17:10:04+07:00",
+   "fetched_at": "2026-12-04T23:56:37+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -507,49 +506,63 @@
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "PSI Harus Banyak Belajar dari People's Party di Tailan",
-   "link": "https://timesindonesia.co.id/kopi-times-forum-mahasiswa/620903/psi-harus-banyak-belajar-dari-peoples-party-di-tailan",
-   "pubDate": "Fri, 04 Dec 2026 21:34:00 +0000",
-   "description": "PSI punya bahan-bahannya: 4,26 juta pemilih, gagasan anti-korupsi dan anti-intoleransi, model Partai Super Terbuka yang menjadikan tiap anggota pemegang saham, dan dukungan Pak Jokowi.",
-   "fetched_at": "2026-12-04T17:09:56+07:00",
+   "title": "Kolom Kosong dan Kekuasaan Mengatakan Tidak",
+   "link": "https://timesindonesia.co.id/kopi-times/620922/kolom-kosong-dan-kekuasaan-mengatakan-tidak",
+   "pubDate": "Sat, 05 Dec 2026 06:40:00 +0000",
+   "description": "Pemilih yang memberi hampir seluruh suaranya kepada partai, lalu menolak calon yang diusung partai itu, sedang mengatakan sesuatu tentang cara calon dipilih, bukan sekadar tentang calonnya.",
+   "fetched_at": "2026-12-04T23:56:30+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 7476,
+   "content": "Pada 27 November 2024, warga Pangkalpinang dan Bangka melakukan sesuatu yang jarang terjadi dalam sejarah Pilkada kita. Pemilih mengalahkan satu-satunya pasangan calon yang diusung hampir seluruh partai, bukan dengan memilih lawan, melainkan dengan mencoblos kolom kosong . Di Pangkalpinang kolom kosong meraih 57,98 persen suara sah, di Bangka 57,25 persen. Kedua daerah itu kemudian menggelar pemilihan ulang pada 2025.\n\nBanyak orang merayakannya sebagai kemenangan rakyat atas oligarki partai. Perayaan itu wajar. Namun, ada pertanyaan yang lebih mengganggu dan jarang diajukan, apa sebenarnya yang dimenangkan rakyat, dan apakah mereka menang sebagai satu publik atau sebagai kumpulan orang yang kebetulan sama-sama kecewa?\n\nPertanyaan ini tidak hanya penting bagi dua daerah itu. Pada Pilkada 2024 ada 37 daerah calon tunggal, dan di tujuh di antaranya kolom kosong meraih sedikitnya 40 persen suara. Di Pangkalpinang, Brebes, dan Gresik, partai-partai pengusung meraih hampir seluruh suara pemilihan anggota DPRD beberapa bulan sebelumnya, tetapi pasangan calon yang mereka usung tertinggal jauh. Pemilih yang sama memilih partainya, lalu menolak calonnya.\n\nMenolak Tanpa Menentukan\n\nSejarawan politik Prancis Pierre Rosanvallon menyebut gejala ini demokrasi penolakan. Warga modern semakin sering menyatakan kedaulatannya dengan mengatakan tidak. Masalahnya, kekuasaan untuk menolak belum tentu menjadi kekuasaan untuk menentukan.\n\nKolom kosong adalah contoh yang nyaris sempurna. Rakyat dapat menggagalkan satu-satunya calon, tetapi tetap tidak duduk di meja tempat koalisi dirundingkan dan calon dipilih. Pada pemilihan ulang, yang menyodorkan calon tetaplah partai.\n\nUntuk memahami mengapa pintu itu tertutup, tiga wajah kekuasaan dari Steven Lukes masih menjadi lensa yang tajam. Wajah pertama adalah kekuasaan yang tampak yaitu siapa menang dalam keputusan terbuka. Wajah kedua, yang dirumuskan Peter Bachrach dan Morton Baratz, adalah kekuasaan untuk menentukan apa yang boleh diputuskan.\n\nMereka menyebutnya bukan-keputusan: pesaing yang urung maju, rekomendasi partai yang tak pernah turun, atau gugatan yang membatalkan pencalonan. Calon tunggal sering lahir dari keputusan yang tak pernah diambil di depan publik.\n\nWajah ketiga paling halus, yaitu kekuasaan membentuk anggapan sehingga warga menganggap keadaan itu wajar. Ketika calon tunggal dianggap lumrah, pertanyaan tentang siapa yang menutup kompetisi tidak pernah diajukan.\n\nJohn Gaventa, yang meneliti lembah tambang di Appalachia, menunjukkan bahwa diam semacam itu bisa pecah ketika relasi kekuasaan bergeser. Kolom kosong yang menang dapat dibaca sebagai saat diam itu pecah. Tetapi bisa juga tidak.\n\nTeori koordinasi dalam ilmu politik, misalnya dari Gary Cox, memperkirakan bahwa ketika sebuah pilihan dapat menang, pemilih akan saling menimbang. Ekonom Timur Kuran menambahkan bahwa orang kerap menyembunyikan ketidaksukaannya sampai melihat orang lain berani menyatakan hal yang sama, lalu penolakan menjalar dengan cepat. Kolom kosong memenuhi syarat itu karena penolakannya mengikat dan dapat menang. Teori ini memperkirakan pemilih akan menolak bersama.\n\nTemuan lapangan ternyata tidak seragam. Survei yang saya lakukan terhadap 455 pemilih di tiga daerah calon tunggal di Bangka Belitung menemukan bahwa pilihan kolom kosong lebih banyak dijelaskan oleh penilaian perorangan atas calon, sedangkan keterlibatan dalam gerakan sosial tidak berpengaruh berarti.\n\nSebaliknya, Hidayat dan kawan-kawan menemukan bahwa di Pangkalpinang mobilisasi tumbuh organik melalui komunitas dan solidaritas warga. Keduanya bisa sama-sama benar, untuk orang yang berbeda atau di desa yang berbeda.\n\nPerbedaan ini bukan perkara akademik semata. Kalau kemenangan kolom kosong hanyalah jumlah dari banyak kekecewaan pribadi, ia cenderung berhenti pada menggagalkan satu keputusan. Elite cukup menyodorkan wajah baru dengan menu yang sama tertutupnya.\n\nKalau penolakan itu dimaknai bersama, warga menjadi aktor kekuasaan. Mereka bisa mendorong koreksi yang lebih jauh yaitu membuka pintu pencalonan, bahkan menggeser anggapan tentang siapa yang layak dicalonkan. Itulah yang saya sebut tiga tingkat koreksi, yaitu keputusan, agenda, dan cara berpikir, sejajar dengan tiga wajah kekuasaan yang dikoreksi.\n\nAngka Tidak Bercerita Sendiri\n\nAngka perolehan suara tidak menjawab pertanyaan itu. Brebes dan Gresik sama-sama mencatat sekitar 40 persen suara kolom kosong, tetapi angka yang nyaris sama bisa menyimpan makna yang berbeda dimana di satu tempat kekecewaan pada petahana, di tempat lain protes terhadap cara partai menutup pencalonan. Jawabannya harus digali dari pemilih sendiri.\n\nKarena itu, penelitian semacam ini perlu turun ke desa, tetapi dengan aturan yang jelas. Peta suara per TPS dapat dipakai untuk memilih desa dengan dukungan kolom kosong tertinggi dan terendah, seperti yang dianjurkan Evan Lieberman lewat analisis bersarang.\n\nDaerahnya dipilih beragam, sebagaimana logika kasus beragam dari Jason Seawright dan John Gerring, lalu dipelajari sebagai studi kasus jamak ala Robert Yin. Di setiap desa, prosesnya ditelusuri dengan bukti bertanggal, cara yang dalam bahasa Derek Beach dan Rasmus Pedersen disebut penelusuran proses.\n\nAjakan memilih kolom kosong yang tercatat sebelum hari pemungutan suara adalah bukti koordinasi. Cerita yang baru muncul sesudah hasil diumumkan belum tentu demikian.\n\nDi balik cara kerja itu ada sikap filosofis yang dirumuskan Andrew Sayer dimana makna yang diberikan warga pada pilihannya bukan sekadar opini, melainkan bagian nyata dari realitas yang ikut menggerakkan peristiwa. Menyepelekan makna sama dengan salah membaca pemilu.\n\nBagi pembentuk undang-undang, kolom kosong tidak boleh dibaca sebagai urusan teknis surat suara. Pendukungnya tidak memiliki kedudukan hukum, tidak boleh membentuk tim kampanye resmi, dan tidak diatur dana kampanyenya. Akibatnya, penolakan warga harus tumbuh di luar saluran resmi, sedangkan pihak yang ditolak memiliki seluruh perangkat kampanye.\n\nJika penolakan itu ternyata merupakan suara bersama, negara perlu menyediakan saluran agar suara itu tidak berhenti di bilik suara, misalnya dengan menata ulang syarat pencalonan dan memberi kedudukan yang jelas bagi warga yang mengampanyekan penolakan.\n\nBagi partai, pesannya lebih sederhana. Pemilih yang memberi hampir seluruh suaranya kepada partai, lalu menolak calon yang diusung partai itu, sedang mengatakan sesuatu tentang cara calon dipilih, bukan sekadar tentang calonnya.\n\nKolom kosong pada akhirnya adalah cermin. Yang dipantulkannya bukan kotak yang kosong, melainkan pintu pencalonan yang tertutup. Pangkalpinang dan Bangka sudah membuktikan bahwa rakyat mampu mengatakan tidak.\n\nPertanyaan berikutnya lebih penting: apakah “tidak” itu didengar sebagai suara publik yang mengubah siapa yang boleh dicalonkan, atau hanya dihitung sebagai angka lalu dilupakan sampai pemilihan berikutnya?\n\n***\n\n*) Oleh : Moh. Maskurudin Hafid , Mahasiswa pada Departemen Politik dan Pemerintahan, Universitas Gadjah Mada, Yogyakarta.\n\n*) Tulisan Opini ini sepenuhnya adalah tanggungjawab penulis, tidak menjadi bagian tanggungjawab redaksi timesindonesia.co.id\n\n*) Kopi TIMES atau rubik opini di TIMES Indonesia untuk umum. Panjang naskah maksimal 4.000 karakter atau sekitar 600 kata.\n\n*) Sertakan nama penulis, profesi beserta Foto diri dan nomor telepon yang bisa dihubungi.\n\n*) Naskah dikirim ke https://kopi.times.co.id/\n\n*) Redaksi berhak tidak menayangkan opini yang dikirim."
+  },
+  {
+   "source": "timesindonesia",
+   "getter": "auto",
+   "title": "Jangan Membiarkan Kemiskinan Rakyat",
+   "link": "https://timesindonesia.co.id/kopi-times-forum-mahasiswa/620921/jangan-membiarkan-kemiskinan-rakyat",
+   "pubDate": "Sat, 05 Dec 2026 06:37:00 +0000",
+   "description": "Jangan sampai negara begitu bersemangat memberantas pinjol, tetapi kurang serius memberantas kemiskinan yang membuat masyarakat terpaksa meminjam.",
+   "fetched_at": "2026-12-04T23:56:30+07:00",
    "categories": [
     "hukum-kriminal",
-    "korupsi",
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 9467,
-   "content": "November lalu PSI sedang menghadapi ujian besar. Pada 9 November, Raja Juli Antoni, Giring Ganesha, dan Isyana Bagoes Oka, tiga kader terbaik PSI di kabinet Prabowo mundur dari partai; Ketua Umum Kaesang Pangarep menyebutnya pengabdian kepada negara di atas kepentingan partai.\n\nSehari kemudian Mahfud MD, di kanal YouTube-nya, menyebut PSI \"bisa dibubarkan\" jika terbukti terlibat gerakan yang diduga dilakukan mantan Kapolri Listyo Sigit Prabowo, tersangka kasus penyadapan terhadap Presiden, ini tuduhan yang serius.\n\nRangkaian itu bisa dibaca sebagai tanda angin berbalik. Saya membacanya sebagai ujian, dan ujian bisa dijawab dengan kepala dingin. Ketika Mas Gibran Rakabuming Raka mundur dari kursi Wakil Presiden pada 12 November, Pak Jokowi menyebutnya dinamika politik yang wajar dan menegaskan dirinya tetap mendukung pemerintahan Prabowo.\n\nMahfud pun bicara bersyarat: ia tidak mengatakan PSI terbukti terlibat: bagi saya ini opini pribadi yang diliputi motif personal. Sampai kolom ini ditulis belum ada permohonan pembubaran ke Mahkamah Konstitusi, yang berwenang mengajukannya hanya pemerintah, dan PSI adalah partai sah yang belum diputus apapun.\n\nDi Tailan, pembubaran partai bukan sekadar wacana, melainkan peristiwa yang baru-baru ini saja terjadi. Mahkamah Konstitusi Tailan membubarkan Future Forward Party pada 2020.\n\nPenerusnya, Move Forward Party, memenangi pemilu 2023 dengan perolehan 151 kursi, tetapi dihadang ketika hendak membentuk pemerintahan, partai itu kemudian dibubarkan pada 7 Agustus 2024. Dua hari kemudian, 143 anggota parlemennya sudah berkumpul kembali di bawah nama baru: People's Party.\n\nSaya kader PSI, dan justru karena itu saya ingin PSI belajar dari partai tersebut. Bukan karena nasib serupa menanti PSI, melainkan bagaimana cara People's Party bertahan: yang dihancurkan adalah kendaraannya, sedangkan gagasan, anggota, dan basis pemilihnya tetap ada.\n\nPada Pemilu 8 Februari 2026, People's Party meraih suara daftar partai terbanyak: 11,04 juta suara atau 31,52 persen, jauh di atas Bhumjaithai dengan 6,47 juta suara. Mereka juga menyapu bersih 33 kursi Bangkok. Karena kalah di kursi distrik, mereka finis kedua dengan perolehan sekitar 120 kursi, di belakang Bhumjaithai yang konservatif dengan sekitar 190 kursi.\n\nHarga dari apa yang diperoleh People's Party tidak murah: 44 politisi partai ini dan pendahulunya, termasuk pemimpin partai Natthaphong Ruengpanyawut, sedang diadili di Mahkamah Agung Tailan dalam perkara etik karena mengusulkan revisi pasal penghinaan monarki, dengan ancaman larangan berpolitik seumur hidup. Namun jutaan pemilih tidak ikut hilang, dan partainya tetap berdiri di panggung politik.\n\nDari sinilah pelajaran bagi PSI bisa dipetik: bukan dari kemenangannya, melainkan dari cara partai itu bertahan dan memperbaiki diri.\n\nModal yang Sudah Dimiliki PSI\n\nPSI tidak memulai dari nol, dan modal utamanya adalah basis pemilihnya. Pada Pemilu 2024 partai ini meraih 4,26 juta suara atau sekitar 2,8 persen, belum melewati ambang batas parlemen 4 persen, tetapi empat juta lebih warga sudah memilih PSI.\n\nDi survei IPO, angka elektabilitasnya naik dari 1,9 persen pada Agustus menjadi 2,9 persen pada Oktober, sedangkan SMRC mencatat 4,1 persen. Semua survei itu mendahului gejolak November, jadi ujian yang sesungguhnya baru dimulai sekarang.\n\nModal kedua adalah model partainya. Gagasan \"partai super terbuka\" atau \"Super Tbk\" yang diperkenalkan Pak Jokowi dan segera diadopsi PSI berarti partai tak lagi dikuasai segelintir orang; mengutip Ibu Grace Natalie, \"semua orang adalah pemegang saham\". Ketua umum dipilih langsung oleh anggota lewat Pemilihan Raya 2025. Di atas itu ada cita-cita yang dibawa PSI sejak awal: progresif, anti-korupsi, anti-intoleransi, dan terbuka untuk semua.\n\nBagaimana dengan angin kekuasaan? Angin memang bisa berbalik arah, dan partai yang sehat tidak menutup mata akan hal itu. Namun PSI tidak hanya berlayar dengan angin. Pak Jokowi, yang pada 26 September memamerkan kartu anggota PSI dan menyebut dirinya bagian dari \"keluarga besar PSI\", sudah menyatakan akan kerja mati-matian untuk PSI.\n\nDi Lampung pada Juni, ia mengaku berani memastikan PSI lolos ke parlemen pada 2029 jika seluruh jenjang partai bekerja bersama. Bagi kami, itu bukan jaminan, melainkan tugas yang perlu dipastikan berjalan.\n\nPelajaran Pertama: Gagasan di Atas Figur\n\nPeople's Party tidak bertumpu pada satu nama. Ketika para pemimpin Move Forward Party dilarang berpolitik selama sepuluh tahun, yang diwariskan ke partai baru adalah gagasan: anti-korupsi, kesetaraan, dan reformasi militer, termasuk janji menghapus wajib militer yang kembali diusung menjelang Pemilu 2026. Move Forward juga ikut mendorong undang-undang kesetaraan pernikahan, yang berlaku sejak Januari 2025. Gagasan bisa pindah kendaraan; persona seseorang tidak.\n\nPSI punya merek serupa. Menjelang Pemilu 2019, kader PSI mendatangi KPK membawa replika ponsel raksasa untuk menyatakan \"siap disadap\". Survei LPI Juni 2026 mencatat 70,2 responden menilai kedekatan dengan Jokowi menaikkan citra PSI, meski elektabilitas partai di survei yang sama hanya berada di angka 1,9 persen. Tugas kita mengubah citra menjadi suara, dan jalannya adalah gagasan.\n\nPelajaran Kedua: Organisasi Sebelum Musim Kampanye\n\nDalam tiga hari pertama, People's Party menjaring sekitar 50 ribu anggota dan lebih dari 25 juta baht donasi, kebanyak menyumbang 500 baht atau kurang. Setelah kalah di distrik pada Februari 2026, Natthaphong mengakui kerja akar rumput partainya lemah, lalu membentuk \"Relawan Oranye\" di setiap desa untuk menyampaikan masalah warga, melaporkan korupsi lokal, dan menandingi jaringan patronasi lawan.\n\nPSI sudah berada di jalur yang sama. Partai menargetkan struktur hingga tingkat desa dan kelurahan rampung sebelum akhir 2026, dan Mas Kaesang mengingatkan kader bahwa sebelum \"perang\" 2029 ada verifikasi partai politik pada 2027. Pasa kesempatan yang sama di Lampung, Pak Jokowi memuji struktur PSI yang sudah sampai desa, lalu mengingatkan bahawa struktur harus hidup: hadir ketika tetangga berduka, bersukacita, atau sakit. Struktur seperti itu aset yang tak bisa dicabut angin apapun.\n\nPelajaran Ketiga: Setia Pada Prinsip, Apapun Posisinya\n\nPeople's Party memilih bertahan sebagai oposisi. Menjelang Pemilu mereka berjanji tidak membuat aliansi \"abu-abu\" dan menolak dagang sapi politik; setelah kalah, Natthaphong menyatakan partainya tak bisa bergabung dalam pemerintahan pimpinan Bhumjaithai dan akan tetap menjadi oposisi. Harganya juga nyata: berada di luar kabinet, sementara perkara hukum masih membayangi pemimpinnya.\n\nPSI memilih jalan lain, mendukung pemerintahan hasil Pemilu itu adalah hak partai manapun. Saat Wakil Ketua Umum PKB Jazilul Fawaid menduga PSI tak lagi berkoalisi karena tak lagi punya kader di kabinet, Ibu Grace Natalie menjawab bahwa koalisi adalah keputusan partai, bukan orang per orang. Itu sikap kelembagaan yang tepat.\n\nTantangan berikutnya adalah memastikan dukungan kepada pemerintah selalu beriringan dengan kemandirian pada prinsip: anti-korupsi dan anti-intoleransi tidak boleh bergantung pada siapa yang tengah berkuasa.\n\nBelajar Bukan Menjiplak\n\nAnalogi ini punya batas, dan pembaca berhak memahaminya. Pertama, sebabnya berbeda. Move Forward Party dibubarkan karena kampanye mengubah pasal penghinaan monarki; mahkamah menilainya upaya menggulingkan monarki konstitusional, sementara pembelanya menyebutnya hukuman atas gagasan.\n\nSkenario Mahfud untuk PSI hanya berlaku jika keterlibatan PSI dalam gerakan itu terbukti—lagi-lagi ini hanya opini pribadi berbalut motif personal—dan Mahfud, meski mantan Ketua MK, berbicara sebagai komentator di kanal pribadinya.\n\nKedua, People's Party bukan kisah sukses tanpa cela: kursinya turun dari 151 menjadi sekitar 120 dan perkara hukum para pemimpinnya belum selesai. Ketiga, sebagian pengamat membaca mundurnya tiga kader sebagai tanda melemahnya pengaruh Jokowi dan menduga PSI ikut goyah. Itu tafsiran pribadi, bukan fakta.\n\nFakta yang ada: PSI partai legal dan terdaftar, belum ada putusan apapun terhadapnya, dan dalam berbagai survei trennya selalui naik melampaui ambang batas parlemen. Dalam kenyataan, jumlah anggota PSI juga melonjak drastis, disebut mencapai 1,12 juta anggota per desember. Pelajaran dari Tailan tidak bergantung pada salah satu di antaranya.\n\nAngin kekuasan datang dan pergi. Yang tinggal adalah apa yang dibangun di bawahnya: gagasan yang jelas, anggota yang merasa memiliki, relawan di desa, dan keberanian menanggung harga atas sikap.\n\nPSI punya bahan-bahannya: 4,26 juta pemilih, gagasan anti-korupsi dan anti-intoleransi, model Partai Super Terbuka yang menjadikan tiap anggota pemegang saham, dan dukungan Pak Jokowi.\n\nTargetnya jelas, lolos ke Senayan pada 2029, bukan sekadar lolos, tapi jadi juara. Belajar dari Tailan bukan berarti mengharapkan nasib serupa. Artinya bersiap dan bergerak, supaya apapun yang datang, partai ini tetap berdiri, tetap terbuka, dan tetap progresif.\n\n***\n\n*) Oleh : Zahni Hafizh Atsari , Politisi Muda.\n\n*) Tulisan Opini ini sepenuhnya adalah tanggungjawab penulis, tidak menjadi bagian tanggungjawab redaksi timesindonesia.co.id\n\n*) Kopi TIMES atau rubik opini di TIMES Indonesia untuk umum. Panjang naskah maksimal 4.000 karakter atau sekitar 600 kata.\n\n*) Sertakan nama penulis, profesi beserta Foto diri dan nomor telepon yang bisa dihubungi.\n\n*) Naskah dikirim ke https://kopi.times.co.id/\n\n*) Redaksi berhak tidak menayangkan opini yang dikirim."
+   "content_chars": 13014,
+   "content": "Ada yang keliru dalam cara kita memahami fenomena pinjaman online (pinjol) di Indonesia. Selama ini, persoalan pinjol lebih sering ditempatkan sebagai persoalan perilaku masyarakat yang konsumtif, tidak mampu mengelola keuangan, atau terjebak dalam gaya hidup berlebihan.\n\nPadahal, tidak semua orang yang mengakses pinjaman online sedang mengejar kesenangan. Sebagian dari mereka justru sedang berusaha mempertahankan kehidupan.\n\nAda seorang ibu yang terpaksa meminjam uang untuk membeli kebutuhan dapur. Ada seorang ayah yang membutuhkan biaya untuk pengobatan anaknya. Ada buruh dengan penghasilan tidak menentu yang harus membayar kontrakan, listrik, dan biaya pendidikan.\n\nAda pula pedagang kecil yang membutuhkan tambahan modal agar usahanya tetap berjalan. Ketika penghasilan tidak lagi mampu menutupi kebutuhan hidup, sementara akses terhadap pembiayaan yang layak semakin sulit, pinjaman online kerap hadir sebagai jalan pintas yang dianggap paling memungkinkan.\n\nDi sinilah kita harus mulai mengubah cara pandang. Jangan terlalu cepat menghakimi masyarakat yang meminjam, sebelum benar-benar memahami keadaan sosial-ekonomi yang mendorong mereka mengambil keputusan tersebut.\n\nKemiskinan dan Pinjol\n\nPemerintah di bawah kepemimpinan Presiden Prabowo Subianto beberapa kali menaruh perhatian terhadap pemberantasan pinjaman online ilegal. Perhatian terhadap praktik pinjol ilegal, bunga yang mencekik, denda keterlambatan, serta praktik penagihan yang meneror nasabah tentu merupakan sesuatu yang patut diapresiasi.\n\nBegitu pula perhatian Menteri Koordinator Bidang Pemberdayaan Masyarakat, Muhaimin Iskandar (Cak Imin), terhadap persoalan pemberdayaan masyarakat. Namun, pertanyaan mendasarnya adalah, apakah pemberantasan pinjol saja cukup untuk menyelesaikan persoalan masyarakat yang terjerat utang?\n\nMenurut saya, tidak. Pemerintah harus berani melihat persoalan ini dari akar yang lebih dalam.Jangan sampai negara hanya fokus sibuk mengobati gejalanya,tetapi mengabaikan penyakitnya. Pinjol bukan semata-mata persoalan akses teknologi keuangan, melainkan juga dapat menjadi cerminan rapuhnya daya tahan ekonomi rumah tangga.\n\nKetika pendapatan tidak sebanding dengan pengeluaran, lapangan pekerjaan tidak menjanjikan kepastian, dan kebutuhan dasar terus meningkat, masyarakat akan mencari berbagai cara untuk mempertahankan kehidupannya.\n\nData Badan Pusat Statistik (BPS) menunjukkan bahwa pada Maret 2026, jumlah penduduk miskin Indonesia masih mencapai 22,93 juta orang atau sekitar 8,07 persen dari total penduduk. Angka tersebut memang mengalami penurunan dibandingkan Maret 2025 yang mencapai 23,85 juta orang. Namun, kita tidak boleh lupa bahwa masih ada lebih dari 22 juta manusia yang hidup di bawah garis kemiskinan.\n\nLebih jauh, garis kemiskinan nasional pada Maret 2026 berada pada angka Rp669.235 per kapita per bulan. Angka ini memperlihatkan betapa terbatasnya standar minimum pengeluaran yang digunakan untuk mengukur kemiskinan.\n\nDi tengah kebutuhan hidup yang semakin kompleks, persoalan daya beli dan ketahanan ekonomi keluarga tidak bisa dianggap selesai hanya karena persentase kemiskinan mengalami penurunan.\n\nAngka kemiskinan bukan sekadar statistik dalam laporan pemerintah. Di baliknya ada keluarga yang harus menghitung ulang pengeluaran setiap hari, pekerja yang tidak memiliki kepastian pendapatan, serta masyarakat yang harus menentukan kebutuhan mana yang harus dikorbankan ketika uang tidak mencukupi.\n\nAda anggapan bahwa masyarakat yang menggunakan pinjaman online karena tidak mampu menahan hasrat konsumtif. Ada juga yang beranggapan masyarakat menggunakan pinjaman online karena penyebab ia sudah kecanduan judi online. Anggapan tersebut tidak sepenuhnya salah, tetapi menjadi keliru ketika menggeneralisir seluruh fenomena pinjol yang dilakukan masyarakat karena faktor penyebab itu saja.\n\nHasil survei Asosiasi Penyelenggara Jasa Internet Indonesia (APJII) pada Februari–Maret 2026 memberikan gambaran yang menarik. Dari masyarakat yang menggunakan pinjaman online, ada sebanyak 22,8 persen menyebut kebutuhan mendesak, seperti biaya kesehatan dan membayar utang, sebagai alasan penggunaan. Sebanyak 18,3 persen menggunakannya untuk membeli kebutuhan sehari-hari, sedangkan 8,4 persen untuk membayar tagihan listrik, air, dan kebutuhan lainnya.\n\nSementara itu, hanya 2 persen responden yang menyebut pemenuhan gaya hidup seperti liburan dan hiburan sebagai alasan menggunakan pinjaman online.\n\nSurvei tersebut dilakukan terhadap 8.700 responden berusia minimal 13 tahun di 38 provinsi Indonesia. Karena responden dapat memilih lebih dari satu jawaban, angka-angka tersebut menggambarkan alasan penggunaan yang saling beririsan.\n\nData ini seharusnya bisa menjadi bahan refleksi bagi pemerintah. Bagaimana mungkin kebutuhan mendesak, kebutuhan sehari-hari, dan pembayaran tagihan menjadi alasan yang cukup besar bagi masyarakat untuk mengakses pinjaman online, sementara persoalan ini justru sering disederhanakan sebagai persoalan konsumtivisme?\n\nTemuan tersebut menunjukkan bahwa sebagian masyarakat tidak sedang mencari kemewahan, melainkan mencari jalan keluar dari kesulitan ekonomi yang mereka hadapi. Bahkan, riset Lembaga Penjamin Simpanan (LPS) dalam Research Digest edisi September 2024 mencatat bahwa tujuan penggunaan pinjol yang paling umum di antara responden pengguna adalah menambah modal usaha sebesar 35,1 persen, membeli kebutuhan pokok sehari-hari sebesar 29,9 persen, membeli barang elektronik sebesar 11,7 persen, dan membayar biaya pendidikan sebesar 9,1 persen.\n\nTentu, penggunaan pinjol untuk kebutuhan produktif maupun konsumtif tetap memiliki risiko. Namun, temuan ini memperlihatkan bahwa motif masyarakat jauh lebih beragam daripada sekadar memenuhi gaya hidup dan untuk Judi Online(Judol).\n\nHutang Digital Semakin Besar, Risiko Sosial Semakin Nyata\n\nPersoalan ini semakin mengkhawatirkan apabila kita melihat perkembangan industri pinjaman daring di Indonesia.\n\nBerdasarkan data Otoritas Jasa Keuangan (OJK), outstanding pembiayaan industri pinjaman daring atau fintech lending mencapai Rp106,48 triliun pada September 2026. Angka tersebut tumbuh 17,02 persen secara tahunan dibandingkan periode yang sama tahun sebelumnya.\n\nPada periode tersebut, tingkat wanprestasi atau TWP90 tercatat sebesar 5,36 persen. Artinya, terdapat persoalan serius dalam kualitas pembayaran pinjaman yang harus menjadi perhatian bersama.\n\nNilai pembiayaan yang menembus Rp100 triliun memperlihatkan bahwa pinjaman daring telah menjadi bagian penting dalam ekosistem keuangan masyarakat. Akan tetapi, pertumbuhan industri keuangan digital tidak otomatis menunjukkan meningkatnya kesejahteraan masyarakat.\n\nKita harus membedakan antara pertumbuhan transaksi keuangan dan pertumbuhan kesejahteraan. Besarnya nilai pinjaman yang beredar bukan ukuran bahwa masyarakat semakin makmur. Bisa jadi, di balik pertumbuhan tersebut, terdapat rumah tangga yang semakin bergantung pada utang untuk menutupi kebutuhan yang tidak mampu dipenuhi oleh pendapatannya.\n\nLebih ironis lagi, ketika masyarakat mengalami keterlambatan pembayaran, mereka berhadapan dengan tekanan denda, penagihan, bahkan intimidasi oleh oknum penagih. OJK sebenarnya telah menetapkan batas maksimum denda keterlambatan dan manfaat ekonomi.\n\nSejak 1 Januari 2026, batas denda keterlambatan untuk pendanaan konsumtif adalah 0,1 persen per hari, sedangkan untuk pendanaan produktif sebesar 0,067 persen per hari. Total manfaat ekonomi dan denda keterlambatan juga dibatasi maksimal 100 persen dari nilai pendanaan yang tercantum dalam perjanjian.\n\nNamun, regulasi tidak boleh berhenti di atas kertas. Pengawasan harus memastikan bahwa tidak ada masyarakat yang dipermalukan, diancam, diteror, atau mengalami penyalahgunaan data pribadi hanya karena tidak mampu membayar cicilan tepat waktu.\n\nSebab, orang yang terlambat membayar utang memang memiliki kewajiban untuk menyelesaikan tanggung jawabnya. Akan tetapi, kewajiban tersebut tidak memberikan legitimasi kepada siapa pun untuk merampas martabat dan hak-hak kemanusiaannya.\n\nBansos Tidak Bisa Menjadi Solusi Tunggal Pengentasan Kemiskinan\n\nDi tengah persoalan ini, pemerintah harus melakukan evaluasi terhadap pendekatan pengentasan kemiskinan yang selama ini dijalankan.\n\nBantuan sosial memang penting. Bagi keluarga miskin, bansos dapat menjadi jaring pengaman untuk memenuhi kebutuhan dasar ketika kondisi ekonomi sedang sulit. Namun, bansos tidak boleh dijadikan satu-satunya instrumen yang seolah-olah mampu menyelesaikan persoalan kemiskinan secara permanen.\n\nKita tidak sedang mengatakan bahwa bansos harus dihentikan. Justru sebaliknya, bansos harus diperkuat sebagai instrumen perlindungan sosial yang tepat sasaran. Tetapi, masyarakat juga harus memiliki kesempatan untuk keluar dari ketergantungan terhadap bantuan tersebut.\n\nPemerintah perlu bergerak lebih jauh dari sekadar memberikan bantuan bulanan. Harus ada kebijakan yang mampu meningkatkan kapasitas ekonomi masyarakat secara berkelanjutan.\n\nPertama, penciptaan lapangan pekerjaan yang layak dan memiliki kepastian penghasilan. Masyarakat tidak mungkin keluar dari lingkaran utang apabila kesempatan kerja semakin terbatas dan penghasilannya tidak mampu memenuhi kebutuhan dasar.\n\nKedua, penguatan ekonomi rakyat melalui dukungan nyata terhadap UMKM, pedagang kecil, petani, nelayan, dan sektor informal. Jangan hanya berbicara mengenai pemberdayaan, tetapi pastikan masyarakat mendapatkan akses permodalan yang terjangkau, pendampingan usaha, akses pasar, serta perlindungan terhadap keberlangsungan ekonominya.\n\nKetiga, pemerintah harus memperluas akses pembiayaan yang sehat dan manusiawi. Koperasi yang sehat, lembaga keuangan mikro, serta pembiayaan produktif berbunga rendah atau sesuai prinsip syariah harus diperkuat. Masyarakat membutuhkan alternatif pembiayaan yang tidak menjebak mereka dalam siklus utang baru.\n\nKeempat, memperkuat perlindungan terhadap pekerja informal dan kelompok masyarakat berpenghasilan rendah. Kepastian pendapatan, jaminan sosial, akses kesehatan, serta pendidikan yang terjangkau merupakan bagian penting dari strategi mencegah masyarakat terjerumus dalam utang.\n\nKelima, pemberantasan pinjol ilegal harus tetap menjadi prioritas, tetapi harus disertai pengawasan ketat terhadap penyelenggara pinjaman daring legal. Legalitas perusahaan tidak boleh menjadi alasan untuk mengabaikan praktik yang merugikan konsumen.\n\nNegara Harus Bisa Mengatasi Sebab, Bukan Hanya Gejala\n\nPersoalan pinjol sesungguhnya memberikan pelajaran penting tentang hubungan antara kebijakan ekonomi dan kehidupan masyarakat. Negara tidak cukup hanya hadir ketika masyarakat sudah terjerat utang, kemudian menawarkan perlindungan setelah kerugian terjadi. Negara harus hadir lebih awal, memastikan masyarakat mempunyai kemampuan ekonomi agar tidak terus-menerus bergantung pada pinjaman.\n\nSaya tentu mendukung pemberantasan pinjol ilegal dan mendukung penghapusan praktik penagihan yang mengintimidasi dan merendahkan martabat manusia. Namun, keberhasilan pemerintah tidak boleh hanya diukur dari banyaknya aplikasi ilegal yang ditutup atau perusahaan yang diberikan sanksi.\n\nKeberhasilan juga harus diukur dari berkurangnya masyarakat yang terpaksa berutang untuk membeli beras, membayar biaya sekolah, berobat, atau sekadar mempertahankan dapur agar tetap mengepul.\n\nSebab, selama kemiskinan masih menjadi persoalan struktural, selama pekerjaan layak belum dapat diakses secara merata, dan selama penghasilan masyarakat masih jauh dari kemampuan memenuhi kebutuhan hidup, pinjaman akan selalu menemukan pasarnya.\n\nMenutup aplikasi pinjol ilegal tanpa memperbaiki kondisi ekonomi masyarakat ibarat mengeringkan air yang bocor dari pipa ke lantai tanpa memperbaiki pipanya yang bocor. Masalah mungkin terlihat selesai untuk sementara, tetapi akan kembali muncul selama sumber persoalannya dibiarkan.\n\nPemerintah harus memahami bahwa masyarakat miskin tidak membutuhkan belas kasihan yang datang berulang kali, melainkan kesempatan, akses, dan keberpihakan kebijakan yang memungkinkan mereka berdiri di atas kemampuan ekonominya sendiri.\n\nPersoalan ini bukan semata-mata tentang pinjaman online. Ini adalah tentang bagaimana negara memandang kemiskinan dan menempatkan kesejahteraan rakyat sebagai tanggung jawab utamanya. Jangan sampai negara begitu bersemangat memberantas pinjol, tetapi kurang serius memberantas kemiskinan yang membuat masyarakat terpaksa meminjam dan terjerat dalam lingkaran pinjaman online yang tak kunjung selesai.\n\n***\n\n*) Oleh : Sultan Muholafatul Akbar , S.E., Aktivis PMII Kabupaten Bogor.\n\n*) Tulisan Opini ini sepenuhnya adalah tanggungjawab penulis, tidak menjadi bagian tanggungjawab redaksi timesindonesia.co.id\n\n*) Kopi TIMES atau rubik opini di TIMES Indonesia untuk umum. Panjang naskah maksimal 4.000 karakter atau sekitar 600 kata.\n\n*) Sertakan nama penulis, profesi beserta Foto diri dan nomor telepon yang bisa dihubungi.\n\n*) Naskah dikirim ke https://kopi.times.co.id/\n\n*) Redaksi berhak tidak menayangkan opini yang dikirim."
   },
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "Pemkot Mojokerto Gelar ASN Award 2026 Perdana, Dorong Reformasi Birokrasi dan Inovasi",
-   "link": "https://timesindonesia.co.id/peristiwa-daerah/620901/pemkot-mojokerto-gelar-asn-award-2026-perdana-dorong-reformasi-birokrasi-dan-inovasi",
-   "pubDate": "Fri, 04 Dec 2026 21:25:00 +0000",
-   "description": "Pemkot Mojokerto menggelar ASN Award 2026 perdana untuk mengapresiasi ASN berprestasi, mendorong reformasi birokrasi, serta memperkuat digitalisasi pelayanan publik.",
-   "fetched_at": "2026-12-04T17:09:56+07:00",
+   "title": "Muhammadiyah dan Nasionalisme",
+   "link": "https://timesindonesia.co.id/kopi-times-forum-mahasiswa/620920/muhammadiyah-dan-nasionalisme",
+   "pubDate": "Sat, 05 Dec 2026 06:32:00 +0000",
+   "description": "Mencintai Indonesia berarti ikut memperbaiki kehidupan masyarakat, menjaga persatuan, dan memperjuangkan kesejahteraan seluruh rakyat.",
+   "fetched_at": "2026-12-04T23:56:30+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 4907,
-   "content": "Pemerintah Kota (Pemkot) Mojokerto untuk pertama kalinya menggelar ASN Award 2026 sebagai bentuk apresiasi terhadap aparatur sipil negara (ASN) berprestasi. Kegiatan ini sekaligus mendorong peningkatan kinerja dan profesionalisme dalam birokrasi di lingkungan Pemkot Mojokerto. Penghargaan diserahkan langsung oleh Wali Kota Mojokerto , Ika Puspitasari , di Sunrise Hotel Mojokerto.\n\nNing Ita, sapaannya, berharap pemberian penghargaan dapat menjadi motivasi bagi seluruh perangkat daerah dan ASN untuk terus meningkatkan kinerja serta kompetensi dalam memberikan pelayanan kepada masyarakat.\n\n\"Harapan saya tentu apresiasi ASN Award ini bisa menjadi satu motivasi bagi perangkat daerah maupun para ASN-nya untuk bisa meningkatkan kinerja, meningkatkan kompetensi dalam memberikan yang terbaik untuk Kota Mojokerto tercinta,\" terangnya, dikutip Jumat (4/12/2026).\n\nNing Ita menjelaskan bahwa pemberian penghargaan tersebut merupakan bagian dari upaya pembinaan ASN sebagaimana diamanatkan dalam Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara. Pembinaan perlu dilakukan secara berkala dan berkelanjutan agar berdampak pada peningkatan kinerja, kompetensi, serta profesionalisme aparatur.\n\nNing Ita juga menekankan pentingnya pemahaman dan implementasi reformasi birokrasi oleh seluruh perangkat daerah hingga tingkat kelurahan. Indeks reformasi birokrasi Kota Mojokerto saat ini tercatat sebesar 89,69. Capaian tersebut, menurutnya, perlu terus ditingkatkan melalui keterlibatan seluruh perangkat daerah.\n\n\"Apa yang dibutuhkan saat ini adalah pemahaman Bapak Ibu semuanya terkait apa sih reformasi birokrasi. Apa yang harus saya lakukan dalam rangka mewujudkan reformasi birokrasi seperti yang diamanatkan,\" tegas Ning Ita.\n\nIa menegaskan, pelaksanaan reformasi birokrasi bukan hanya menjadi tanggung jawab satu atau dua perangkat daerah. Seluruh organisasi perangkat daerah (OPD) harus memahami 22 komponen reformasi birokrasi dan menerjemahkannya dalam program serta kegiatan sesuai tugas dan tanggung jawab masing-masing.\n\nSelain reformasi birokrasi, Ning Ita juga mendorong penguatan pemerintahan digital dan digitalisasi manajemen ASN. Menurutnya, pemanfaatan teknologi dalam penyelenggaraan pemerintahan serta pengelolaan administrasi kepegawaian perlu menjadi perhatian seluruh perangkat daerah untuk mendukung tata kelola pemerintahan yang lebih efektif dan berkualitas.\n\nPada kesempatan itu, Ning Ita turut menyampaikan apresiasi kepada seluruh ASN dan perangkat daerah penerima penghargaan. Ia berharap penghargaan tersebut dapat mendorong lahirnya gagasan kreatif dan inovatif yang memberikan manfaat bagi masyarakat serta kemajuan Kota Mojokerto.\n\n\"Pesan saya yang terakhir, inovasi jangan pernah berhenti. Karena sejatinya dunia terus berkembang, tuntutan masyarakat terus mengalami perubahan, maka untuk menjawab itu semua, tiada lain kecuali berinovasi,\" pesannya.\n\nDalam ASN Award Pemkot Mojokerto 2026, penghargaan diberikan kepada ASN terbaik pada tiga jenjang jabatan, yakni administrator, pengawas, dan pelaksana.\n\nPada kategori ASN terbaik jenjang administrator, Juara I diraih Mochamad Yasin, S.Pd., Juara II Dr. Hesty Mustika Dewi, M.Kes., dan Juara III Sri Rahayu Maulidah Maskurina, S.H., M.M.\n\nUntuk jenjang pengawas, Juara I diraih Kurnia Widyarningsih, M.Pd., Juara II Nur Rachmah, S.T., dan Juara III Muhlis Januar Malik, S.E., M.M. Sementara pada jenjang pelaksana, Juara I diraih Ahmad Alfin Khusaini, S.Pd., M.Pd., Juara II Hana Rahmananda, A.Md.AK., dan Juara III Sri Mulyati, S.M.\n\nSelain penghargaan individu, ASN Award 2026 juga memberikan apresiasi kepada perangkat daerah dalam empat kategori. Pada kategori Pemanfaatan Mojokerto Pintar, Juara I diraih Inspektorat, Juara II Dinas Pendidikan dan Kebudayaan, serta Juara III Dinas Komunikasi dan Informatika.\n\nKategori Pengelolaan Kinerja dan Disiplin menempatkan Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu (DPMPTSP) sebagai Juara I, Badan Kesatuan Bangsa dan Politik sebagai Juara II, serta Inspektorat sebagai Juara III.\n\nSelanjutnya, pada kategori Digitalisasi Manajemen ASN, Juara I diraih Dinas Perpustakaan dan Kearsipan, Juara II DPMPTSP, dan Juara III Inspektorat.\n\nAdapun kategori Tertib Administrasi Kepegawaian, Juara I diraih Satuan Polisi Pamong Praja, Juara II Kecamatan Prajuritkulon, dan Juara III Kecamatan Magersari.\n\nPara pemenang pada setiap kategori juga memperoleh penghargaan berupa biaya pengembangan kompetensi, yakni Juara I sebesar Rp5.000.000,00, Juara II sebesar Rp3.000.000,00, dan Juara III sebesar Rp2.000.000,00.\n\nMelalui penyelenggaraan ASN Award 2026, Pemkot Mojokerto berharap budaya kerja yang profesional, berorientasi pada kinerja, serta inovatif semakin tumbuh di lingkungan birokrasi. Dengan demikian, peningkatan kualitas aparatur dapat berjalan seiring dengan terwujudnya tata kelola pemerintahan yang baik dan pelayanan publik yang berkualitas. (*)"
+   "content_chars": 6801,
+   "content": "Nasionalisme tidak cukup hanya diucapkan melalui slogan cinta tanah air. Ia harus dibuktikan melalui tindakan nyata, mulai dari menjaga persatuan, menghormati perbedaan, hingga memperjuangkan keadilan dan kesejahteraan masyarakat.\n\nDalam konteks ini, Muhammadiyah memiliki pandangan bahwa mencintai Indonesia merupakan bagian dari tanggung jawab keagamaan sekaligus kebangsaan.\n\nPandangan tersebut tercermin dalam konsep Negara Pancasila sebagai Darul Ahdi wa Syahadah. Indonesia dipandang sebagai negara hasil kesepakatan bersama yang harus dijaga dan dibuktikan melalui usaha mewujudkan kehidupan bangsa yang adil, makmur, dan berkemajuan.\n\nKonsep ini menegaskan bahwa nasionalisme bukan sekadar kesetiaan terhadap simbol negara, melainkan komitmen untuk membangun kehidupan bersama yang lebih baik. Lantas, bagaimana Muhammadiyah menerjemahkan nasionalisme dalam kehidupan bermasyarakat, berbangsa, dan bernegara?\n\nNasionalisme sebagai Tanggung Jawab Kebangsaan\n\nIndonesia merupakan bangsa yang dibangun melalui perjuangan dan kesepakatan berbagai kelompok masyarakat dengan latar belakang agama, suku, budaya, serta pandangan politik yang beragam. Keberagaman tersebut menjadi kekuatan sekaligus tantangan dalam menjaga persatuan.\n\nMuhammadiyah memandang nasionalisme sebagai bagian penting dalam kehidupan berbangsa karena persatuan tidak dapat dibangun hanya melalui kesamaan identitas. Dibutuhkan kesadaran bahwa seluruh warga negara memiliki tanggung jawab yang sama dalam menjaga keutuhan bangsa dan memperjuangkan kepentingan bersama.\n\nDalam perspektif Muhammadiyah, kecintaan terhadap tanah air tidak bertentangan dengan ajaran Islam. Sebaliknya, nilai keislaman dapat menjadi landasan untuk membangun kepedulian sosial, menegakkan keadilan, dan memberikan manfaat kepada masyarakat.\n\nPancasila juga memiliki nilai-nilai yang sejalan dengan prinsip keislaman, seperti ketuhanan, kemanusiaan, permusyawaratan, dan keadilan sosial. Karena itu, menerima Pancasila sebagai dasar negara bukan berarti menghilangkan identitas keislaman, melainkan menjadikan nilai agama sebagai sumber etika dalam kehidupan kebangsaan.\n\nNasionalisme Muhammadiyah dengan demikian bukan nasionalisme yang menutup diri dari perbedaan. Sebaliknya, nasionalisme tersebut mengajarkan bahwa kecintaan terhadap Indonesia harus diwujudkan melalui sikap toleran, penghormatan terhadap hak warga negara, dan kesediaan bekerja sama demi kepentingan bangsa.\n\nDarul Ahdi wa Syahadah: Kesepakatan yang Harus Dibuktikan\n\nKonsep Darul Ahdi wa Syahadah mengandung dua makna penting. Pertama, Indonesia merupakan negara yang dibangun atas kesepakatan bersama. Kedua, kesepakatan tersebut harus dibuktikan melalui tindakan nyata untuk mewujudkan cita-cita nasional.\n\nArtinya, menerima Pancasila dan menjaga keutuhan Negara Kesatuan Republik Indonesia tidak boleh berhenti pada pemahaman formal. Komitmen kebangsaan harus tercermin dalam perilaku sehari-hari, baik dalam kehidupan sosial maupun dalam penyelenggaraan pemerintahan.\n\nDalam kehidupan bermasyarakat, nasionalisme dapat diwujudkan melalui kegiatan pendidikan, pelayanan kesehatan, pemberdayaan ekonomi, dan bantuan kemanusiaan tanpa membedakan agama, suku, maupun golongan.\n\nMuhammadiyah memiliki peluang besar untuk memperkuat praktik tersebut melalui lembaga pendidikan, rumah sakit, dan berbagai kegiatan sosial. Pelayanan yang diberikan kepada masyarakat menjadi bukti bahwa nilai keislaman dapat berjalan seiring dengan kepedulian terhadap seluruh warga negara.\n\nDalam bidang pendidikan, penanaman nilai Pancasila, toleransi, dan tanggung jawab sosial juga penting untuk membentuk generasi yang tidak hanya cerdas, tetapi memiliki kesadaran kebangsaan. Pendidikan menjadi ruang strategis untuk mempertemukan nilai keagamaan dengan semangat persatuan.\n\nNasionalisme Bukan Berarti Berhenti Mengkritik\n\nSalah satu persoalan dalam kehidupan kebangsaan adalah anggapan bahwa menjaga persatuan berarti menghindari kritik terhadap pemerintah. Padahal, nasionalisme yang sehat justru membutuhkan keberanian untuk mengoreksi ketidakadilan secara bertanggung jawab.\n\nMencintai Indonesia tidak berarti harus membenarkan seluruh kebijakan pemerintah. Ketika kebijakan merugikan masyarakat, kritik merupakan bagian dari tanggung jawab warga negara untuk menjaga cita-cita kebangsaan.\n\nMuhammadiyah dapat menjalankan peran tersebut melalui dakwah amar makruf nahi munkar, yakni mengajak kepada kebaikan dan mencegah kemungkaran dengan cara yang bijaksana, adil, dan konstruktif.\n\nKritik harus disampaikan berdasarkan kepentingan masyarakat, bukan semata-mata kedekatan atau pertentangan politik. Kebijakan yang baik perlu diapresiasi, sedangkan kebijakan yang merugikan rakyat harus dikoreksi melalui mekanisme yang sesuai dengan hukum dan prinsip demokrasi.\n\nDengan demikian, nasionalisme tidak menjadi alat untuk membungkam perbedaan pendapat. Sebaliknya, nasionalisme menjadi landasan untuk membangun kehidupan demokratis yang menghormati hak warga negara.\n\nMembuktikan Cinta Indonesia\n\nTantangan penerapan Darul Ahdi wa Syahadah adalah ketika nasionalisme berhenti pada kegiatan seremonial dan slogan persatuan. Peringatan hari nasional memang penting, tetapi tidak cukup apabila kehidupan sehari-hari masih diwarnai intoleransi, ketidakjujuran, dan ketidakpedulian terhadap sesama.\n\nKarena itu, keberhasilan nasionalisme Muhammadiyah perlu dilihat dari dampak nyata pengabdiannya kepada masyarakat. Sejauh mana pendidikan mampu mencerdaskan bangsa? Sejauh mana pelayanan sosial menjangkau masyarakat yang membutuhkan? Dan sejauh mana keberanian mengoreksi ketidakadilan benar-benar diwujudkan?\n\nPada akhirnya, mencintai Indonesia berarti ikut memperbaiki kehidupan masyarakat, menjaga persatuan, dan memperjuangkan kesejahteraan seluruh rakyat.\n\nMuhammadiyah memiliki tanggung jawab untuk terus menghidupkan nasionalisme yang berlandaskan nilai keislaman dan Pancasila. Nasionalisme yang tidak hanya menjaga Indonesia tetap bersatu, tetapi juga memastikan persatuan tersebut membawa bangsa menuju kehidupan yang adil, damai, dan berkemajuan.\n\nSebab, cinta tanah air yang sesungguhnya bukan hanya tentang bagaimana kita menjaga Indonesia, melainkan juga tentang bagaimana kita menjadikan Indonesia lebih baik bagi seluruh rakyatnya.\n\n***\n\n*) Oleh : Ilham Taufik Hidayat , Mahasiswa Teknik Kimia Universitas Muhammadiyah Jakarta.\n\n*) Tulisan Opini ini sepenuhnya adalah tanggungjawab penulis, tidak menjadi bagian tanggungjawab redaksi timesindonesia.co.id\n\n*) Kopi TIMES atau rubik opini di TIMES Indonesia untuk umum. Panjang naskah maksimal 4.000 karakter atau sekitar 600 kata.\n\n*) Sertakan nama penulis, profesi beserta Foto diri dan nomor telepon yang bisa dihubungi.\n\n*) Naskah dikirim ke https://kopi.times.co.id/\n\n*) Redaksi berhak tidak menayangkan opini yang dikirim."
   },
   {
-   "source": "timesindonesia",
+   "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Kisah Wawan Hidup Tiga Dekade Tanpa Listrik di Tengah Gemerlap Pembangunan Kota Tasikmalaya",
-   "link": "https://timesindonesia.co.id/peristiwa-daerah/620905/kisah-wawan-hidup-tiga-dekade-tanpa-listrik-di-tengah-gemerlap-pembangunan-kota-tasikmalaya",
-   "pubDate": "Fri, 04 Dec 2026 21:22:00 +0000",
-   "description": "Bagi Wawan dan keluarganya, mendapatkan penerangan listrik bukan perkara sederhana. Kebutuhan yang dianggap mendasar oleh sebagian orang itu masih menjadi sesuatu yang sulit dijangkau.",
-   "fetched_at": "2026-12-04T17:09:56+07:00",
+   "title": "25 Orang Tewas Usai Minum Miras Oplosan, Korban Bisa Terus Bertambah",
+   "link": "https://www.cnbcindonesia.com/news/20261204171716-4-791254/25-orang-tewas-usai-minum-miras-oplosan-korban-bisa-terus-bertambah",
+   "pubDate": "Sat, 05 Dec 2026 06:20:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2019/12/19/a869bf4d-9d1b-4e32-b91e-d7a4c981fa82_169.jpeg?w=1200&amp;q=90\"/> Setidaknya 25 orang tewas di Odisha, India, akibat konsumsi minuman keras palsu. Puluhan lainnya dirawat di rumah sakit. Penyidikan masih berlangsung.",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 15893,
-   "content": "Jarum jam menunjukkan pukul 18.10 WIB.\n\nSenja mulai tenggelam, menyisakan cahaya temaram di sebuah bedeng sederhana di kawasan Jalan Taman Pahlawan Paledang, RT 05/RW 05, Kelurahan Kahuripan, Kecamatan Tawang, Kota Tasikmalaya , Jawa Barat.\n\nSeorang lelaki berusia 61 tahun berjalan perlahan menuju sebuah sumur. Ia menimba air, kemudian menggunakannya untuk berwudu.\n\nSetelah itu, langkahnya berlanjut memasuki ruangan sempit yang menjadi tempat tinggalnya bersama keluarga.\n\nDi dalam ruangan, sebuah cempor menjadi satu-satunya sumber penerangan. Nyala apinya kecil, bergetar ketika udara bergerak, tetapi cukup untuk memperlihatkan kasur sederhana dengan beberapa tumpukan pakaian di atasnya.\n\nDi sisi lain ruangan, seorang anak mengenakan kaus dan sarung berdiri menghadap kiblat. Ia menunaikan salat Magrib. Sementara itu, lelaki tadi bersiap melaksanakan ibadah yang sama.\n\nTak ada lampu yang menyala. Tak ada cahaya dari bohlam yang menggantung di langit-langit. Hanya nyala cempor yang menemani keluarga itu menjalani aktivitas malam.\n\nLelaki tersebut bernama Wawan (61). Sudah tiga dekade lebih ia dan keluarganya menjalani kehidupan tanpa aliran listrik di tempat tinggal mereka.\n\nPemandangan itu terasa kontras dengan lingkungan di sekitarnya. Di kawasan yang sama, bangunan-bangunan permanen, gedung megah, dan hotel bertingkat berdiri dengan gemerlap lampu.\n\nNamun, hanya beberapa langkah dari suasana perkotaan tersebut, sebuah keluarga masih harus bertahan dengan penerangan seadanya.\n\nBagi sebagian besar warga kota, listrik mungkin merupakan kebutuhan yang nyaris tak pernah dipikirkan.\n\nLampu tinggal dinyalakan ketika malam datang. Televisi, kipas angin, dan perangkat elektronik lainnya menjadi bagian dari rutinitas sehari-hari.\n\nNamun, bagi Wawan dan keluarganya, mendapatkan penerangan listrik bukan perkara sederhana. Kebutuhan yang dianggap mendasar oleh sebagian orang itu masih menjadi sesuatu yang sulit dijangkau.\n\nWawan mengaku mulai menempati bedeng tersebut sejak 1996. Saat itu, situasi Kota Tasikmalaya masih menyisakan peristiwa aksi kerusuhan dan pembakaran sejumlah toko.\n\nBedeng yang ditempatinya merupakan bangunan milik sebuah pabrik aci bernama Engsun. Sejak saat itu, ia bersama istrinya, Cucu (62), membangun kehidupan sederhana di tempat tersebut.\n\n\" Abdi nempatan bedeng kagungan pabrik aci Engsun ti kawit taun 1996 sabada aksi dudurukan toko di Tasik (Saya telah menempati bangunan tersebut sejak peristiwa kerusuhan yang pernah terjadi di Kota Tasikmalaya pada 1996),\"kata Wawan ketika ditemui TIMES Indonesia , Jumat malam, 4 Desember 2026.\n\nSelama puluhan tahun, bedeng itu menjadi tempat berlindung, membesarkan anak-anak, sekaligus menyimpan berbagai cerita perjuangan keluarga.\n\nNamun, waktu seolah berjalan lebih cepat daripada perubahan kondisi tempat tinggal mereka. Hingga kini, penerangan listrik belum juga bisa dinikmati.\n\nBukan karena tidak membutuhkan listrik. Wawan memahami pentingnya penerangan untuk menunjang kehidupan keluarga, terlebih ketika anak-anak harus belajar pada malam hari.\n\nPersoalannya sederhana sekaligus rumit: tidak ada kemampuan ekonomi untuk membayar pemasangan dan biaya pemakaian listrik setiap bulan.\n\nPekerjaan sebagai kuli panggul tidak memberinya penghasilan yang cukup untuk memenuhi kebutuhan dasar keluarga, apalagi menyisihkan uang untuk memasang sambungan listrik.\n\nTubuh Wawan yang mulai menua masih menjadi tumpuan utama keluarga.\n\nSetiap ada pekerjaan, ia mengandalkan tenaga untuk mengangkat dan memindahkan karung-karung aci. Upah yang diterimanya hanya sekitar Rp500 untuk setiap karung.\n\nPekerjaan itu tidak selalu tersedia setiap hari. Ada kalanya ia mendapatkan pekerjaan, tetapi tidak jarang pula harus pulang tanpa membawa penghasilan.\n\nJika dihitung secara keseluruhan, pendapatan Wawan hanya sekitar Rp100.000 dalam satu minggu. Dalam sebulan, jumlahnya berkisar Rp400.000.\n\nAngka tersebut menjadi sumber penghidupan untuk memenuhi kebutuhan sehari-hari bersama istri, anak-anak, dan cucunya.\n\nKondisi itu semakin berat karena Wawan telah puluhan tahun mengidap penyakit kelenjar di bagian leher. Meski demikian, penyakit tersebut tidak membuatnya berhenti bekerja.\n\nIa tetap berusaha mencari nafkah, meskipun pekerjaan yang dilakukannya membutuhkan kekuatan fisik.\n\nDi tengah keterbatasan, Wawan tidak banyak mengeluh. Baginya, selama masih mampu menggerakkan tubuh dan mendapatkan pekerjaan, ia akan terus berusaha.\n\n\" Ya syukuran wae, Pak, tiasa hirup sareng pun anak, walaupun pas-pasan ,\" tuturnya.\n\nKalimat itu terdengar sederhana. Namun, di balik ungkapan syukur tersebut, tersimpan gambaran kehidupan keluarga yang harus mengatur setiap rupiah agar kebutuhan sehari-hari tetap terpenuhi.\n\nDi dalam bedeng yang sama, Cucu menjalani hari-hari sebagai seorang ibu sekaligus pendamping hidup Wawan. Usianya kini 62 tahun.\n\nSelama puluhan tahun, ia menyaksikan sendiri bagaimana suaminya berjuang memenuhi kebutuhan keluarga dengan pekerjaan yang tidak menentu.\n\nMereka memiliki lima anak yang masih menjadi bagian dari kehidupan keluarga, ditambah seorang cucu yang turut tinggal bersama mereka. Dua putra mereka telah dewasa.\n\nSalah satunya tinggal di bedeng yang tidak jauh dari tempat tinggal Wawan, sedangkan seorang lainnya menetap di luar kota.\n\nNamun, kebutuhan keluarga yang masih tinggal bersama tetap menjadi beban yang harus dipikirkan setiap hari.\n\nBagi Cucu, persoalan ekonomi bukan hanya membuat keluarga mereka kesulitan mendapatkan listrik. Pendidikan anak-anak pun ikut terdampak.\n\nIa menyebut, putri keempatnya, Ira Rasanti, hanya mampu menyelesaikan pendidikan sampai kelas VI sekolah dasar. Ira terpaksa berhenti sekolah setelah mengalami sakit panas yang dideritanya.\n\nSementara itu, anak-anak lainnya masih berusaha melanjutkan pendidikan. Yusuf Nugraha masih duduk di bangku SMP. Bima Aditia menempuh pendidikan kelas XI di SMK Ar Rohmah.\n\nSendy Wijaya duduk di kelas VIII MTs As Surur, sedangkan anak paling kecil, Samuyama Pranata, masih berada di kelas IV MI Cibaregbeg, Kota Tasikmalaya.\n\nBiaya pendidikan menjadi persoalan tersendiri bagi keluarga tersebut.\n\nCucu mengungkapkan, salah satu kebutuhan saat ini yang belum mampu mereka penuhi adalah pembayaran biaya praktik kerja lapangan (PKL) anaknya yang bersekolah di SMK.\n\n\"Bujeng-bujeng masang listrik, ieu oge biaya murangkalih teu acan kabayar Rp4,5 juta kanggo PKL pun anak anu sakola di SMK (Jangankan memikirkan pemasangan listrik, biaya pendidikan anak sebesar Rp4,5 juta saja masih menjadi beban yang belum terselesaikan),\" ujar Cucu.\n\nBagi keluarga dengan penghasilan sekitar Rp400.000 sebulan, angka tersebut tentu bukan jumlah kecil. Di sinilah kemiskinan memperlihatkan wajahnya yang lain.\n\nPersoalan ekonomi bukan sekadar tentang kemampuan membeli makanan atau memenuhi kebutuhan rumah tangga. Keterbatasan itu juga bisa memengaruhi kesempatan anak-anak untuk memperoleh pendidikan yang lebih baik.\n\nSelama lebih dari 30 tahun, keluarga Wawan menjalani kehidupan tanpa penerangan listrik. Ketika malam tiba, cempor menjadi pilihan untuk menerangi ruangan.\n\nCahaya yang dihasilkan tidak sebanding dengan lampu listrik, tetapi itulah yang selama ini mereka miliki.\n\nWawan dan Cucu tentu berharap suatu saat dapat menikmati penerangan seperti keluarga lainnya.\n\nKetika ditanya bagaimana jika ada orang baik atau dermawan yang bersedia membantu memasangkan listrik, Cucu menyambutnya dengan penuh harapan.\n\nNamun, harapan tersebut segera diikuti kekhawatiran lain. Mereka tidak yakin mampu membayar biaya pemakaian listrik setiap bulan.\n\n\" Alhamdulilah upami aya nu bade pangmasangkeun listrik mah, mung abot panginteun abdi kanggo sasihanana (Alhamdulilah jika ada pihak yang bersedia membantu pemasangan listrik. Namun, persoalan biaya bulanan tetap menjadi beban yang sulit),\" ungkap Cucu.\n\nPernyataan itu memperlihatkan persoalan akses listrik bagi keluarga miskin tidak selalu selesai dengan pemasangan sambungan baru.\n\nAda kebutuhan lanjutan yang juga harus diperhitungkan, yakni kemampuan keluarga untuk membayar pemakaian listrik secara berkelanjutan.\n\nTanpa dukungan yang sesuai dengan kondisi ekonomi, bantuan pemasangan listrik berpotensi hanya menyelesaikan satu bagian dari persoalan.\n\nPersoalan keluarga Wawan tidak berhenti pada ketiadaan listrik. Kondisi fisik tempat tinggal mereka juga memperlihatkan keterbatasan fasilitas dasar.\n\nBangunan yang ditempati lebih menyerupai bedeng atau saung sederhana. Ruangannya terbatas, dengan perabot rumah tangga seadanya.\n\nSalah satu bagian yang paling memprihatinkan adalah fasilitas mandi dan mencuci yang berada di depan rumah.\n\nTempat tersebut hanya berupa jamban sederhana dengan alas tanah. Tidak terlihat fasilitas sanitasi permanen sebagaimana umumnya rumah yang telah memiliki sarana MCK memadai.\n\nUntuk memberikan sedikit privasi, keluarga ini membuat area mandi dan mencuci menyerupai saung terbuka. Bagian dinding atau penutupnya hanya menggunakan karung bekas pupuk merek Pusri yang dipasang seadanya.\n\nKondisi itu memperlihatkan bagaimana keluarga Wawan harus memenuhi kebutuhan kebersihan diri di tengah keterbatasan sarana. Mandi, mencuci pakaian, dan keperluan sanitasi lainnya dilakukan dengan fasilitas yang jauh dari kondisi ideal.\n\nPadahal, sanitasi bukan semata-mata persoalan kenyamanan. Ketersediaan fasilitas mandi, cuci, dan kakus yang layak merupakan bagian penting dari kesehatan lingkungan dan pencegahan risiko penyakit.\n\nKondisi sanitasi yang tidak memadai dapat meningkatkan risiko pencemaran lingkungan dan gangguan kesehatan, terutama bagi anak-anak serta anggota keluarga yang rentan.\n\nBagi Wawan dan Cucu, membangun fasilitas MCK yang lebih layak masih menjadi sesuatu yang sulit diwujudkan. Kebutuhan makan, pendidikan anak, dan keperluan sehari-hari harus lebih dahulu dipenuhi.\n\nSementara itu, perbaikan tempat tinggal masih menunggu kemampuan ekonomi yang belum kunjung membaik.\n\nDi tengah kondisi ekonomi yang sulit, keluarga Wawan mengaku pernah beberapa kali menerima bantuan beras. Namun, bantuan tersebut tidak diterima setiap bulan.\n\nMereka juga pernah memperoleh bantuan uang melalui program untuk warga lanjut usia sekitar dua tahun lalu sebesar Rp900.000.\n\nBagi keluarga dengan penghasilan sangat terbatas, bantuan tersebut tentu berarti. Setidaknya, ada kebutuhan yang bisa sedikit terbantu.\n\nNamun, bantuan sesaat belum cukup untuk mengubah kondisi kehidupan mereka secara mendasar.\n\nAda persoalan lain yang membutuhkan perhatian, mulai dari akses listrik, sanitasi, tempat tinggal, hingga keberlanjutan pendidikan anak.\n\nPenelusuran melalui laman resmi Cek Bansos Kementerian Sosial di cekbansos.kemensos.go.id menunjukkan bahwa Wawan dan Cucu tidak tercatat sebagai penerima Program Keluarga Harapan (PKH).\n\nKondisi tersebut menarik untuk menjadi perhatian, mengingat keluarga ini mengaku memiliki pendapatan sekitar Rp400.000 per bulan dengan tanggungan anggota keluarga yang masih tinggal bersama.\n\nMeski demikian, status kepesertaan bantuan sosial perlu dipastikan melalui verifikasi dan pemutakhiran data oleh pemerintah.\n\nTidak tercatat sebagai penerima PKH tidak serta-merta berarti seseorang tidak memenuhi kriteria program, sebab penetapan penerima juga bergantung pada hasil pendataan, pemeringkatan kesejahteraan, serta persyaratan program yang berlaku.\n\nData Tunggal Sosial Ekonomi Nasional (DTSEN) menjadi salah satu instrumen penting dalam menentukan ketepatan sasaran program perlindungan sosial.\n\nKarena itu, kondisi keluarga Wawan perlu mendapat asesmen langsung dari perangkat wilayah dan instansi sosial terkait.\n\nKisah Wawan memperlihatkan bahwa kemiskinan tidak selalu bisa dipahami hanya melalui angka pendapatan. Di dalam sebuah keluarga, keterbatasan ekonomi bisa merambat ke berbagai aspek kehidupan.\n\nPenghasilan yang hanya sekitar Rp400.000 per bulan membuat keluarga ini kesulitan memenuhi kebutuhan dasar. Ketiadaan listrik menghambat kenyamanan dan aktivitas malam hari.\n\nSanitasi yang belum layak menghadirkan persoalan kesehatan lingkungan. Sementara itu, biaya pendidikan menjadi beban yang tidak mudah diselesaikan.\n\nKetika pendapatan tidak mencukupi, keluarga harus menentukan kebutuhan mana yang paling mendesak.\n\nDalam situasi demikian, kebutuhan untuk memperbaiki rumah, memasang listrik, atau membangun MCK yang layak sering kali harus dikesampingkan.\n\nPendidikan anak pun berisiko terganggu ketika keluarga tidak memiliki kemampuan untuk memenuhi biaya pendukung sekolah.\n\nPadahal, pendidikan merupakan salah satu jalan penting untuk memutus mata rantai kemiskinan antargenerasi.\n\nAnak-anak dari keluarga kurang mampu semestinya tetap memiliki kesempatan untuk belajar, mengembangkan kemampuan, dan memperoleh masa depan yang lebih baik.\n\nKarena itu, persoalan anak putus sekolah tidak cukup dilihat dari kemauan untuk belajar. Kondisi ekonomi keluarga, lingkungan tempat tinggal, serta dukungan sosial juga perlu menjadi bagian dari penanganan.\n\nPemerintah tentunya perlu memastikan status sosial ekonomi keluarga melalui mekanisme pemutakhiran DTSEN, sekaligus memeriksa kemungkinan akses terhadap program perlindungan sosial yang sesuai dengan kriteria.\n\nSelain itu, perlu dilakukan penilaian terhadap kelayakan bangunan, status penguasaan lahan, ketersediaan akses listrik, dan kondisi sanitasi.\n\nPersoalan pendidikan anak perlu ditangani melalui koordinasi dengan pihak sekolah dan instansi pendidikan.\n\nKhusus untuk biaya PKL yang disebut mencapai Rp4,5 juta, perlu ada penelusuran lebih lanjut agar anak tersebut tidak kehilangan kesempatan menyelesaikan pendidikannya hanya karena keterbatasan ekonomi keluarga.\n\nDi sisi lain, pemberdayaan ekonomi keluarga juga penting dilakukan.\n\nBantuan sosial memang diperlukan untuk menjaga keberlangsungan hidup, tetapi peningkatan kemampuan ekonomi melalui akses pekerjaan, pelatihan keterampilan, dan program pemberdayaan dapat membuka peluang agar keluarga lebih mandiri.\n\nPenanganan kemiskinan tidak berhenti pada pemberian bantuan sementara, tetapi diarahkan pada perbaikan kualitas hidup secara berkelanjutan.\n\nMalam semakin larut ketika cahaya cempor kembali menjadi penerang utama di dalam bedeng Wawan. Di luar sana, lampu-lampu bangunan dan hotel bertingkat tetap menyala.\n\nAktivitas perkotaan terus bergerak, sementara keluarga kecil itu menjalani malam dengan segala keterbatasannya.\n\nWawan mungkin tidak memiliki banyak pilihan untuk mengubah keadaan. Dengan tubuh yang mulai menua dan penyakit yang telah lama dideritanya, ia tetap berusaha mengangkat karung-karung aci demi mendapatkan upah.\n\nCucu pun terus mendampingi, mengatur kebutuhan keluarga, dan berharap anak-anaknya tetap bisa bersekolah. Bagi mereka, listrik bukan sekadar fasilitas rumah tangga.\n\nIa adalah kebutuhan yang selama puluhan tahun belum mampu dijangkau. Sanitasi sehat, rumah layak, dan pendidikan yang terjamin juga masih menjadi harapan.\n\nKisah Wawan bukan semata-mata cerita tentang sebuah bedeng tanpa listrik. Di balik bangunan sederhana itu terdapat persoalan kesejahteraan yang lebih luas: kemiskinan, keterbatasan akses terhadap layanan dasar, persoalan sanitasi, dan keberlanjutan pendidikan anak.\n\nDi tengah geliat pembangunan Kota Tasikmalaya, potret kehidupan seperti ini menjadi pengingat bahwa kemajuan sebuah kota tidak cukup diukur dari banyaknya gedung baru, hotel bertingkat, jalan yang diperbaiki, atau pusat-pusat kegiatan ekonomi.\n\nKemajuan juga harus tercermin dari kemampuan pemerintah memastikan setiap warga memperoleh akses terhadap kebutuhan dasar.\n\nSebab, kesejahteraan bukan hanya tentang seberapa tinggi bangunan yang berdiri di sebuah kota, melainkan juga tentang bagaimana kehidupan masyarakat paling rentan mendapatkan perhatian.\n\nDi sebuah bedeng sederhana di kawasan Paledang, Wawan masih menunggu malam-malam yang lebih terang. Bukan hanya terang oleh nyala lampu, tetapi juga oleh hadirnya kesempatan untuk hidup lebih layak bagi dirinya, istri, dan anak-anaknya. (*)"
+   "content_chars": 1592,
+   "content": "25 Orang Tewas Usai Minum Miras Oplosan, Korban Bisa Terus Bertambah\n\nJakarta, CNBC Indonesia - Sedikitnya 25 orang tewas di Negara Bagian Odisha, India timur, setelah diduga mengonsumsi minuman keras (miras) palsu alias oplosan. Insiden tersebut juga menyebabkan puluhan orang lainnya harus menjalani perawatan di rumah sakit.\n\nMengutip Reuters, Jumat (4/12/2026), pejabat pemerintah setempat mengatakan sedikitnya 36 orang telah dilarikan ke rumah sakit. Sumber di rumah sakit menyebut jumlah korban meninggal dunia berpotensi bertambah lantaran sejumlah pasien masih dalam kondisi kritis.\n\nMenteri Cukai Odisha, Prithiviraj Harichandan, mengonfirmasi jumlah korban meninggal dunia tersebut. Namun, pihak berwenang masih melakukan penyelidikan untuk memastikan penyebab kematian para korban.\n\nPejabat senior Distrik Balasore, Odisha, Suryawanshi Mayur Vikas, mengungkapkan penyelidikan tidak hanya berfokus pada minuman beralkohol, tetapi juga makanan yang dikonsumsi para korban.\n\n\"Ada informasi bahwa orang-orang ini biasa mengonsumsi alkohol secara rutin, tetapi selain itu, mereka juga mengonsumsi sejumlah makanan di wilayah setempat,\" kata Vikas kepada Reuters.\n\nMenurutnya, tim medis yang menyelidiki insiden tersebut tengah mendalami kedua kemungkinan itu. Sementara itu, sebanyak tujuh orang telah ditahan terkait kasus tersebut.\n\nKasus kematian akibat konsumsi minuman beralkohol yang diproduksi secara ilegal bukan hal baru di India. Insiden semacam ini kerap terjadi, terutama di luar kawasan perkotaan, di mana banyak masyarakat tidak mampu membeli minuman beralkohol bermerek."
   },
   {
    "source": "cnbcindonesia",
@@ -558,7 +571,7 @@
    "link": "https://www.cnbcindonesia.com/mymoney/20261204214636-72-791302/indonesia-dorong-3-agenda-prioritas-demi-lindungi-kawasan-ini",
    "pubDate": "Fri, 04 Dec 2026 21:59:00 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/04/pertemuan-tingkat-menteri-ke-10-coral-triangle-initiative-on-coral-reefs-fisheries-and-food-security-cti-cff-1796396283885_169.jpeg?w=1200&amp;q=90\"/> Pemerintah Indonesia dorong tiga agenda utama dalam melindungi Segitiga Terumbu Karang di pertemuan CTI-CFF.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -573,7 +586,7 @@
    "link": "https://www.cnbcindonesia.com/news/20261204173025-4-791259/as-mendadak-kirim-500-pasukan-asing-ke-gaza-mau-apa",
    "pubDate": "Fri, 04 Dec 2026 21:58:00 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/02/20/anggota-pasukan-keamanan-israel-berjaga-di-dekat-pos-pemeriksaan-qalandia-saat-warga-palestina-menuju-kompleks-al-aqsa-yang-ju-1771587823040_169.jpeg?w=1200&amp;q=90\"/> Militer AS rencanakan pengerahan 500 pasukan ke Gaza pada Januari. Namun, misi ini dinilai samar dan tidak cukup membantu warga Palestina yang menderita.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -588,7 +601,7 @@
    "link": "https://www.cnbcindonesia.com/news/20261204213303-4-791300/dua-ekskavator-dikerahkan-untuk-kebut-perbaikan-tanggul-sungai-sibam",
    "pubDate": "Fri, 04 Dec 2026 21:47:22 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/04/dok-pemkot-pekanbaru-1796395111282_169.jpeg?w=1200&amp;q=90\"/> Pemerintah Kota Pekanbaru perbaiki tanggul Sungai Sibam yang jebol dengan dua ekskavator. Wali Kota Agung Nugroho minta penanganan cepat untuk warga terdampak.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -603,7 +616,7 @@
    "link": "https://www.cnbcindonesia.com/news/20261204193848-4-791291/temukan-logam-tanah-jarang-us--200-miliar-ri-bidik-investor-global",
    "pubDate": "Fri, 04 Dec 2026 21:40:05 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/03/new-asia-forum-2026-1796266776356_169.png?w=1200&amp;q=90\"/> Presiden Prabowo Subianto menyatakan, satu temuan cadangan logam tanah jarang diperkirakan bernilai US$ 200 miliar.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -612,13 +625,13 @@
    "content": "Temukan Logam Tanah Jarang US$ 200 Miliar, RI Bidik Investor Global\n\nJakarta, CNBC Indonesia - Presiden RI Prabowo Subianto membeberkan bahwa Indonesia telah menemukan cadangan kekayaan sumber daya alam (SDA) baru, berupa emas, tembaga hingga logam tanah jarang (LTJ). Bahkan, temuan cadangan tersebut bernilai fantastis.\n\nPrabowo menyatakan, satu temuan cadangan logam tanah jarang diperkirakan bernilai US$ 200 miliar atau sekitar Rp 3.680 triliun (kurs Rp 18.400 per US$).\n\nHal itu disampaikan Prabowo dalam pidatonya di New Asia Forum 2026 di Nusa Dua, Bali, Kamis (3/12/2026).\n\n\"Kita terus menemukan cadangan kekayaan alam baru: emas, tembaga, logam tanah jarang, antimon, dan gas. Satu temuan saja baru-baru ini bernilai lebih dari US$ 200 miliar. Cadangan tembaga dan emas di lokasi lain bernilai US$ 300 miliar. Potensi kita luar biasa besar,\" terang Prabowo.\n\nMenteri Koordinator Bidang Hilirisasi dan Energi sekaligus Menteri Energi dan Sumber Daya Mineral (ESDM) Bahlil Lahadalia, yang turut mendampingi Presiden di NAF 2026, terus mendorong arah kebijakan tersebut.\n\nDalam paparannya di Lemhannas RI, Jakarta, sehari sebelumnya, Rabu (2/12/2026), Bahlil menegaskan bahwa kekayaan alam Indonesia harus dikelola untuk membangun kekuatan industri nasional.\n\n\"Barang sudah ada. Allah sudah kasih, Tuhan sudah kasih,\" ujar Bahlil.\n\nMenurut Bahlil, kunci untuk mengoptimalkan kekayaan tersebut terletak pada tiga hal, yaitu investasi, teknologi, dan kemauan politik (political will).\n\nIa mencontohkan pengalaman negara-negara yang lebih dulu maju melalui industrialisasi. Inggris pada abad ke-16 melarang ekspor wol mentah sehingga industri tekstilnya berkembang pesat dan menjadi pionir revolusi industri. Amerika Serikat menerapkan bea masuk impor hingga 40% pada abad ke-19 untuk melindungi industri dalam negerinya. Jepang menguasai lebih dari 50% pasar semikonduktor dunia pada 1990-an dengan mewajibkan alih teknologi dari perusahaan global.\n\nChina menempuh jalan serupa untuk logam tanah jarang. Sejak 1990-an, China menerapkan kuota dan pajak ekspor untuk logam tanah jarang mentah. Kini sekitar 90% logam tanah jarang dunia diolah di China, dan komoditas tersebut menjadi alat tawar dalam percaturan geopolitik global."
   },
   {
-   "source": "cnbcindonesia",
+   "source": "cnbcindonesia2",
    "getter": "auto",
    "title": "Kemendagri Tegaskan Rencana Insentif Fiskal Rp 1 T Bukan buat MBG",
    "link": "https://www.cnbcindonesia.com/lifestyle/20261204212930-33-791299/kemendagri-tegaskan-rencana-insentif-fiskal-rp-1-t-bukan-buat-mbg",
    "pubDate": "Fri, 04 Dec 2026 21:34:00 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/04/menteri-dalam-negeri-muhammad-tito-karnavian-1796394814576_169.jpeg?w=1200&amp;q=90\"/> Mendagri Tito Karnavian menegaskan anggaran Rp1 triliun untuk insentif fiskal Pemda bukan hanya untuk program MBG, melainkan apresiasi kinerja daerah.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -627,13 +640,13 @@
    "content": "Kemendagri Tegaskan Rencana Insentif Fiskal Rp 1 T Bukan buat MBG\n\nJakarta, CNBC Indonesia - Menteri Dalam Negeri Muhammad Tito Karnavian menegaskan, rencana anggaran insentif fiskal sebesar Rp1 triliun bagi pemerintah daerah (Pemda) berprestasi bukan diperuntukkan khusus bagi pelaksanaan program Makan Bergizi Gratis (MBG). Insentif tersebut merupakan bentuk apresiasi pemerintah terhadap capaian kinerja Pemda di berbagai bidang pembangunan dan pelayanan publik.\n\nPenegasan tersebut sekaligus meluruskan informasi yang berkembang di masyarakat seolah-olah anggaran Rp1 triliun hanya diperuntukkan bagi daerah yang berhasil melaksanakan program MBG. Padahal, pemberian insentif tersebut merupakan bagian dari mekanisme apresiasi pemerintah terhadap capaian kinerja daerah yang telah berjalan selama ini.\n\n\"Jadi tidak benar Rp1 triliun hanya diberikan untuk reward penyelenggaraan MBG. Saya tidak pernah membuat pernyataan bahwa akan diberikan insentif fiskal daerah Rp1 T khusus untuk program MBG. Sepertinya ada media yang mengutip pernyataan saya tidak seutuhnya alias sepotong saja sehingga yang berkomentar juga menjadi tidak tepat,\" jelas dia dalam keterangannya dikutip, Jumat (4/12/2026).\n\nDia menjelaskan, insentif fiskal yang dikenal sebagai Dana Insentif Daerah (DID) selama ini dikelola oleh Kementerian Keuangan (Kemenkeu). Kebijakan tersebut dimaksudkan untuk mendorong para kepala daerah bersaing sehat meraih prestasi di berbagai bidang guna memajukan daerah masing-masing sekaligus mendukung keberhasilan program nasional.\n\nKhusus pada 2026, Kemenkeu memberikan kesempatan kepada Kementerian Dalam Negeri (Kemendagri) untuk melaksanakan pemberian insentif tersebut dengan alokasi anggaran sebesar Rp672 miliar. Kemendagri kemudian melaksanakannya melalui ajang Apresiasi Pemerintah Daerah Berprestasi 2026 yang digelar dalam tiga gelombang di enam regional.\n\nMelalui ajang tersebut, Kemendagri memberikan penghargaan sekaligus insentif kepada daerah berdasarkan capaian kinerja pada berbagai kategori penilaian. Untuk setiap kategori penilaian, juara pertama mendapatkan tambahan insentif fiskal untuk Anggaran Pendapatan dan Belanja Daerah (APBD) sebesar Rp3 miliar, juara kedua sebesar Rp2 miliar, dan juara ketiga sebesar Rp1 miliar.\n\nIndikator penilaian tersebut antara lain mencakup pengendalian inflasi, penurunan tingkat pengangguran, pembiayaan kreatif (creative financing), penanggulangan kemiskinan, serta penurunan prevalensi stunting. Selain itu, penilaian mencakup pengelolaan sampah dan lingkungan yang Aman, Sehat, Resik, dan Indah (ASRI), akses dan kualitas layanan kesehatan, akses penduduk terhadap layanan pendidikan, serta implementasi Program Tiga Juta Rumah.\n\nPenyelenggaraan layanan administrasi kependudukan dan pencatatan sipil (Dukcapil), pertumbuhan ekonomi, hingga kekompakan Forum Koordinasi Pimpinan Daerah (Forkopimda) juga menjadi indikator penilaian.\n\nTito menjelaskan, bahwa mulai tahun depan, dukungan Pemda terhadap penyelenggaraan program MBG di daerah akan menjadi salah satu indikator tambahan dalam penilaian kinerja Pemda. Hal ini dimaksudkan untuk mendorong keterlibatan aktif Pemda dalam menyukseskan program prioritas nasional tersebut.\n\nTerlebih, saat ini kepala daerah telah diberikan kewenangan untuk turut mengawasi penyelenggaraan program MBG. Hal tersebut diatur melalui Surat Edaran (SE) Mendagri Nomor 400.5/8545/SJ tentang Pelaksanaan Inspeksi dan Penilaian Kesesuaian Satuan Pelayanan Pemenuhan Gizi (SPPG) di Daerah.\n\nBerdasarkan hasil inspeksi tersebut, kepala daerah diberikan kewenangan untuk memberikan penilaian atas kelaikan operasional SPPG dengan mencantumkan hasil pemeriksaan berdasarkan kategori, yakni layak dilanjutkan, layak dilanjutkan dengan perbaikan, atau tidak dilanjutkan.\n\n\"Mereka juga dapat memberikan masukan atas pelayanan MBG di daerah masing-masing. Ini merupakan kemajuan dalam memastikan MBG tepat sasaran dan berdampak bagi masyarakat,\" tandasnya."
   },
   {
-   "source": "cnbcindonesia",
+   "source": "cnbcindonesia2",
    "getter": "auto",
    "title": "BRI Wealth Dialogues 2026 Kupas Kiat Kelola Kekayaan dan Hidup Sejahtera",
    "link": "https://www.cnbcindonesia.com/news/20261204212547-4-791298/bri-wealth-dialogues-2026-kupas-kiat-kelola-kekayaan-hidup-sejahtera",
    "pubDate": "Fri, 04 Dec 2026 21:30:39 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/24/dok-bri-1795512357586_169.png?w=1200&amp;q=90\"/> BRI Wealth Dialogues 2026 akan membahas pengelolaan kekayaan dan kesejahteraan jangka panjang bagi generasi penerus.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -648,7 +661,7 @@
    "link": "https://www.cnbcindonesia.com/news/20261204172159-4-791255/lalu-lintas-truk-besar-dibatasi-saat-nataru-kecuali-angkut-barang-ini",
    "pubDate": "Fri, 04 Dec 2026 21:20:00 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2025/05/19/truk-melintas-di-jalan-tol-lingkar-luar-jakarta-1952025-rencana-pemerintah-untuk-menertibkan-truk-over-dimension-over-load-odo-1747650970944_169.jpeg?w=1200&amp;q=90\"/> Kemenhub atur angkutan barang selama Nataru. Pembatasan tak berlaku untuk truk besar yang mengangkut barang ini.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -659,42 +672,11 @@
   {
    "source": "cnbcindonesia2",
    "getter": "auto",
-   "title": "Kim Jong Un Makin Ngeri, Kapal Selam Nuklir Pertama Korut Hampir Jadi",
-   "link": "https://www.cnbcindonesia.com/news/20261204174811-4-791268/kim-jong-un-makin-ngeri-kapal-selam-nuklir-pertama-korut-hampir-jadi",
-   "pubDate": "Fri, 04 Dec 2026 21:10:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/03/06/pemimpin-korea-utara-kim-jong-un-mengawasi-uji-peluncuran-rudal-yang-dilakukan-oleh-kapal-perusak-angkatan-laut-choe-hyon-sela-1772777987492_169.jpeg?w=1200&amp;q=90\"/> Korea Utara hampir menyelesaikan kapal selam nuklir pertamanya, meningkatkan potensi kekuatan militer. Intelijen Korsel terus memantau perkembangan ini.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3480,
-   "content": "Kim Jong Un Makin Ngeri, Kapal Selam Nuklir Pertama Korut Hampir Jadi\n\nJakarta, CNBC Indonesia - Korea Utara (Korut) selangkah lebih dekat untuk merampungkan pembangunan kapal selam bertenaga nuklir pertamanya. Para analis menilai keberadaan kapal selam jenis baru ini berpotensi membuat kekuatan nuklir Pyongyang jauh lebih sulit dideteksi.\n\nMengutip Reuters, Jumat (4/12/2026), Badan Intelijen Pertahanan Seoul (DIA) menyatakan bahwa bagian eksterior kapal selam tersebut yang terlihat dari luar telah memasuki tahap akhir konstruksi. Penilaian intelijen militer ini diungkapkan kepada publik pada Jumat oleh anggota parlemen oposisi Korsel, Yu Yong-weon.\n\nSebelumnya, pemimpin Korea Utara Kim Jong Un sempat meninjau langsung kapal selam berbobot 8.700 ton yang tengah dibangun tersebut bersama putrinya pada Desember 2025 lalu. Kala itu, media pemerintah KCNA merilis sejumlah foto yang memperlihatkan konstruksi lambung kapal tersebut sudah jauh lebih maju dibandingkan saat kunjungan Kim sebelumnya pada Maret 2025.\n\nKendati bagian luarnya hampir selesai, intelijen militer Seoul dalam rilis pers kantor Yu menegaskan bahwa belum dapat dipastikan apakah reaktor nuklir yang berfungsi sudah terpasang di dalam kapal atau kapan armada tersebut akan dikerahkan. Badan yang berada di bawah Kementerian Pertahanan Korsel itu menambahkan bahwa Seoul dan Amerika Serikat (AS) terus memantau ketat program tersebut, termasuk kemungkinan adanya bantuan teknologi dari Rusia.\n\nSekretaris Jenderal Korea Defense and Security Forum, Shin Jong-woo, mengamati bahwa komponen-komponen yang sempat ditampilkan oleh Korea Utara tampaknya mencakup peralatan pelindung radiasi yang dirancang untuk reaktor berukuran kecil. Ia pun memperkirakan Pyongyang akan segera melakukan uji coba krusial sebelum mengoperasikan kapal selam tersebut sekitar pertengahan tahun depan.\n\n\"Pengujian reaktor tampaknya sudah di depan mata,\" kata Shin.\n\nMeski demikian, Shin menilai belum ada bukti yang cukup untuk memastikan apakah Rusia benar-benar telah memasok teknologi kapal selam nuklir kepada Pyongyang, walau kemungkinan tersebut tidak dapat dikesampingkan sepenuhnya. Di sisi lain, pihak Kremlin sebelumnya telah membantah maupun menolak berkomentar ketika ditanya mengenai dugaan bantuan teknologi militer Rusia kepada Korea Utara.\n\nSebagai informasi, Korea Utara meresmikan ambisinya untuk memiliki kapal selam bertenaga nuklir sebagai bagian dari rencana pengembangan persenjataan lima tahun yang diumumkan pada 2021.\n\nBerbeda dengan kapal selam bertenaga konvensional, kapal selam bertenaga nuklir mampu tetap menyelam di bawah permukaan laut dalam jangka waktu yang sangat lama sehingga lebih sulit dilacak dan memberi Pyongyang platform senjata dengan daya tahan tinggi.\n\nAdapun pejabat Korsel awal tahun ini menyatakan Seoul juga tengah menjalankan program serupa dengan target meluncurkan kapal selam bertenaga nuklir pertamanya pada pertengahan dekade 2030-an.\n\nSelain perkembangan kapal selam nuklir, anggota parlemen Yu turut membeberkan laporan intelijen militer Seoul mengenai nasib pasukan Korea Utara yang dikirim untuk membantu Rusia dalam konflik melawan Ukraina.\n\n\"Lebih dari 6.100 tentara Korea Utara yang dikerahkan ke Rusia telah tewas atau terluka sejak Oktober 2024, termasuk lebih dari 2.000 kematian, sementara sekitar 9.000 tentara Korea Utara saat ini tengah menjalankan operasi pengamanan perbatasan di wilayah Kursk, Rusia,\" ungkap laporan intelijen militer Seoul tersebut."
-  },
-  {
-   "source": "cnbcindonesia2",
-   "getter": "auto",
-   "title": "Sejarah Baru, Pengadilan Jepang Akui Pernikahan Sesama Jenis",
-   "link": "https://www.cnbcindonesia.com/news/20261204173715-4-791264/sejarah-baru-pengadilan-jepang-akui-pernikahan-sesama-jenis",
-   "pubDate": "Fri, 04 Dec 2026 20:50:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/04/japan-lgbtmarriage-1796381267909_169.jpeg?w=1200&amp;q=90\"/> Pengadilan Jepang akui pernikahan sesama jenis luar negeri, menetapkan preseden hukum. Keputusan ini memberikan perlindungan bagi kaum LGBTQ di Jepang.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
-   "categories": [
-    "hukum-kriminal",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 2808,
-   "content": "Sejarah Baru, Pengadilan Jepang Akui Pernikahan Sesama Jenis\n\nJakarta, CNBC Indonesia - Pengadilan keluarga di Jepang secara resmi mengakui pernikahan sesama jenis yang dilangsungkan di luar negeri. Menurut tim kuasa hukum pasangan terkait, keputusan bersejarah ini berpotensi menjadi putusan pertama dari jenisnya sekaligus menetapkan preseden hukum bagi pernikahan serupa di masa depan.\n\nMengutip Reuters, Jumat (4/12/2026), putusan tersebut dijatuhkan setelah pemerintah kota Amagasaki di Prefektur Hyogo menolak pemberitahuan pernikahan yang diajukan pada tahun 2023 oleh warga negara Jepang, Rei Watanabe-Prosper, bersama pasangannya yang berkewarganegaraan Prancis, Coralie Watanabe-Prosper, yang sebelumnya telah menikah di Prancis pada tahun 2018.\n\nSebagai informasi, Jepang merupakan satu-satunya negara anggota Kelompok Tujuh (G7) yang belum mengakui pernikahan sesama jenis secara hukum.\n\nKonstitusi Jepang merujuk pernikahan sebagai ikatan antara \"kedua jenis kelamin\" dan menyebutkan \"hak yang sama antara suami dan istri\", sehingga legalisasi pernikahan sesama jenis memerlukan perubahan terhadap undang-undang yang berlaku saat ini.\n\nDemi mendapatkan pengakuan hukum sebagai sebuah keluarga di Jepang yang merupakan negara asal Rei, pasangan tersebut akhirnya menempuh jalur hukum pada tahun 2023.\n\nBerdasarkan salinan putusan tertulis yang dilihat Reuters, Pengadilan Keluarga Kobe cabang Amagasaki pada Selasa (1/12/2026) memutuskan bahwa pernikahan mereka sah secara hukum di bawah peraturan Jepang, serta mewajibkan wali kota Amagasaki untuk menerima pemberitahuan pernikahan mereka.\n\nSalah satu anggota tim hukum pasangan tersebut, Takeru Ito, menyampaikan kepada Reuters bahwa putusan ini diyakini sebagai yang pertama di Jepang yang mengakui pernikahan sesama jenis di luar negeri sebagai sah di bawah undang-undang pendaftaran keluarga negara tersebut.\n\n\"Putusan ini merupakan keputusan terobosan yang menawarkan perlindungan hukum bagi kaum LGBTQ yang selama ini menghadapi isolasi dan marginalisasi,\" kata Ito.\n\nIto menjelaskan bahwa keputusan tersebut didasarkan pada pengakuan hakim bahwa pernikahan pasangan itu telah memenuhi seluruh persyaratan hukum di bawah undang-undang Prancis. Selain itu, pernikahan tersebut juga dinilai tidak melanggar persyaratan pernikahan berdasarkan Kitab Undang-Undang Hukum Perdata Jepang.\n\nKendati demikian, pertarungan hukum kasus ini belum sepenuhnya berakhir karena putusan tersebut masih terbuka untuk upaya banding segera dari pihak pemerintah kota. Anggota tim kuasa hukum pasangan lainnya, Shuichi Yoshida, menyatakan bahwa pihaknya tengah bersiap menghadapi langkah perlawanan hukum lanjutan.\n\n\"Putusan ini masih dapat langsung diajukan banding dan kami tengah bersiap menghadapi tantangan hukum dari pihak pemerintah kota,\" ujar Yoshida."
-  },
-  {
-   "source": "cnbcindonesia2",
-   "getter": "auto",
    "title": "2 Raja Kripto Pinjamkan Rp7,1 Triliun ke Trump Media, Bayar Utang BTC",
    "link": "https://www.cnbcindonesia.com/tech/20261204092050-37-791121/2-raja-kripto-pinjamkan-rp71-triliun-ke-trump-media-bayar-utang-btc",
    "pubDate": "Fri, 04 Dec 2026 20:40:00 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/07/06/jadi-presiden-terkaya-as-segini-total-kekayaan-trump-1783336850950_169.jpeg?w=1200&amp;q=90\"/> Coinbase dan Blockchain.com memberikan pinjaman US$450 juta kepada Trump Media untuk melunasi utang.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -709,7 +691,7 @@
    "link": "https://www.cnbcindonesia.com/news/20261204191426-4-791289/generasi-muda-jadi-sasaran-regenerasi-pengguna-kebaya",
    "pubDate": "Fri, 04 Dec 2026 20:24:27 +0700",
    "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/04/dok-kabupaten-jepara-1796386657730_169.jpeg?w=1200&amp;q=90\"/> Perempuan Berkebaya Indonesia Jepara luncurkan program pelestarian kebaya untuk generasi muda. Fokus pada edukasi dan kolaborasi untuk keberlanjutan budaya.",
-   "fetched_at": "2026-12-04T17:09:55+07:00",
+   "fetched_at": "2026-12-04T23:56:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -724,7 +706,7 @@
    "link": "https://partainasdem.id/2026/12/04/prananda-ajak-anak-muda-jalani-politik-dengan-sukacita/",
    "pubDate": "Fri, 04 Dec 2026 12:06:04 +0000",
    "description": "JAKARTA (4 Desember): Ketua Umum Garda Pemuda NasDem Prananda Surya Paloh mengajak generasi muda memandang politik sebagai ruang yang terbuka, dinamis, dan menyenangkan. Menurutnya, politik tidak harus selalu dijalankan dengan cara yang kaku dan formal. Pesan tersebut disampaikan Prananda dalam pelantikan Pengurus DPP Garda Pemuda NasDem masa bakti 2026-2031 di Ballroom NasDem Tower, Jakarta Pusat, [&#8230;]",
-   "fetched_at": "2026-12-04T17:09:49+07:00",
+   "fetched_at": "2026-12-04T23:56:24+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -739,7 +721,7 @@
    "link": "https://partainasdem.id/2026/12/04/perbaikan-pelayanan-publik-tidak-boleh-setengah-hati/",
    "pubDate": "Fri, 04 Dec 2026 04:10:00 +0000",
    "description": "JAKARTA (4 Desember): Wakil Ketua MPR RI Lestari Moerdijat menegaskan bahwa pemberantasan pungutan liar di pelayanan publik tidak cukup dengan menindak pelaku di tingkat bawah. Menurutnya, pungli adalah gejala dari sistem pelayanan yang belum transparan, sehingga perbaikan harus menyentuh akar persoalan: kepastian prosedur, keterbukaan biaya, dan pengawasan yang berjenjang. “Negara tidak boleh hanya hadir di [&#8230;]",
-   "fetched_at": "2026-12-04T17:09:49+07:00",
+   "fetched_at": "2026-12-04T23:56:24+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -754,7 +736,7 @@
    "link": "https://partainasdem.id/2026/12/04/irma-suryani-perjuangkan-status-khusus-satpam-rsj-duren-sawit/",
    "pubDate": "Fri, 04 Dec 2026 03:08:00 +0000",
    "description": "JAKARTA (4 Desember): Kapoksi Partai NasDem Komisi IX DPR RI, Irma Suryani, menerima audiensi Ikatan Persaudaraan Satpam Rumah Sakit Jiwa (RSJ) Duren Sawit. Dalam pertemuan tersebut, para satpam menyampaikan aspirasi agar pekerjaan mereka mendapat pengakuan dan perlakuan khusus, mengingat risiko serta tanggung jawabnya berbeda dengan satuan pengamanan pada umumnya. Irma menilai tugas pengamanan di rumah [&#8230;]",
-   "fetched_at": "2026-12-04T17:09:49+07:00",
+   "fetched_at": "2026-12-04T23:56:24+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -769,7 +751,7 @@
    "link": "https://partainasdem.id/2026/12/04/paulman-seluruh-kader-nasdem-harus-jadi-agen-perubahan/",
    "pubDate": "Thu, 03 Dec 2026 22:10:00 +0000",
    "description": "JAKARTA (4 Desember): Seluruh kader Partai NasDem harus mengambil peran sebagai agen perubahan. Penguatan partai tidak bisa hanya bertumpu pada segelintir pengurus, tetapi membutuhkan keterlibatan seluruh kader hingga tingkat akar rumput. Hal itu disampaikan Ketua DPD Partai NasDem Kabupaten Minahasa Selatan, Paulman Stevanus Runtuwene, saat mengikuti NasDem Tower Tour di NasDem Tower, Jakarta, Kamis (3/12). [&#8230;]",
-   "fetched_at": "2026-12-04T17:09:49+07:00",
+   "fetched_at": "2026-12-04T23:56:24+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -784,7 +766,7 @@
    "link": "https://partainasdem.id/2026/12/03/kuota-2-disabilitas-dalam-formasi-seleksi-asn-jangan-hanya-formalitas/",
    "pubDate": "Thu, 03 Dec 2026 04:27:00 +0000",
    "description": "JAKARTA (3 Desember): Wakil Ketua MPR RI Lestari Moerdijat mendesak pemerintah dan panitia seleksi penerimaan aparatur sipil negara (ASN) memastikan kuota minimal 2% formasi bagi penyandang disabilitas benar-benar terisi, bukan sekadar tercantum dalam dokumen perencanaan. Menurutnya, alokasi yang diamanatkan Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas itu harus dieksekusi secara nyata di setiap seleksi [&#8230;]",
-   "fetched_at": "2026-12-04T17:09:49+07:00",
+   "fetched_at": "2026-12-04T23:56:24+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -795,17 +777,136 @@
   {
    "source": "forestinsights",
    "getter": "auto",
+   "title": "Indonesia Susun Peta Jalan Ilmiah Cegah Karhutla",
+   "link": "https://forestinsights.id/indonesia-susun-peta-jalan-ilmiah-cegah-karhutla/?utm_source=rss&utm_medium=rss&utm_campaign=indonesia-susun-peta-jalan-ilmiah-cegah-karhutla",
+   "pubDate": "Fri, 04 Dec 2026 23:52:40 +0000",
+   "description": "<p>Kementerian Kehutanan tengah menyusun strategi yang lebih komprehensif untuk mencegah kebakaran hutan dan lahan (karhutla) pada 2027. Upaya ini melibatkan para ilmuwan, instansi pemerintah, masyarakat lokal, dan aparat penegak hukum guna memperkuat pencegahan dini serta penanganan kebakaran. Menteri Kehutanan Raja Juli Antoni telah membentuk Panel Pakar Kebakaran Hutan dan Lahan yang terdiri atas akademisi dan [&#8230;]</p>\n<p>The post <a href=\"https://forestinsights.id/indonesia-susun-peta-j",
+   "fetched_at": "2026-12-04T23:56:20+07:00",
+   "categories": [
+    "hukum-kriminal",
+    "kebakaran",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 5950,
+   "content": "Kementerian Kehutanan tengah menyusun strategi yang lebih komprehensif untuk mencegah kebakaran hutan dan lahan (karhutla) pada 2027. Upaya ini melibatkan para ilmuwan, instansi pemerintah, masyarakat lokal, dan aparat penegak hukum guna memperkuat pencegahan dini serta penanganan kebakaran.\n\nMenteri Kehutanan Raja Juli Antoni telah membentuk Panel Pakar Kebakaran Hutan dan Lahan yang terdiri atas akademisi dan peneliti dari sejumlah perguruan tinggi serta lembaga penelitian. Panel tersebut bertugas meninjau dan menyempurnakan peta jalan pencegahan karhutla pemerintah untuk 2027 agar rekomendasinya dapat diterapkan, berbasis bukti ilmiah, dan efektif di lapangan.\n\nDalam pertemuan perdana panel di Jakarta pada 1 Desember, Raja Juli meminta para pakar memberikan penilaian mendalam serta masukan kritis. Ia menegaskan bahwa kebijakan pemerintah perlu diuji dari sisi objektivitas dan kelayakannya agar kebakaran yang terjadi tahun ini tidak terulang.\n\nPanel tersebut melibatkan para ahli dari tujuh perguruan tinggi di Indonesia dengan keahlian yang mencakup ekologi, hidrologi gambut, kesehatan masyarakat, sosial ekonomi, dan penegakan hukum. Para peserta antara lain Bambang Hero Saharjo, Lailan Syaufina, dan Ati Dwi Nurhayati dari IPB University; Gusti Zakaria Anshari dari Universitas Tanjungpura; Haris Gunawan dari Universitas Riau; Darmae Nasir dan Hendrik Segah dari Universitas Palangka Raya; Asmadi Saad dari Universitas Jambi; Puji Lestari dari Institut Teknologi Bandung; serta Bambang Kun Cahyono dan Priyono Suryanto dari Universitas Gadjah Mada.\n\nDalam pembahasan, para pakar menekankan perlunya audit kepatuhan yang lebih ketat terhadap perusahaan pemegang izin pemanfaatan lahan untuk memastikan kewajiban pencegahan kebakaran dijalankan. Bambang Hero Saharjo mengusulkan penerapan sanksi administratif tegas, termasuk penghentian sementara izin, bagi perusahaan yang tidak memenuhi standar yang diwajibkan.\n\nIa juga mendorong pembentukan pusat pemantauan kebakaran terpadu berbasis data terbuka agar laporan dari lapangan dapat diverifikasi secara langsung. Pemantauan titik panas berbasis satelit, termasuk data kebakaran NASA yang tersedia secara gratis, dapat dipadukan dengan sensor pengukur tinggi muka air tanah di lahan gambut. Integrasi tersebut diharapkan meningkatkan deteksi dini sekaligus mengurangi peluang manipulasi data.\n\nTata kelola lahan gambut juga menjadi salah satu fokus utama. Gusti Zakaria Anshari merekomendasikan larangan menyeluruh terhadap pembakaran lahan gambut yang didukung penyediaan alternatif kegiatan ekonomi bagi masyarakat sekitar. Ia menilai kawasan gambut yang terlantar dan tidak produktif sangat rentan terbakar sehingga membutuhkan pengelolaan berkelanjutan.\n\nPara pakar juga mengusulkan pemberian insentif ekonomi kepada desa-desa yang berhasil menekan kejadian kebakaran di wilayahnya. Rekomendasi lainnya mencakup penyusunan dokumen evaluasi atau white paper mengenai penanganan kebakaran sepanjang 2026 serta penyelenggaraan konsultasi publik yang melibatkan pemerintah, pelaku usaha, masyarakat, dan media. Langkah tersebut dinilai dapat memperkuat legitimasi peta jalan sekaligus memastikan dampak asap terhadap kesehatan masyarakat turut menjadi perhatian.\n\nPendekatan berbasis ilmu pengetahuan ini dirancang untuk melengkapi operasi pemerintah yang sedang berjalan serta memperkuat partisipasi masyarakat. Kementerian Kehutanan telah bekerja sama dengan pemerintah daerah dan berbagai mitra untuk meningkatkan kesiapsiagaan, termasuk melalui inspeksi oleh Menteri Kehutanan bersama Gubernur Kalimantan Tengah di sejumlah kawasan rawan kebakaran.\n\nDi tingkat masyarakat, sekitar 26.000 anggota Masyarakat Peduli Api (MPA) bekerja bersama regu pemadam Manggala Agni di berbagai daerah untuk mencegah dan mengendalikan kebakaran.\n\nPengawasan hutan juga diperkirakan akan diperluas melalui rencana Presiden Prabowo Subianto untuk merekrut tambahan 70.000 polisi kehutanan melalui proses penerimaan aparatur sipil negara (ASN) 2026. Mereka diharapkan dilengkapi peralatan modern, termasuk teknologi LiDAR, pesawat nirawak atau drone, perlengkapan patroli, dan kamera pemantau untuk membantu melindungi sekitar 125 juta hektare kawasan hutan Indonesia.\n\nPenegakan hukum tetap menjadi pilar penting dalam strategi tersebut. Kementerian Kehutanan memperkuat patroli terpadu dan menindak perusahaan yang terbukti lalai melindungi wilayah konsesinya. Dalam salah satu kasus, penyidik telah melimpahkan perkara kebakaran hutan dan lahan yang melibatkan PT Meskom Agro Sarimas kepada kejaksaan negeri setempat di Bengkalis. Kasus tersebut berkaitan dengan kebakaran seluas 160 hektare lahan gambut dengan perkiraan kerugian lingkungan mencapai Rp66,7 miliar.\n\nPemulihan ekosistem pascakebakaran juga diperluas melalui kerja sama dengan perguruan tinggi dan pelaku usaha. Di Kalimantan Tengah, program pemulihan menargetkan penanaman tiga juta pohon. Inisiatif rehabilitasi lainnya melibatkan para ahli kehutanan dari Universitas Gadjah Mada bersama sejumlah mitra yang menanam ratusan ribu bibit di kawasan terdampak kebakaran. Selain itu, berbagai mitra telah menanam ribuan pohon di sejumlah lokasi, termasuk kawasan Bukit Soeharto.\n\nKementerian Kehutanan menyatakan bahwa rekomendasi dari pertemuan perdana panel akan dimasukkan ke dalam penyempurnaan peta jalan sebelum kembali dipaparkan pada awal 2027. Pengangkatan resmi para akademisi sebagai anggota Panel Pakar diharapkan memastikan pengawasan ilmiah terhadap pelaksanaan strategi tersebut terus berlangsung, termasuk di tingkat daerah.\n\nPemerintah menargetkan pencegahan karhutla menjadi upaya kolaboratif yang berkelanjutan dan dimulai jauh sebelum musim kemarau. Langkah ini diharapkan dapat melindungi ekosistem hutan sekaligus mengurangi risiko terhadap kesehatan masyarakat dan sumber penghidupan warga setempat.\n\nThe post Indonesia Susun Peta Jalan Ilmiah Cegah Karhutla appeared first on Forest Insights Indonesia ."
+  },
+  {
+   "source": "forestinsights",
+   "getter": "auto",
+   "title": "Indonesia Perkuat Pengawasan Independen SVLK",
+   "link": "https://forestinsights.id/indonesia-perkuat-pengawasan-independen-svlk/?utm_source=rss&utm_medium=rss&utm_campaign=indonesia-perkuat-pengawasan-independen-svlk",
+   "pubDate": "Thu, 03 Dec 2026 00:08:40 +0000",
+   "description": "<p>Indonesia tengah merevisi regulasi yang mengatur Sistem Verifikasi Legalitas dan Kelestarian (SVLK) dengan rencana memperkuat peran pemantau independen dalam mengawasi rantai pasok produk kehutanan, mulai dari sumber bahan baku hingga pasar akhir. Kementerian Kehutanan menyatakan bahwa peninjauan regulasi tersebut bertujuan memperkuat tata kelola, transparansi, akuntabilitas, dan efektivitas pengawasan sistem. Revisi ini secara khusus menyasar Peraturan [&#8230;]</p>\n<p>The post <a href=\"http",
+   "fetched_at": "2026-12-04T23:56:20+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 4648,
+   "content": "Indonesia tengah merevisi regulasi yang mengatur Sistem Verifikasi Legalitas dan Kelestarian (SVLK) dengan rencana memperkuat peran pemantau independen dalam mengawasi rantai pasok produk kehutanan, mulai dari sumber bahan baku hingga pasar akhir.\n\nKementerian Kehutanan menyatakan bahwa peninjauan regulasi tersebut bertujuan memperkuat tata kelola, transparansi, akuntabilitas, dan efektivitas pengawasan sistem. Revisi ini secara khusus menyasar Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 8 Tahun 2021 yang menjadi landasan regulasi SVLK.\n\nKementerian juga mengakui kontribusi organisasi masyarakat sipil, termasuk Kaoem Telapak dan Koalisi Pemantau Independen, dalam pengembangan dan pengawasan sistem nasional tersebut. Pemantauan independen dinilai penting untuk memastikan proses verifikasi dan sertifikasi mencerminkan kondisi nyata di lapangan, bukan sekadar memenuhi persyaratan administratif.\n\nDirektur Pengolahan dan Pemasaran Hasil Hutan Kementerian Kehutanan, Ade Mukadi, mengatakan perubahan yang diusulkan bertujuan memperluas, bukan mengurangi, kewenangan dan cakupan kerja pemantau independen.\n\n“Revisi regulasi SVLK tidak dimaksudkan untuk mengurangi peran Pemantau Independen. Sebaliknya, pemerintah berupaya memperkuat dan memperluas peran mereka agar pemantauan dapat dilakukan secara lebih menyeluruh, dari hulu hingga hilir,” kata Ade.\n\nIa menambahkan bahwa pemerintah ingin memastikan jaminan legalitas dan kelestarian tidak hanya mencakup dokumen sertifikasi, tetapi juga asal-usul serta ketertelusuran bahan baku di sepanjang rantai pasok.\n\nMelalui pendekatan yang diusulkan, pemantauan independen tidak hanya mencakup sertifikasi dan penilaian kepatuhan di fasilitas usaha. Pengawasan juga akan meliputi sumber bahan baku, proses produksi, distribusi, hingga perdagangan produk kehutanan. Langkah ini diharapkan dapat menjaga integritas dan ketertelusuran rantai pasok.\n\nKementerian menyatakan bahwa pemantau independen telah diundang untuk berpartisipasi dalam konsultasi revisi regulasi, serta diskusi bersama Uni Eropa dan Inggris. Keterlibatan tersebut bertujuan menghimpun pandangan, bertukar informasi, dan membangun pemahaman bersama mengenai upaya penyempurnaan SVLK.\n\nPemerintah mengidentifikasi empat bidang prioritas untuk memperkuat sistem, yakni akses informasi, status dan fungsi pemantau independen, perlindungan dan dukungan bagi pemantau, serta mekanisme tindak lanjut laporan hasil pemantauan.\n\nTerkait akses informasi, kementerian menyatakan bahwa aturan perlu disusun secara jelas dan proporsional dengan mempertimbangkan ketentuan perundang-undangan, klasifikasi informasi, serta kepentingan perlindungan data yang sah. Namun, pengaturan tersebut tidak boleh menciptakan hambatan yang tidak diperlukan bagi pelaksanaan pemantauan independen.\n\nPemerintah juga berencana memperjelas tanggung jawab pemantau independen, termasuk peran mereka dalam menelusuri rantai pasok dari sumber bahan baku hingga produk akhir. Pemerintah mengakui perlunya perlindungan bagi individu dan organisasi yang melaporkan dugaan pelanggaran, dengan tetap menjaga independensi, objektivitas, dan kebebasan dari konflik kepentingan.\n\nKementerian menegaskan bahwa laporan yang disampaikan pemantau independen harus ditelaah secara serius dan ditangani melalui mekanisme verifikasi serta penegakan hukum yang objektif. Mekanisme umpan balik yang transparan juga dinilai penting agar pemantau dapat mengetahui perkembangan tindak lanjut laporan yang telah disampaikan.\n\nKementerian menekankan bahwa kredibilitas SVLK tidak hanya bergantung pada regulasi dan prosedur sertifikasi, tetapi juga pada konsistensi pelaksanaan, efektivitas pengawasan, serta kemampuan merespons laporan dugaan pelanggaran.\n\nKementerian mengundang Kaoem Telapak, Koalisi Pemantau Independen, pelaku usaha, Lembaga Penilai dan Verifikasi Independen (LPVI), serta para pemangku kepentingan lainnya untuk terus melanjutkan dialog konstruktif selama proses peninjauan regulasi.\n\nAde mengatakan masukan dari para pemangku kepentingan perlu disampaikan secara spesifik dan berbasis bukti agar dapat dikaji dari aspek regulasi, teknis, kelembagaan, maupun pelaksanaan.\n\nKementerian menyatakan tetap berkomitmen menjadikan SVLK sebagai sistem penjaminan nasional yang semakin kuat untuk memastikan legalitas, kelestarian, dan ketertelusuran produk kehutanan Indonesia. Sistem tersebut diharapkan memperoleh kepercayaan lebih besar di pasar domestik maupun internasional, dengan tetap menjamin transparansi dan pengawasan independen yang efektif.\n\nThe post Indonesia Perkuat Pengawasan Independen SVLK appeared first on Forest Insights Indonesia ."
+  },
+  {
+   "source": "forestinsights",
+   "getter": "auto",
    "title": "Indonesia Perkuat Diplomasi Pengakuan Sistem Kehutanan Nasional untuk Perluas Pasar Produk Hutan Lestari",
    "link": "https://forestinsights.id/indonesia-perkuat-diplomasi-pengakuan-sistem-kehutanan-nasional-untuk-perluas-pasar-produk-hutan-lestari/?utm_source=rss&utm_medium=rss&utm_campaign=indonesia-perkuat-diplomasi-pengakuan-sistem-kehutanan-nasional-untuk-perluas-pasar-produk-hutan-lestari",
    "pubDate": "Tue, 01 Dec 2026 03:03:09 +0000",
    "description": "<p>Kementerian Kehutanan mendorong pengakuan internasional yang lebih luas terhadap sistem kehutanan nasional yang kredibel untuk memperkuat perdagangan hasil hutan lestari, meningkatkan daya saing, serta memberikan manfaat bagi masyarakat dan kelestarian hutan. Pesan tersebut mengemuka dalam pembukaan Pertemuan Tahunan Broader Market Recognition Coalition (BMRC) 2026 di Bali, Selasa (1/12). BMRC merupakan koalisi yang dipimpin negara-negara produsen [&#8230;]</p>\n<p>The post <a href=\"https://fo",
-   "fetched_at": "2026-12-04T17:09:46+07:00",
+   "fetched_at": "2026-12-04T23:56:20+07:00",
    "categories": [
     "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 500,
-   "content": "<p>Kementerian Kehutanan mendorong pengakuan internasional yang lebih luas terhadap sistem kehutanan nasional yang kredibel untuk memperkuat perdagangan hasil hutan lestari, meningkatkan daya saing, serta memberikan manfaat bagi masyarakat dan kelestarian hutan. Pesan tersebut mengemuka dalam pembukaan Pertemuan Tahunan Broader Market Recognition Coalition (BMRC) 2026 di Bali, Selasa (1/12). BMRC merupakan koalisi yang dipimpin negara-negara produsen [&#8230;]</p>\n<p>The post <a href=\"https://fo"
+   "content_status": "full",
+   "content_chars": 6594,
+   "content": "Kementerian Kehutanan mendorong pengakuan internasional yang lebih luas terhadap sistem kehutanan nasional yang kredibel untuk memperkuat perdagangan hasil hutan lestari, meningkatkan daya saing, serta memberikan manfaat bagi masyarakat dan kelestarian hutan. Pesan tersebut mengemuka dalam pembukaan Pertemuan Tahunan Broader Market Recognition Coalition (BMRC) 2026 di Bali, Selasa (1/12).\n\nBMRC merupakan koalisi yang dipimpin negara-negara produsen kayu tropis untuk memperjuangkan pengakuan pasar terhadap sistem kehutanan nasional. Koalisi ini melibatkan pemerintah, dunia usaha, dan masyarakat sipil dalam memperkuat tata kelola hutan, membangun kepercayaan, serta mendorong perbaikan berkelanjutan.\n\nEnam negara anggota BMRC adalah Indonesia, Ghana, Kamerun, Guyana, Liberia, dan Republik Kongo, sedangkan Gabon dan Papua Nugini berpartisipasi sebagai negara pengamat. Indonesia dan Ghana memimpin bersama koalisi melalui Co-Chairs Krisdianto dan Hugh Brown.\n\nDirektur Jenderal Pengelolaan Hutan Lestari Kementerian Kehutanan, Laksmi Wijayanti, dalam sambutan pembukaan menegaskan bahwa pengelolaan hutan lestari merupakan landasan penting bagi pembangunan ekonomi yang inklusif, penghidupan masyarakat, dan kesejahteraan sosial. Penguatan sistem nasional juga menjadi bekal negara produsen menghadapi krisis iklim, perkembangan aturan perdagangan internasional, dan kesenjangan ekonomi global.\n\n“Negara-negara produsen memiliki peran aktif dalam membentuk tata kelola kehutanan global yang adil, transparan, dan kolaboratif. Pengakuan pasar yang lebih luas perlu memberikan penghargaan terhadap upaya nyata pengelolaan hutan lestari sekaligus menjembatani perbedaan pengaturan antarnegara,” ujar Laksmi.\n\nIndonesia terus memperkuat tata kelola kehutanan melalui Sistem Verifikasi Legalitas dan Kelestarian (SVLK) yang bersifat wajib. Pengalaman Indonesia sebagai negara pertama yang menerapkan lisensi FLEGT menjadi bagian dari kontribusi nasional dalam membangun perdagangan kayu yang legal dan bertanggung jawab.\n\nDalam sambutannya, Laksmi turut mengangkat filosofi Bali, Tri Hita Karana, yang menekankan keharmonisan hubungan antarmanusia, manusia dengan alam, serta manusia dengan Tuhan. Nilai tersebut sejalan dengan upaya bersama menjaga hutan sekaligus meningkatkan kesejahteraan masyarakat.\n\nSementara itu, Co-Chair BMRC dari Indonesia, Krisdianto, menekankan bahwa investasi negara produsen dalam membangun sistem nasional perlu diikuti penerimaan dan penghargaan dari pasar. Perkembangan regulasi perdagangan diharapkan dapat berjalan selaras dengan sistem nasional yang kredibel, menghindari beban administratif yang tidak diperlukan, serta mendukung produsen yang bertanggung jawab dan pelaku usaha kecil.\n\n“Tujuan kita adalah agar sistem jaminan nasional yang kredibel dapat diterima sebagai bukti legalitas dan kelestarian yang dapat dipercaya di berbagai pasar. Jangkauannya mencakup pasar tradisional, pasar yang sedang berkembang, pasar regional, dan pasar domestik,” jelas Krisdianto.\n\nBMRC menjalankan empat misi utama, yaitu mendorong pengembangan dan pelaksanaan sistem kehutanan nasional yang kuat; membangun mekanisme penilaian dan pengakuan terhadap sistem tersebut; mempromosikan penerimaannya di pasar internasional; serta memfasilitasi pertukaran pengetahuan untuk memperkuat tata kelola dan perbaikan berkelanjutan.\n\nPertemuan Bali menjadi kesempatan untuk mempertajam strategi tersebut. Sesi kerja utama pada 1–3 Desember membahas hubungan dengan pasar, kerangka pelaporan modular sistem kehutanan nasional, komunikasi, kelembagaan, dan penyusunan rencana kerja 2027.\n\nIndonesia menekankan bahwa pengakuan terhadap National Sustainable Forestry Systems (NSFS) merupakan bagian dari penghormatan terhadap kedaulatan sekaligus tanggung jawab negara dalam mengelola sumber daya hutannya. Pengakuan tersebut perlu ditopang bukti pelaksanaan melalui penegakan hukum, transparansi, pemantauan independen, audit pihak ketiga, partisipasi multipihak, dan perbaikan berkelanjutan.\n\nPada saat yang sama, upaya memperluas pengakuan pasar perlu disertai keluwesan untuk memahami kebutuhan negara konsumen dan pembeli. Jaminan yang telah tersedia dalam sistem nasional perlu dijelaskan secara terbuka, sedangkan kesenjangan yang masih ada dapat dibahas melalui dialog dan kerja sama yang proporsional dengan tetap menjaga kepemilikan nasional.\n\nDalam sesi diskusi pembukaan, Kepala Biro Humas dan Kerja Sama Luar Negeri Kementerian Kehutanan, Ristianto Pribadi, menekankan pentingnya membangun kepercayaan sebagai fondasi diplomasi pengakuan pasar.\n\n“Trust is the most valuable currency in diplomacy. Kepercayaan adalah modal paling berharga dalam diplomasi. Kepercayaan tumbuh dari informasi yang dapat diandalkan, keterbukaan terhadap masukan, serta konsistensi antara komitmen dan pelaksanaan,” ujar Ristianto.\n\nPenguatan hubungan antara pemerintah negara produsen dan konsumen, dunia usaha, masyarakat sipil, lembaga penelitian, serta mitra pembangunan menjadi bagian penting dari proses tersebut. Komposisi multipihak dalam BMRC memberikan ruang untuk mempertemukan kewenangan pemerintah, pemahaman dunia usaha terhadap permintaan pasar, dan kontribusi masyarakat sipil dalam memperkuat akuntabilitas.\n\nMomentum diplomasi kehutanan pada COP31 UNFCCC di Antalya, Türkiye, juga membuka ruang untuk memperluas jejaring. Keikutsertaan Indonesia dalam Forest and Climate Leaders’ Partnership (FCLP) serta dialog Indonesia–Republik Kongo mengenai pasar kayu lestari dan ketertelusuran dapat ditindaklanjuti melalui pertukaran pengetahuan dan komunikasi dengan pasar.\n\nIndonesia mendorong penjajakan hubungan BMRC dengan FCLP dan berbagai forum kehutanan, perdagangan, investasi, serta pengadaan berkelanjutan. Komunikasi melalui media dan forum internasional diarahkan untuk memperluas penerimaan terhadap prinsip sistem nasional yang kredibel, penghormatan terhadap kedaulatan, transparansi rantai pasok, verifikasi independen, serta peluang pasar yang adil. Identitas koalisi menjadi sarana pendukung untuk memperkuat penyampaian substansi dan manfaat tersebut.\n\nMelalui pertemuan ini, Kementerian Kehutanan mengharapkan tersusunnya prioritas kerja yang realistis untuk memperkuat bukti kinerja sistem nasional, mengembangkan kemitraan, dan meningkatkan akses pasar. Hasilnya diharapkan mendukung produsen kecil dan usaha berbasis masyarakat serta memperkuat insentif untuk menjaga hutan secara lestari. (*)\n\nThe post Indonesia Perkuat Diplomasi Pengakuan Sistem Kehutanan Nasional untuk Perluas Pasar Produk Hutan Lestari appeared first on Forest Insights Indonesia ."
+  },
+  {
+   "source": "forestinsights",
+   "getter": "auto",
+   "title": "Indonesia Perluas Akses Pembiayaan Karbon Kehutanan",
+   "link": "https://forestinsights.id/indonesia-perluas-akses-pembiayaan-karbon-kehutanan/?utm_source=rss&utm_medium=rss&utm_campaign=indonesia-perluas-akses-pembiayaan-karbon-kehutanan",
+   "pubDate": "Tue, 01 Dec 2026 00:03:49 +0000",
+   "description": "<p>Indonesia memperkuat kerja sama antara sektor kehutanan dan jasa keuangan untuk memperluas peluang pembiayaan karbon, meningkatkan tata kelola hutan, serta memperbesar manfaat ekonomi bagi masyarakat yang tinggal di sekitar kawasan hutan. Kementerian Kehutanan dan Otoritas Jasa Keuangan (OJK) meresmikan kerja sama tersebut pada 30 November 2026. Kegiatan ini sekaligus menandai peluncuran panduan pembiayaan karbon dalam [&#8230;]</p>\n<p>The post <a href=\"https://forestinsights.id/indonesia-per",
+   "fetched_at": "2026-12-04T23:56:20+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3114,
+   "content": "Indonesia memperkuat kerja sama antara sektor kehutanan dan jasa keuangan untuk memperluas peluang pembiayaan karbon, meningkatkan tata kelola hutan, serta memperbesar manfaat ekonomi bagi masyarakat yang tinggal di sekitar kawasan hutan.\n\nKementerian Kehutanan dan Otoritas Jasa Keuangan (OJK) meresmikan kerja sama tersebut pada 30 November 2026. Kegiatan ini sekaligus menandai peluncuran panduan pembiayaan karbon dalam sebuah seminar nasional yang membahas peran sektor jasa keuangan dalam mendukung nilai ekonomi karbon.\n\nWakil Menteri Kehutanan Rohmat Marzuki mengatakan sistem perdagangan karbon sektor kehutanan Indonesia telah memasuki tahap implementasi. Pelaksanaannya didukung Peraturan Presiden Nomor 110 Tahun 2025 tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional serta Peraturan Menteri Kehutanan Nomor 6 Tahun 2026 tentang Tata Cara Perdagangan Karbon Sektor Kehutanan.\n\nPada Juli 2026, Menteri Kehutanan telah menyetujui empat unit karbon yang berasal dari Perizinan Berusaha Pemanfaatan Hutan dan skema Perhutanan Sosial. Kebijakan tersebut bertujuan memastikan manfaat perdagangan karbon tidak hanya dinikmati pelaku usaha komersial, tetapi juga kelompok perhutanan sosial dan masyarakat hukum adat.\n\nRohmat mengatakan inisiatif Satu Karsa, yang dikembangkan melalui kerja sama dengan OJK, juga dirancang untuk memperluas akses pembiayaan berkelanjutan bagi pengelolaan perhutanan sosial yang bertanggung jawab.\n\nSecara nasional, persetujuan perhutanan sosial telah mencapai 8,46 juta hektare dan melibatkan sekitar 1,43 juta keluarga penerima manfaat, menurut data Kementerian Kehutanan.\n\nKetua Dewan Komisioner OJK Friderica Widyasari Dewi mengatakan panduan pembiayaan karbon yang baru diluncurkan tersebut merupakan yang pertama di Asia Tenggara yang disusun oleh regulator sektor keuangan melalui kolaborasi dengan kementerian terkait dan para pemangku kepentingan.\n\nPanduan tersebut bertujuan membangun pemahaman bersama antara pengembang proyek karbon dan lembaga keuangan mengenai kelayakan proyek, proyeksi arus kas, serta jadwal pelaksanaan.\n\nDokumen itu juga memberikan panduan penerapan prinsip kehati-hatian, pengelolaan risiko keuangan, dan penilaian kelayakan komersial sebelum keputusan pembiayaan diambil.\n\n“Buku ini bukan sekadar bahan bacaan, melainkan fondasi awal untuk membuat proyek nilai ekonomi karbon lebih siap memperoleh pembiayaan serta membantu sektor jasa keuangan memahami ekosistemnya dengan lebih baik,” kata Friderica.\n\nMelalui kemitraan tersebut, Kementerian Kehutanan dan OJK menargetkan peningkatan jumlah proyek karbon sektor kehutanan yang mampu memperoleh pembiayaan. Kerja sama ini juga diharapkan memperluas peluang ekonomi bagi masyarakat di sekitar hutan dan kelompok masyarakat hukum adat.\n\nInisiatif tersebut menjadi bagian dari upaya Indonesia yang lebih luas untuk menghubungkan pengembangan pasar karbon dengan pengelolaan hutan berkelanjutan serta pertumbuhan ekonomi yang inklusif.\n\nThe post Indonesia Perluas Akses Pembiayaan Karbon Kehutanan appeared first on Forest Insights Indonesia ."
+  },
+  {
+   "source": "bloombergtechnoz",
+   "getter": "auto",
+   "title": "Mendag soal Rupiah Tembus Rp18.411: Tingkatkan Ekspor",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129787/mendag-soal-rupiah-tembus-rp18-411-tingkatkan-ekspor",
+   "pubDate": "Fri, 04 Dec 2026 20:40:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2025/12/image-20251212153049.jpeg\" /> Penutupan rupiah pada Jumat (4/12/2026) pukul 18.00 WIB, nilai tukar rupiah terhadap dolar AS mencapai Rp18.411.",
+   "fetched_at": "2026-12-04T23:56:18+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 1104,
+   "video_type": "youtube",
+   "video_id": "n-Fv976AHtE",
+   "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
+   "content": "Menteri Perdagangan, Budi Santoso. (Bloomberg Technoz/Mis Fransiska)\n\nBloomberg Technoz, Jakarta - Menteri Perdagangan Budi Santoso mengatakan pemerintah akan terus mendorong peningkatan ekspor sebagai salah satu upaya menghadapi pelemahan nilai tukar rupiah terhadap dolar Amerika Serikat (AS).\n\nPenutupan rupiah pada Jumat (4/12/2026) pukul 18.00 WIB, nilai tukar rupiah terhadap dolar AS mencapai Rp18.411.\n\nBudi menyebut sektor perdagangan turut terdampak oleh pelemahan rupiah mengingat sekitar 91% impor Indonesia terdiri dari bahan baku, bahan penolong, dan barang modal.\n\n“Nah, apa yang harus kita lakukan? Salah satunya kalau dari sektor perdagangan adalah bagaimana kita terus meningkatkan ekspor,” jelasnya pada awak media, Jumat (4/12/2026).\n\nMenurutnya, pemerintah akan terus mendorong peningkatan ekspor dengan memperluas penetrasi produk Indonesia ke berbagai pasar tujuan ekspor. Budi menyebut kinerja ekspor Indonesia masih menunjukkan pertumbuhan positif di tengah kondisi geopolitik global yang belum kondusif. Tercatat, ekspor Indonesia pada periode Januari-Oktober 2026 tumbuh 6,56%."
+  },
+  {
+   "source": "bloombergtechnoz",
+   "getter": "auto",
+   "title": "Menkeu &amp; Bos BI Didesak Cari Sumber Pengganti Aliran Modal Keluar",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129785/menkeu-bos-bi-didesak-cari-sumber-pengganti-aliran-modal-keluar",
+   "pubDate": "Fri, 04 Dec 2026 20:00:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2026/01/image-20260119183205.jpeg\" /> Menkeu & Bos BI Didesak Susun Strategi Outflow",
+   "fetched_at": "2026-12-04T23:56:18+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 1777,
+   "video_type": "youtube",
+   "video_id": "n-Fv976AHtE",
+   "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
+   "content": "Menkeu & Bos BI Didesak Cari Sumber Pengganti Aliran Modal Keluar\n\nPekerja menghitung uang rupiah di tempat penukaran mata uang asing di Jakarta, Senin (19/1/2026). (Bloomberg Technoz/ Andrean Kristianto)\n\nBloomberg Technoz, Jakarta - Ekonom mendesak Menteri Keuangan (Menkeu) dan Gubernur Bank Indonesia (BI) untuk segera menyusun strategi bersama secara spesifik dalam mengantisipasi tekanan neraca pembayaran Indonesia dalam 6 hingga 12 bulan mendatang, yang berpotensi melemahkan rupiah.\n\nKepala Ekonom Trimegah Sekuritas Indonesia, Fakhrul Fulvian menilai ketidakpastian terkait MSCI telah menciptakan tekanan ekspektasi terhadap rupiah, bahkan sebelum potensi arus modal keluar tersebut benar-benar terjadi. Importir dapat mempercepat pembelian dolar, eksportir menunda konversi devisa, sementara investor meminta premi risiko yang lebih tinggi.\n\n“Persoalannya bukan semata berapa banyak modal yang akan keluar dari Indonesia, melainkan belum terbentuknya keyakinan mengenai dari mana modal penggantinya akan datang. Di sinilah Menkeu dan Gubernur BI memiliki peran yang sama strategisnya,” ujar Fakhrul dalam keterangan tertulis, Jumat (4/12/2026).\n\nFakhrul mengusulkan agar Menkeu dan Gubernur BI menyusun strategi peralihan US$ miliar. Artinya, kedua pihak perlu menyiapkan rencana pendanaan bersama dari sumber eksternal atau Joint External Financing Plan dalam kerangka National Asset-Liability Management, yakni pengelolaan aset, kewajiban, serta kebutuhan pembiayaan eksternal negara secara terintegrasi.\n\nApabila US$5 miliar digunakan sebagai skenario tambahan kesenjangan pembiayaan eksternal, Indonesia dapat mempersiapkan strategi penutupannya melalui empat kanal. Pertama, ⁠US$1,5 miliar dari tambahan arus masuk investor asing ke pasar Surat Berharga Negara."
+  },
+  {
+   "source": "bloombergtechnoz",
+   "getter": "auto",
+   "title": "Kuota Ekspor Sawit 1,9 Juta Ton ke UE Belum Dibagi ke Pengusaha",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129781/kuota-ekspor-sawit-1-9-juta-ton-ke-ue-belum-dibagi-ke-pengusaha",
+   "pubDate": "Fri, 04 Dec 2026 19:40:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2026/07/image-20260723124708.jpg\" /> Pemerintah belum menetapkan pembagian kuota ekspor minyak kelapa sawit atau crude palm oil (CPO) sebesar 1,9 juta ton ke Uni Eropa (UE).",
+   "fetched_at": "2026-12-04T23:56:18+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 1194,
+   "video_type": "youtube",
+   "video_id": "n-Fv976AHtE",
+   "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
+   "content": "Kuota Ekspor Sawit 1,9 Juta Ton ke UE Belum Dibagi ke Pengusaha\n\nPekerja menurunkan buah kelapa sawit hasil panen. (Bloomberg-Dadang Tri)\n\nBloomberg Technoz, Jakarta - Menteri Perdagangan Budi Santoso mengatakan pemerintah belum menetapkan pembagian kuota ekspor minyak kelapa sawit atau crude palm oil (CPO) sebesar 1,9 juta ton ke Uni Eropa (UE) melalui kesepakatan Indonesia-European Union Comprehensive Economic Partnership Agreement (IEU-CEPA).\n\nBudi menyebut pemerintah tengah menyiapkan aturan teknis pelaksanaan perjanjian dagang tersebut, termasuk ketentuan mengenai mekanisme ekspor sawit ke pasar Eropa.\n\n\"Belum, belum. Jadi gini ya, ini kan IEU-CEPA. IEU-CEPA, kita tanda tangan tanggal 21 November, terus dalam waktu dekat kita jadwalkan untuk rapat kerja dengan Komisi VI. Setelah selesai, maka proses ratifikasi,” terang budi pada Jumat (4/11/2026).\n\nBudi menjelaskan, pihaknya tengah mengatur teknis peraturan menteri terkait ekspor, termasuk aturan Permenkeu. Dalam waktu dekat, dijadwalkan akan rapat dengan Komisi VI yang membawahi perdagangan.\n\n“Nah, secara paralel kita memang sedang mengatur Permendagnya. Ketentuan teknisnya, termasuk juga nanti Permenkeunya,” tambahnya."
+  },
+  {
+   "source": "bloombergtechnoz",
+   "getter": "auto",
+   "title": "Bahas UMP, Airlangga Minta Pemda Cermati Upah Minimum Kab/Kota",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129777/bahas-ump-airlangga-minta-pemda-cermati-upah-minimum-kab-kota",
+   "pubDate": "Fri, 04 Dec 2026 19:00:00 +0700",
+   "description": "<img src=\"https://images.bloombergtechnoz.com/data/2026/12/image-20261201144100.jpg\" /> Bicara UMP, Airlangga Minta Daerah Cermati UMK",
+   "fetched_at": "2026-12-04T23:56:18+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 1016,
+   "video_type": "youtube",
+   "video_id": "n-Fv976AHtE",
+   "video_url": "https://www.youtube.com/watch?v=n-Fv976AHtE",
+   "content": "Bahas UMP, Airlangga Minta Pemda Cermati Upah Minimum Kab/Kota\n\nMenko Perekonomian Airlangga Hartanto soal mundurnya Pandu (Bloomberg Technoz/Merinda)\n\nBloomberg Technoz, Jakarta - Menteri Koordinator Bidang Perekonomian Airlangga Hartarto meminta pemerintah daerah mencermati penetapan upah minimum kabupaten/kota (UMK) di tengah pembahasan evaluasi upah minimum provinsi (UMP).\n\nPernyataan tersebut disampaikan Airlangga usai sebelumnya ia meminta adanya evaluasi upah minimum di wilayah Jawa Barat dan Bali. Untuk diketahui, Bali menetapkan UMP untuk 2027 sebesar Rp4.559.287 atau meningkat sekitar 42,15%.\n\nSementara itu, UMP Jawa Barat 2027 ditetapkan sebesar Rp3 juta, naik 29,44% dibanding tahun sebelumnya\n\n\"Sekarang di masing-masing [daerah] sedang membahas, yang paling penting kita lihat upah untuk Kabupaten Kota,\" kata Airlangga kepada awak media di Jakarta, Jumat (4/12/2026).\n\nDia juga menegaskan pemerintah pusat tidak memberikan arahan kepada pemerintah daerah untuk menurunkan besaran upah minimum."
   },
   {
    "source": "radenintan",
@@ -814,7 +915,7 @@
    "link": "https://www.radenintan.ac.id/wamenag-dorong-ptkin-hasilkan-kajian-akademik-yang-berdampak-bagi-masyarakat-dan-kebijakan-pemerintah/",
    "pubDate": "Tue, 01 Dec 2026 10:30:56 +0000",
    "description": "Bandar Lampung (Humas UIN RIL) – Wakil Menteri Agama (Wamenag) RI mendorong Perguruan Tinggi Keagamaan Islam Negeri (PTKIN) menghasilkan kajian...",
-   "fetched_at": "2026-12-04T17:09:39+07:00",
+   "fetched_at": "2026-12-04T23:56:16+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -829,7 +930,7 @@
    "link": "https://fajar.co.id/2026/12/04/bukan-ganti-menteri-ini-syarat-optimisme-publik-untuk-pemerintahan-prabowo/",
    "pubDate": "Fri, 04 Dec 2026 14:07:15 +0000",
    "description": "FAJAR.CO.ID, JAKARTA – Pemerintahan Presiden Prabowo Subianto dinilai tengah berada di persimpangan krusial dalam menata...",
-   "fetched_at": "2026-12-04T17:09:32+07:00",
+   "fetched_at": "2026-12-04T23:56:11+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -844,7 +945,7 @@
    "link": "https://fajar.co.id/2026/12/04/kawal-pemulangan-korban-kerusuhan-papua-gubernur-andi-sudirman-sampaikan-ucapan-duka-untuk-para-korban/",
    "pubDate": "Fri, 04 Dec 2026 13:50:00 +0000",
    "description": "Pemulangan jenazah warga asal Sulawesi Selatan yang menjadi korban kerusuhan di Papua. (Foto: Pemprov Sulsel).",
-   "fetched_at": "2026-12-04T17:09:32+07:00",
+   "fetched_at": "2026-12-04T23:56:11+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -853,43 +954,13 @@
    "content": "Pemulangan jenazah warga asal Sulawesi Selatan yang menjadi korban kerusuhan di Papua. (Foto: Pemprov Sulsel)."
   },
   {
-   "source": "wartaekonomi",
-   "getter": "auto",
-   "title": "Airlangga Tegaskan Pemerintah Tak Minta UMP 2027 Jabar dan Bali Diturunkan",
-   "link": "https://wartaekonomi.co.id/read652633/airlangga-tegaskan-pemerintah-tak-minta-ump-2027-jabar-dan-bali-diturunkan",
-   "pubDate": "Fri, 04 Dec 2026 22:40:00 +0700",
-   "description": "Airlangga Hartarto menegaskan pemerintah pusat tidak pernah meminta pemerintah daerah menurunkan besaran upah minimum provinsi (UMP) 2027.",
-   "fetched_at": "2026-12-04T17:09:30+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 138,
-   "content": "Airlangga Hartarto menegaskan pemerintah pusat tidak pernah meminta pemerintah daerah menurunkan besaran upah minimum provinsi (UMP) 2027."
-  },
-  {
-   "source": "akurat",
-   "getter": "auto",
-   "title": "Bakom RI Pastikan Presiden Jamin Keamanan Masyarakat Tanpa Terkecuali",
-   "link": "https://www.akurat.co/nasional/912405/bakom-ri-pastikan-presiden-jamin-keamanan-masyarakat-tanpa-terkecuali",
-   "pubDate": "Fri, 04 Dec 2026 23:29:36 +0700",
-   "description": "",
-   "fetched_at": "2026-12-04T17:09:29+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 0,
-   "content": ""
-  },
-  {
    "source": "beritajatim",
    "getter": "auto",
    "title": "Pulangkan Warga Jatim di Papua, PKB Minta Ketua DPRD Jatim Koordinasi dengan Gubernur",
    "link": "https://beritajatim.com/pulangkan-warga-jatim-di-papua-pkb-minta-ketua-dprd-jatim-koordinasi-dengan-gubernur",
    "pubDate": "Fri, 04 Dec 2026 16:58:31 +0000",
    "description": "<a href=\"https://beritajatim.com/pulangkan-warga-jatim-di-papua-pkb-minta-ketua-dprd-jatim-koordinasi-dengan-gubernur\" title=\"Pulangkan Warga Jatim di Papua, PKB Minta Ketua DPRD Jatim Koordinasi dengan Gubernur\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261204068.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail",
-   "fetched_at": "2026-12-04T17:09:28+07:00",
+   "fetched_at": "2026-12-04T23:56:08+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -900,47 +971,34 @@
   {
    "source": "jpnn",
    "getter": "auto",
-   "title": "Kementan Perkuat Perlindungan Varietas dan Kapasitas Petani",
-   "link": "https://www.jpnn.com/news/kementan-perkuat-perlindungan-varietas-dan-kapasitas-petani",
-   "pubDate": "Fri, 04 Dec 2026 23:27:51 +0700",
-   "description": "<img src=\"https://cloud.jpnn.com/photo/galeri/watermark/2026/05/06/petani-memanen-padi-jenis-inpari-32-di-kampung-tematik-mulya-07gr.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, SUKABUMI - Kementerian Pertanian (Kementan) terus memperkuat kapasitas petani melalui edukasi perlindungan varietas tanaman, peningkatan pengetahuan budidaya, serta optimalisasi program pemerintah untuk mendukung produktivitas pertanian dan percepatan swasembada pangan nasional.",
-   "fetched_at": "2026-12-04T17:09:24+07:00",
+   "title": "Sidang Korupsi Etik Suryani, Jaksa Ungkap Dugaan Setoran Rutin Pejabat Sukoharjo",
+   "link": "https://jateng.jpnn.com/kriminal/21846/sidang-korupsi-etik-suryani-jaksa-ungkap-dugaan-setoran-rutin-pejabat-sukoharjo",
+   "pubDate": "Sat, 05 Dec 2026 06:14:00 +0700",
+   "description": "<img src=\"https://cloud.jpnn.com/photo/jatim/news/normal/2026/12/05/sidang-korupsi-bupati-nonaktif-etik-suryani-di-pengadilan-ti-7z0n.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>jateng.jpnn.com</strong>, SEMARANG - Praktik dugaan pengumpulan uang dari sejumlah pejabat Pemerintah Kabupaten Sukoharjo menjadi salah satu materi yang diungkap dalam persidangan Bupati nonaktif <a title=\"Semua artikel tentang Etik Suryani\" href=\"https://jateng.jpnn.com/tag/etik-suryani\">Etik Suryani</",
+   "fetched_at": "2026-12-04T23:56:05+07:00",
    "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 493,
-   "content": "<img src=\"https://cloud.jpnn.com/photo/galeri/watermark/2026/05/06/petani-memanen-padi-jenis-inpari-32-di-kampung-tematik-mulya-07gr.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong>, SUKABUMI - Kementerian Pertanian (Kementan) terus memperkuat kapasitas petani melalui edukasi perlindungan varietas tanaman, peningkatan pengetahuan budidaya, serta optimalisasi program pemerintah untuk mendukung produktivitas pertanian dan percepatan swasembada pangan nasional."
-  },
-  {
-   "source": "jpnn",
-   "getter": "auto",
-   "title": "Menteri Ara Minta Kontraktor Rusun Khusus Seniman di Bali Jaga Kualitas, Penting",
-   "link": "https://bali.jpnn.com/bali-terkini/46042/menteri-ara-minta-kontraktor-rusun-khusus-seniman-di-bali-jaga-kualitas-penting",
-   "pubDate": "Fri, 04 Dec 2026 22:16:00 +0700",
-   "description": "<img src=\"https://cloud.jpnn.com/photo/bali/news/watermark/2026/12/04/menteri-pkp-maruarar-sirait-menyempatkan-diri-meninjau-proye-wdtx.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>bali.jpnn.com</strong>, DENPASAR - Menteri Perumahan dan Kawasan Permukiman (PKP) Maruarar Sirait menyempatkan diri meninjau proyek pembangunan Rumah Susun (Rusun) Masyarakat Berpenghasilan Rendah (MBR) di Jalan Raya Sesetan, Denpasar Selatan, Kota <a title=\"Semua artikel tentang Denpasar\" href=\"https",
-   "fetched_at": "2026-12-04T17:09:24+07:00",
-   "categories": [
+    "hukum-kriminal",
+    "korupsi",
     "pemerintahan"
    ],
    "content_status": "partial",
    "content_chars": 500,
-   "content": "<img src=\"https://cloud.jpnn.com/photo/bali/news/watermark/2026/12/04/menteri-pkp-maruarar-sirait-menyempatkan-diri-meninjau-proye-wdtx.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>bali.jpnn.com</strong>, DENPASAR - Menteri Perumahan dan Kawasan Permukiman (PKP) Maruarar Sirait menyempatkan diri meninjau proyek pembangunan Rumah Susun (Rusun) Masyarakat Berpenghasilan Rendah (MBR) di Jalan Raya Sesetan, Denpasar Selatan, Kota <a title=\"Semua artikel tentang Denpasar\" href=\"https"
+   "content": "<img src=\"https://cloud.jpnn.com/photo/jatim/news/normal/2026/12/05/sidang-korupsi-bupati-nonaktif-etik-suryani-di-pengadilan-ti-7z0n.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>jateng.jpnn.com</strong>, SEMARANG - Praktik dugaan pengumpulan uang dari sejumlah pejabat Pemerintah Kabupaten Sukoharjo menjadi salah satu materi yang diungkap dalam persidangan Bupati nonaktif <a title=\"Semua artikel tentang Etik Suryani\" href=\"https://jateng.jpnn.com/tag/etik-suryani\">Etik Suryani</"
   },
   {
-   "source": "sindonews",
+   "source": "jpnn",
    "getter": "auto",
-   "title": "Anggota DPR Rina Sa'adah Minta Pasokan Pangan ke Papua Pegunungan Sampai ke Kampung Terpencil",
-   "link": "https://nasional.sindonews.com/read/1779817/15/anggota-dpr-rina-saadah-minta-pasokan-pangan-ke-papua-pegunungan-sampai-ke-kampung-terpencil-1796400739",
-   "pubDate": "Fri, 04 Dec 2026 23:36:39 +0700",
-   "description": "Anggota DPR Rina Saadah meminta Bulog dan Bapanas bekerja bersama pemda agar pasokan pangan ke Papua Pegunungan tiba tepat waktu hingga ke kampung terpencil.",
-   "fetched_at": "2026-12-04T17:09:21+07:00",
+   "title": "Pendaftaran Mudik Gratis Perayaan Natal dan Libur Tahun Baru 2027 Sudah Dibuka",
+   "link": "https://www.jpnn.com/news/pendaftaran-mudik-gratis-perayaan-natal-dan-libur-tahun-baru-2027-sudah-dibuka",
+   "pubDate": "Sat, 05 Dec 2026 06:02:00 +0700",
+   "description": "<img src=\"https://cloud.jpnn.com/photo/galeri/normal/2023/04/18/sejumlah-pemudik-saat-menaiki-kereta-api-di-stasiun-pasar-se-bxe4.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong> - MEDAN - Pemerintah Provinsi Sumatera Utara (Pemprov Sumut) membuka pendaftaran program <a href=\"https://www.jpnn.com/tag/gratis-gratis\" title=\"Semua artikel tentang mudik gratis\">mudik gratis</a> perayaan Natal 2026 dan libur Tahun Baru 2027.",
+   "fetched_at": "2026-12-04T23:56:05+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 157,
-   "content": "Anggota DPR Rina Saadah meminta Bulog dan Bapanas bekerja bersama pemda agar pasokan pangan ke Papua Pegunungan tiba tepat waktu hingga ke kampung terpencil."
+   "content_chars": 454,
+   "content": "<img src=\"https://cloud.jpnn.com/photo/galeri/normal/2023/04/18/sejumlah-pemudik-saat-menaiki-kereta-api-di-stasiun-pasar-se-bxe4.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>JPNN.com</strong> - MEDAN - Pemerintah Provinsi Sumatera Utara (Pemprov Sumut) membuka pendaftaran program <a href=\"https://www.jpnn.com/tag/gratis-gratis\" title=\"Semua artikel tentang mudik gratis\">mudik gratis</a> perayaan Natal 2026 dan libur Tahun Baru 2027."
   },
   {
    "source": "sindonews",
@@ -949,7 +1007,7 @@
    "link": "https://international.sindonews.com/read/1779813/42/trump-serangan-terhadap-iran-masuk-akal-setelah-israel-bentuk-pemerintahan-baru-1796400720",
    "pubDate": "Fri, 04 Dec 2026 23:19:58 +0700",
    "description": "Presiden Amerika Serikat Donald Trump menyatakan serangan lanjutan terhadap Iran akan masuk akal begitu pemerintahan baru terbentuk di sana. Dalam percakapan telepon dengan saluran televisi AS, NewsNation, ia ditanya apakah Israel akan mendapatkan lampu hijau untuk menyerang Iran jika koalisi berhasil dibentuk.",
-   "fetched_at": "2026-12-04T17:09:21+07:00",
+   "fetched_at": "2026-12-04T23:56:03+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -960,77 +1018,47 @@
   {
    "source": "inews",
    "getter": "auto",
-   "title": "Kepala Bappisus Beberkan 4 Tahapan Makar Listyo Sigit cs, Hilangkan Nyawa Presiden?",
-   "link": "https://www.inews.id/news/nasional/kepala-bappisus-beberkan-4-tahapan-makar-listyo-sigit-cs-hilangkan-nyawa-presiden",
-   "pubDate": "Fri, 04 Dec 2026 23:15:00 +0700",
-   "description": "Kepala Bappisus Aries Marsudiyanto membeberkan empat tahapan perbuatan makar yang menyeret nama mantan Kapolri Listyo Sigit Prabowo cs",
-   "fetched_at": "2026-12-04T17:09:21+07:00",
+   "title": "Indonesia Masih Bergantung pada Kedelai Impor, Pemerintah Siapkan Langkah Antisipasi",
+   "link": "https://www.inews.id/news/nasional/indonesia-masih-bergantung-pada-kedelai-impor-pemerintah-siapkan-langkah-antisipasi",
+   "pubDate": "Sat, 05 Dec 2026 06:42:00 +0700",
+   "description": "Pemerintah mengantisipasi kekurangan pasokan kedelai dengan menyiapkan tambahan impor dan pengawasan distribusi untuk menjaga stabilitas harga.",
+   "fetched_at": "2026-12-04T23:56:03+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 134,
-   "content": "Kepala Bappisus Aries Marsudiyanto membeberkan empat tahapan perbuatan makar yang menyeret nama mantan Kapolri Listyo Sigit Prabowo cs"
+   "content_chars": 143,
+   "content": "Pemerintah mengantisipasi kekurangan pasokan kedelai dengan menyiapkan tambahan impor dan pengawasan distribusi untuk menjaga stabilitas harga."
+  },
+  {
+   "source": "republika",
+   "getter": "auto",
+   "title": "Rupiah Melemah ke Rp 18.400-an, Mendag: Tingkatkan Ekspor!",
+   "link": "https://ekonomi.republika.co.id/berita/tpjo6b490/rupiah-melemah-ke-rp-18400an-mendag-tingkatkan-ekspor",
+   "pubDate": "Sat, 05 Dec 2026 06:34:59 +0700",
+   "description": "JAKARTA -- Pelemahan nilai tukar rupiah terhadap dolar AS masih berlanjut hingga menyentuh level Rp 18.400-an per dolar AS. Menanggapi kondisi tersebut, Menteri Perdagangan Budi Santoso mengatakan pemerintah akan...",
+   "fetched_at": "2026-12-04T23:56:01+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 215,
+   "content": "JAKARTA -- Pelemahan nilai tukar rupiah terhadap dolar AS masih berlanjut hingga menyentuh level Rp 18.400-an per dolar AS. Menanggapi kondisi tersebut, Menteri Perdagangan Budi Santoso mengatakan pemerintah akan..."
   },
   {
    "source": "katadata",
    "getter": "auto",
-   "title": "MPR Prioritaskan Musyawarah Pilih Wapres, Voting Jalan Terakhir",
-   "link": "https://katadata.co.id/berita/nasional/6b12bfe0de760/mpr-prioritaskan-musyawarah-pilih-wapres-voting-jalan-terakhir",
-   "pubDate": "Fri, 04 Dec 2026 20:28:00 +0700",
-   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/12/02/2026_12_02-17_54_00_72ed6f3a-ee41-11f1-a01b-0242ac120005_620x413_thumb.jpg\" alt=\"Penetapan nomor urut cawapres di MPR\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>PAH MPR menetapkan Musyawarah Mufakat sebagai jalur utama sebelum voting, dengan pembahasan di rapat gabungan MPR pada Senin (7/12).</p>",
-   "fetched_at": "2026-12-04T17:09:19+07:00",
+   "title": "Chatbot Pemerintah Butuh Tanda Terima Digital",
+   "link": "https://katadata.co.id/indepth/opini/6b121d123758f/chatbot-pemerintah-butuh-tanda-terima-digital",
+   "pubDate": "Sat, 05 Dec 2026 06:45:00 +0700",
+   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/12/04/Ridha_Handayani_Raidin-2026_12_04-08_46_23_ad58f5276aaaf71d31622ca54d115158_620x413_thumb.jpg\" alt=\"Ridha Handayani Raidin\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Chatbot AI pemerintah perlu dilengkapi tanda terima digital agar riwayat jawaban dapat diverifikasi, pengaduan ditelusuri, dan akuntabilitas pelayanan publik terjaga.</p>",
+   "fetched_at": "2026-12-04T23:56:01+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 380,
-   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/12/02/2026_12_02-17_54_00_72ed6f3a-ee41-11f1-a01b-0242ac120005_620x413_thumb.jpg\" alt=\"Penetapan nomor urut cawapres di MPR\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>PAH MPR menetapkan Musyawarah Mufakat sebagai jalur utama sebelum voting, dengan pembahasan di rapat gabungan MPR pada Senin (7/12).</p>"
-  },
-  {
-   "source": "katadata",
-   "getter": "auto",
-   "title": "Banggar DPR Dorong Pemda Cari Sumber Pembiayaan di Tengah Penurunan TKD",
-   "link": "https://katadata.co.id/berita/daerah/6b12ba3c76fca/banggar-dpr-dorong-pemda-cari-sumber-pembiayaan-di-tengah-penurunan-tkd",
-   "pubDate": "Fri, 04 Dec 2026 20:03:00 +0700",
-   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/12/04/Kunjungan_kerja_Banggar_DPR_RI_bersama_Pemerintah_Provinsi_Sumat-2026_12_04-20_03_30_4b1c76838a9028f79b197821f776fcb8_620x413_thumb.jpeg\" alt=\"Kunjungan kerja Banggar DPR RI bersama Pemerintah Provinsi Sumatera Selatan dan sejumlah pemangku kepentingan di Griya Agung, Palembang.\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Banggar DPR mendorong pemerintah daerah mengoptimalkan pembiayaan kreatif menyusul penurunan T",
-   "fetched_at": "2026-12-04T17:09:19+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 500,
-   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/12/04/Kunjungan_kerja_Banggar_DPR_RI_bersama_Pemerintah_Provinsi_Sumat-2026_12_04-20_03_30_4b1c76838a9028f79b197821f776fcb8_620x413_thumb.jpeg\" alt=\"Kunjungan kerja Banggar DPR RI bersama Pemerintah Provinsi Sumatera Selatan dan sejumlah pemangku kepentingan di Griya Agung, Palembang.\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Banggar DPR mendorong pemerintah daerah mengoptimalkan pembiayaan kreatif menyusul penurunan T"
-  },
-  {
-   "source": "katadata",
-   "getter": "auto",
-   "title": "Hashim: Pemerintah akan Beli 1.000 Kapal Pukat dari Inggris",
-   "link": "https://katadata.co.id/berita/industri/6b12b7d3a5b9d/hashim-pemerintah-akan-beli-1000-kapal-pukat-dari-inggris",
-   "pubDate": "Fri, 04 Dec 2026 19:53:00 +0700",
-   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/10/06/2026_10_06-12_55_00_72701c72-c152-11f1-9428-0242ac120009_620x413_thumb.jpg\" alt=\"Pembukaan Indonesia International Sustainability Forum 2026\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Hashim Djojohadikusumo mengatakan pemerintah akan membeli 1.000 kapal pukat dari Inggris.</p>",
-   "fetched_at": "2026-12-04T17:09:19+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 360,
-   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/10/06/2026_10_06-12_55_00_72701c72-c152-11f1-9428-0242ac120009_620x413_thumb.jpg\" alt=\"Pembukaan Indonesia International Sustainability Forum 2026\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Hashim Djojohadikusumo mengatakan pemerintah akan membeli 1.000 kapal pukat dari Inggris.</p>"
-  },
-  {
-   "source": "katadata",
-   "getter": "auto",
-   "title": "MPR Jadwalkan Pembacaan TAP Pemberhentian Gibran pada 11 Desember",
-   "link": "https://katadata.co.id/berita/nasional/6b12b2ac369c6/mpr-jadwalkan-pembacaan-tap-pemberhentian-gibran-pada-11-desember",
-   "pubDate": "Fri, 04 Dec 2026 19:31:00 +0700",
-   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/13/Gibran_serahkan_surat_pengunduran_diri_dari_jabatan_Wakil_Presid-2026_11_13-16_21_07_a77e23158ecb448cf830dfabe5224836_620x413_thumb.jpeg\" alt=\"Gibran serahkan surat pengunduran diri dari jabatan Wakil Presiden ke MPR\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>MPR menjadwalkan pembacaan dan pengumuman TAP pemberhentian Gibran Rakabuming Raka dari posisi wakil presiden pada 11 Desember 2026.</p>",
-   "fetched_at": "2026-12-04T17:09:19+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 479,
-   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/11/13/Gibran_serahkan_surat_pengunduran_diri_dari_jabatan_Wakil_Presid-2026_11_13-16_21_07_a77e23158ecb448cf830dfabe5224836_620x413_thumb.jpeg\" alt=\"Gibran serahkan surat pengunduran diri dari jabatan Wakil Presiden ke MPR\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>MPR menjadwalkan pembacaan dan pengumuman TAP pemberhentian Gibran Rakabuming Raka dari posisi wakil presiden pada 11 Desember 2026.</p>"
+   "content_chars": 419,
+   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/12/04/Ridha_Handayani_Raidin-2026_12_04-08_46_23_ad58f5276aaaf71d31622ca54d115158_620x413_thumb.jpg\" alt=\"Ridha Handayani Raidin\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>Chatbot AI pemerintah perlu dilengkapi tanda terima digital agar riwayat jawaban dapat diverifikasi, pengaduan ditelusuri, dan akuntabilitas pelayanan publik terjaga.</p>"
   }
  ]
 }
