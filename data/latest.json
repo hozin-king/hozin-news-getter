@@ -1,165 +1,51 @@
 {
- "updated_at": "2026-12-09T13:21:56+07:00",
+ "updated_at": "2026-12-10T04:59:55+07:00",
  "count": 100,
  "articles": [
   {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "Indonesia-Australia Perkuat Kerja Sama Rantai Pasok dan Nilai Tambah",
-   "link": "https://nikel.co.id/2026/12/08/indonesia-australia-perkuat-kerja-sama-rantai-pasok-dan-nilai-tambah/",
-   "pubDate": "Tue, 08 Dec 2026 12:29:53 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA – Australia menyoroti pentingnya penguatan kerja sama rantai pasok dan peningkatan nilai tambah antara Indonesia dan Australia untuk mendukung ketahanan pangan, penciptaan lapangan kerja, serta pertumbuhan ekonomi kedua negara. Wakil Kepala Perwakilan Kedutaan Besar Australia di Jakarta, Gita Kamath, mengatakan hubungan ekonomi Indonesia dan Australia memiliki sifat saling melengkapi. Kerja sama kedua negara [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3977
-  },
-  {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "Bank Dunia Ingatkan Ketidakpastian Global, Tekankan Pentingnya Kredibilitas Kebijakan",
-   "link": "https://nikel.co.id/2026/12/08/bank-dunia-ingatkan-ketidakpastian-global-tekankan-pentingnya-kredibilitas-kebijakan/",
-   "pubDate": "Tue, 08 Dec 2026 12:24:49 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA – Bank Dunia mengingatkan pentingnya menjaga stabilitas dan kredibilitas kebijakan ekonomi Indonesia di tengah ketidakpastian global. Kondisi eksternal yang semakin menantang, termasuk semakin sulitnya pembiayaan dari luar negeri bagi negara-negara berkembang, menjadi salah satu faktor yang perlu diwaspadai. Kepala Ekonom Negara Bank Dunia untuk Indonesia dan Timor-Leste David Knight mengatakan perekonomian Indonesia sejauh [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3374
-  },
-  {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "Pasokan Listrik Andal Jadi Kunci Produktivitas Industri Pertambangan",
-   "link": "https://nikel.co.id/2026/12/08/pasokan-listrik-andal-jadi-kunci-produktivitas-industri-pertambangan/",
-   "pubDate": "Tue, 08 Dec 2026 12:19:17 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA – Direktur Jenderal Ketenagalistrikan Kementerian Energi dan Sumber Daya Mineral (ESDM) Arsyadany Ghana Akmalputri mengatakan bahwa keandalan pasokan listrik menjadi salah satu faktor penting dalam mendukung produktivitas sektor pertambangan, khususnya dalam pengembangan industri hilirisasi. Kebutuhan tersebut semakin besar seiring berkembangnya kegiatan pengolahan mineral yang memerlukan pasokan energi secara kontinu serta didukung infrastruktur ketenagalistrikan [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 4283
-  },
-  {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "Ditjen Minerba Perkuat Integrasi Sistem Pemantauan dan Verifikasi Penjualan melalui SIMBARA",
-   "link": "https://nikel.co.id/2026/12/08/ditjen-minerba-perkuat-integrasi-sistem-pemantauan-dan-verifikasi-penjualan-melalui-simbara/",
-   "pubDate": "Tue, 08 Dec 2026 12:11:55 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA – Direktorat Jenderal Mineral dan Batu Bara (Ditjen Minerba) Kementerian Energi dan Sumber Daya Mineral (ESDM) terus memperkuat digitalisasi pengawasan sektor pertambangan melalui integrasi berbagai aplikasi. Langkah ini dilakukan untuk meningkatkan pengelolaan data dan pengawasan kegiatan pertambangan, mulai dari tahap eksplorasi, operasi produksi, penyampaian Rencana Kerja dan Anggaran Biaya (RKAB), hingga penjualan. Direktur [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3743
-  },
-  {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "Dirjen Minerba: Penggunaan Teknologi Baterai di Sektor Pertambangan Berpotensi Menekan Biaya Operasional Perusahaan",
-   "link": "https://nikel.co.id/2026/12/08/dirjen-minerba-penggunaan-teknologi-baterai-di-sektor-pertambangan-berpotensi-menekan-biaya-operasional-perusahaan/",
-   "pubDate": "Tue, 08 Dec 2026 12:03:04 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA – Direktur Jenderal Mineral dan Batubara (Minerba) Kementerian Energi dan Sumber Daya Mineral (ESDM) Tri Winarno mengatakan bahwa penggunaan teknologi baterai di sektor pertambangan berpotensi menekan biaya operasional perusahaan. Meski membutuhkan investasi awal yang cukup tinggi, teknologi tersebut dapat menjadi solusi untuk meningkatkan efisiensi kegiatan pertambangan dalam jangka panjang. “Memang, dari sisi belanja [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3848
-  },
-  {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "Implementasi Regulasi Masih Jadi Tantangan Tata Kelola Nikel",
-   "link": "https://nikel.co.id/2026/12/08/implementasi-regulasi-masih-jadi-tantangan-tata-kelola-nikel/",
-   "pubDate": "Tue, 08 Dec 2026 11:36:41 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA – Efektivitas penerapan regulasi masih menjadi tantangan dalam memperkuat tata kelola industri pertambangan Indonesia. Meskipun sejumlah ketentuan pemerintah dinilai telah memadai, pelaksanaannya di lapangan belum sepenuhnya berjalan sesuai dengan tujuan yang ditetapkan. Consultant Natural Resource Governance Institute (NRGI) Indonesia Frenky Simanjuntak mengatakan persoalan tata kelola pertambangan tidak semata-mata disebabkan oleh kekurangan regulasi. Berdasarkan [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 4792
-  },
-  {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "Bank Dunia Dorong Reformasi Persaingan Usaha untuk Tingkatkan Produktivitas",
-   "link": "https://nikel.co.id/2026/12/08/bank-dunia-dorong-reformasi-persaingan-usaha-untuk-tingkatkan-produktivitas/",
-   "pubDate": "Tue, 08 Dec 2026 11:28:13 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA – Bank Dunia mendorong reformasi persaingan usaha dan pembukaan pasar domestik untuk meningkatkan produktivitas serta memperkuat iklim investasi di Indonesia. Penanganan pembatasan pasar yang tidak semestinya dan penguatan netralitas persaingan dinilai menjadi bagian penting dari agenda reformasi ekonomi. Kepala Ekonom Negara Bank Dunia untuk Indonesia dan Timor-Leste, David Knight, mengatakan peningkatan produktivitas dan [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3200
-  },
-  {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "APNI Soroti Ketimpangan Posisi Tawar Penambang dan Pembeli Bijih Nikel",
-   "link": "https://nikel.co.id/2026/12/08/apni-soroti-ketimpangan-posisi-tawar-penambang-dan-pembeli-bijih-nikel/",
-   "pubDate": "Tue, 08 Dec 2026 11:21:06 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA — Asosiasi Penambang Nikel Indonesia (APNI) menyoroti ketimpangan posisi tawar antara penambang dan pembeli dalam mekanisme perdagangan bijih nikel domestik. Kondisi tersebut dinilai berpotensi merugikan penambang karena pembeli memiliki kendali besar dalam menentukan harga, hasil survei, hingga basis pengiriman bijih nikel. Dewan Penasihat Pertambangan APNI Djoko Widajatno mengatakan kewajiban penjualan bijih nikel di [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3454
-  },
-  {
-   "source": "nikel",
-   "getter": "auto",
-   "title": "APNI Dukung RUU Komoditas Strategis, Minta Perlindungan Harga bagi Penambang Nikel",
-   "link": "https://nikel.co.id/2026/12/08/apni-dukung-ruu-komoditas-strategis-minta-perlindungan-harga-bagi-penambang-nikel/",
-   "pubDate": "Tue, 08 Dec 2026 10:46:13 +0000",
-   "description": "NIKEL.CO.ID, JAKARTA — Asosiasi Penambang Nikel Indonesia (APNI) menyatakan dukungan terhadap penyusunan Rancangan Undang-Undang (RUU) tentang Komoditas Strategis. Regulasi tersebut dinilai penting untuk memperkuat tata kelola komoditas mineral nasional, menciptakan mekanisme perdagangan yang adil, serta memberikan perlindungan kepada pelaku usaha, khususnya penambang nikel. Dewan Penasihat Pertambangan APNI Djoko Widajatno menyampaikan, tiga visi utama sebagai bahan [&#8230;]",
-   "fetched_at": "2026-12-08T23:45:26+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3608
-  },
-  {
    "source": "kemenag",
    "getter": "auto",
-   "title": "Menag Ajak Doakan Pemimpin Bangsa dan Jaga Kebersamaan",
-   "link": "https://kemenag.go.id/nasional/menag-ajak-doakan-pemimpin-bangsa-dan-jaga-kebersamaan-IQaD8",
-   "pubDate": "Tue, 08 Dec 2026 17:31:00 GMT",
-   "description": "Menteri Agama Nasaruddin Umar mengajak seluruh elemen bangsa mendoakan kebaikan Indonesia serta para pemimpin agar senantiasa diberikan kekuatan dalam menjalankan amanah dan membawa kemaslahatan bagi masyarakat. Menag menyambut baik setiap ajakan untuk memanjatkan doa bagi negeri.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
+   "title": "Seruan Tokoh Lintas Agama di Jayapura: Delapan Langkah Menjaga Papua Tanah Damai",
+   "link": "https://kemenag.go.id/daerah/seruan-tokoh-lintas-agama-di-jayapura-delapan-langkah-menjaga-papua-tanah-damai-4BWSe",
+   "pubDate": "Wed, 09 Dec 2026 07:46:00 GMT",
+   "description": "Tokoh lintas agama di Tanah Papua mengeluarkan delapan poin seruan bersama untuk memperkuat persatuan, menghentikan segala bentuk kekerasan, dan menjaga stabilitas keamanan. Kesepakatan itu lahir dalam Rapat Koordinasi Lintas Sektoral Keamanan dan Kehidupan Sosial Kemasyarakatan bertema “Bersatu dalam Doa, Bersinergi dalam Tindakan, Menjaga Kedamaian dan Stabilitas Keamanan demi Papua yang Aman, Damai, dan Sejahtera” di Aula Sasana Krida Bhakti Kantor Wilayah Kementerian Agama Papua",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
    "categories": [],
    "content_status": "partial",
-   "content_chars": 281
+   "content_chars": 487
   },
   {
    "source": "kemenag",
    "getter": "auto",
-   "title": "Irjen Kemenag Tekankan Integritas, Disiplin, dan Kesederhanaan bagi Jajaran Ditjen Pesantren",
-   "link": "https://kemenag.go.id/nasional/irjen-kemenag-tekankan-integritas-disiplin-dan-kesederhanaan-bagi-jajaran-ditjen-pesantren-MVIbm",
-   "pubDate": "Tue, 08 Dec 2026 16:29:00 GMT",
-   "description": "Inspektur Jenderal Kementerian Agama Khairunas menegaskan pentingnya integritas, kedisiplinan, dan kesederhanaan bagi seluruh pejabat dan pegawai Direktorat Jenderal (Ditjen) Pesantren. Pesan tersebut disampaikan dalam pembinaan jajaran Ditjen Pesantren di Bogor.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
+   "title": "Ditjen Pesantren: Rumah Bersama Memajukan Pesantren Indonesia",
+   "link": "https://kemenag.go.id/feature/ditjen-pesantren-rumah-bersama-memajukan-pesantren-indonesia-G9HnI",
+   "pubDate": "Wed, 09 Dec 2026 06:17:00 GMT",
+   "description": "Penyerahan surat keputusan (SK) pegawai yang dirangkaikan dengan pembinaan ASN Direktorat Jenderal Pesantren Kementerian Agama menjadi momentum penting dalam perjalanan lembaga baru ini. Selain menandai penguatan formasi sumber daya manusia pascapembentukan Ditjen Pesantren, kegiatan tersebut mempertemukan para pegawai dari berbagai daerah di Indonesia dalam satu keluarga besar.",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
    "categories": [],
    "content_status": "partial",
-   "content_chars": 263
+   "content_chars": 381
   },
   {
    "source": "kemenag",
    "getter": "auto",
-   "title": "Lima Pesan Wamenag untuk Ditjen Pesantren: Jaga Kemandirian hingga Perlindungan Santri",
-   "link": "https://kemenag.go.id/nasional/lima-pesan-wamenag-untuk-ditjen-pesantren-jaga-kemandirian-hingga-perlindungan-santri-dmrB5",
-   "pubDate": "Tue, 08 Dec 2026 16:03:00 GMT",
-   "description": "Wakil Menteri Agama RI Romo Muhammad Syafi’i menegaskan bahwa pengembangan pesantren ke depan harus mampu menjawab perkembangan zaman tanpa kehilangan tradisi serta karakter khasnya. Saat membuka Pembinaan Pegawai Direktorat Jenderal (Ditjen) Pesantren di Bogor, Jawa Barat, Wamenag menyampaikan lima pesan sebagai pijakan penguatan kelembagaan pesantren.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
+   "title": "Serat Wulangreh, Pendidikan Kontemporer, dan Etika Antikorupsi",
+   "link": "https://kemenag.go.id/opini/serat-wulangreh-pendidikan-kontemporer-dan-etika-antikorupsi-5sEc2",
+   "pubDate": "Wed, 09 Dec 2026 06:01:00 GMT",
+   "description": "Di tengah kehidupan yang kian riuh oleh perebutan kuasa dan kepentingan, korupsi bukan sekadar persoalan hukum, melainkan juga cermin dari rapuhnya budi pekerti manusia. Jauh sebelum pendidikan antikorupsi menjadi perhatian dalam wacana modern, para pujangga Jawa telah menitipkan ajaran tentang kejujuran, kesederhanaan, pengendalian diri, dan tanggung jawab melalui karya sastra.",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 381
+  },
+  {
+   "source": "kemenag",
+   "getter": "auto",
+   "title": "Realisasi Program Prioritas Nasional di Kemenag Capai 93%, Apa Saja?",
+   "link": "https://kemenag.go.id/nasional/realisasi-program-prioritas-nasional-di-kemenag-capai-93-apa-saja-zVNQM",
+   "pubDate": "Wed, 09 Dec 2026 05:45:00 GMT",
+   "description": "Kementerian Agama (Kemenag) mencatat realisasi Program Prioritas Nasional mencapai 92,86 persen atau mendekati 93 persen per 7 Desember 2026. Capaian tersebut dari pelaksanaan program yang menyentuh masyarakat, mulai dari bantuan biaya pendidikan bagi siswa dan mahasiswa, operasional madrasah dan pesantren, hingga tunjangan kesejahteraan guru dan dosen.",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
    "categories": [],
    "content_status": "partial",
    "content_chars": 355
@@ -167,88 +53,78 @@
   {
    "source": "kemenag",
    "getter": "auto",
-   "title": "39 PTKN Tembus Predikat Informatif, UIN Surakarta Peringkat Ketiga Nasional Kelompok PTN",
-   "link": "https://kemenag.go.id/nasional/39-ptkn-tembus-predikat-informatif-uin-surakarta-peringkat-ketiga-nasional-kelompok-ptn-Zv4Ji",
-   "pubDate": "Tue, 08 Dec 2026 12:05:00 GMT",
-   "description": "Lompatan keterbukaan informasi publik di lingkungan Perguruan Tinggi Keagamaan Negeri (PTKN) Kementerian Agama kian nyata. Sebanyak 39 PTKN berhasil meraih predikat Informatif dalam Anugerah Keterbukaan Informasi Publik 2026 kategori Perguruan Tinggi Negeri (PTN). Capaian ini menempatkan Universitas Islam Negeri (UIN) Raden Mas Said Surakarta di posisi ketiga nasional, bersaing dengan puluhan perguruan tinggi negeri lainnya di Indonesia.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
+   "title": "75.153 Peserta Ikuti Pelatihan Daring Cegah Kekerasan di Pesantren, Indeks Evaluasi Capai 86,29",
+   "link": "https://kemenag.go.id/nasional/75153-peserta-ikuti-pelatihan-daring-cegah-kekerasan-di-pesantren-indeks-evaluasi-capai-8629-Swho6",
+   "pubDate": "Wed, 09 Dec 2026 05:29:00 GMT",
+   "description": "Sebanyak 75.153 peserta tercatat mengikuti Pelatihan Pencegahan dan Penanganan Kekerasan di Pesantren bagi Musyrif dan Musyrifah sepanjang dua angkatan di platform MOOC PINTAR Kementerian Agama, dengan capaian indeks evaluasi empat level Kirkpatrick sebesar 86,29 (predikat Baik). Angka partisipasi yang menembus 75 ribu lebih ini menegaskan kuatnya jangkauan pelatihan sekaligus kesiapan ekosistem pesantren membangun budaya pengasuhan yang aman dan melindungi santri.",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
    "categories": [],
    "content_status": "partial",
-   "content_chars": 441
+   "content_chars": 469
   },
   {
    "source": "kemenag",
    "getter": "auto",
-   "title": "Jelang Nataru, Kemenag Siapkan 6.291 Masjid dan Rumah Ibadah Jadi Posko Perjalanan",
-   "link": "https://kemenag.go.id/nasional/jelang-nataru-kemenag-siapkan-6291-masjid-dan-rumah-ibadah-jadi-posko-perjalanan-RqzX2",
-   "pubDate": "Tue, 08 Dec 2026 11:31:00 GMT",
-   "description": "\"Sektor Kementerian Agama dan Polri merupakan penjuru yang utama. (Jadi) best practices yang sudah terjadi selama ini saya kira untuk bisa terus dipertahankan,\" kata Menko PMK.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 176
-  },
-  {
-   "source": "kemenag",
-   "getter": "auto",
-   "title": "Nilai-Nilai Kepesantrenan sebagai Ikhtiar Menjaga Marwah Pesantren, Perlukah?",
-   "link": "https://kemenag.go.id/opini/nilai-nilai-kepesantrenan-sebagai-ikhtiar-menjaga-marwah-pesantren-perlukah-6nybj",
-   "pubDate": "Tue, 08 Dec 2026 11:17:00 GMT",
-   "description": "Eksistensi sebuah institusi akan terus diakui apabila ia memiliki nilai (value) yang hidup dan diterapkan dalam keseharian. Prinsip ini berlaku pula bagi pesantren. Sejak berabad-abad silam hingga hari ini, pesantren mampu bertahan melintasi zaman karena memiliki nilai-nilai luhur yang terus dijaga sekaligus diadaptasikan. Pertanyaannya, apakah nilai-nilai tersebut sudah terumuskan secara tertulis atau masih sebatas tradisi lisan?",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 434
-  },
-  {
-   "source": "kemenag",
-   "getter": "auto",
-   "title": "Kemenag Peringkat I Keterbukaan Informasi 2026, 39 PTKN Raih Predikat Informatif",
-   "link": "https://kemenag.go.id/pers-rilis/kemenag-peringkat-i-keterbukaan-informasi-2026-39-ptkn-raih-predikat-informatif-77Szu",
-   "pubDate": "Tue, 08 Dec 2026 11:01:00 GMT",
-   "description": "Kementerian Agama meraih peringkat pertama badan publik kategori Kementerian dan Lembaga (K/L) dengan predikat Informatif pada Anugerah Keterbukaan Informasi Publik 2026 yang digelar Komisi Informasi Pusat (KIP) di Jakarta. Capaian ini semakin diperkuat dengan keberhasilan 39 Perguruan Tinggi Keagamaan Negeri (PTKN) binaan Kemenag yang juga meraih predikat Informatif pada kategori Perguruan Tinggi Negeri.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 408
-  },
-  {
-   "source": "kemenag",
-   "getter": "auto",
-   "title": "Pemerintah Siagakan Posko Layanan di Sepanjang Jalur Nataru 2026/2027",
-   "link": "https://kemenag.go.id/nasional/pemerintah-siagakan-posko-layanan-di-sepanjang-jalur-nataru-20262027-usfI0",
-   "pubDate": "Tue, 08 Dec 2026 10:45:00 GMT",
-   "description": "Pemerintah menyiagakan posko pelayanan masyarakat di sepanjang jalur libur Natal 2026 dan Tahun Baru 2027 (Nataru). Langkah ini diambil guna mengantisipasi pergerakan warga yang diproyeksikan mencapai 127,78 juta orang sekaligus mempersiapkan agar ibadah Natal berlangsung aman dan lancar.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
+   "title": "Komisi VIII Apresiasi Capaian Kemenag dan Penghargaan KIP",
+   "link": "https://kemenag.go.id/nasional/komisi-viii-apresiasi-capaian-kemenag-dan-penghargaan-kip-HcMKx",
+   "pubDate": "Wed, 09 Dec 2026 05:10:00 GMT",
+   "description": "Anggota Komisi VIII DPR, Hidayat Nur Wahid, mengapresiasi capaian Kementerian Agama (Kemenag) sebagai badan publik peringkat pertama kategori Kementerian dan Lembaga dengan predikat Informatif pada Anugerah Keterbukaan Informasi Publik 2026. Penghargaan ini diberikan oleh Komisi Informasi Pusat (KIP).",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
-   "content_chars": 289
+   "content_chars": 302
   },
   {
    "source": "kemenag",
    "getter": "auto",
-   "title": "Ilusi Penguasaan: Pelajaran dari Sistem Sorogan di Era AI",
-   "link": "https://kemenag.go.id/opini/ilusi-penguasaan-pelajaran-dari-sistem-sorogan-di-era-ai-XwyJl",
-   "pubDate": "Tue, 08 Dec 2026 10:15:00 GMT",
-   "description": "Illusion of mastery. Istilah itu pertama kali saya dengar dari seminar kolaborasi antara ALII UIN Jakarta dan APACS UNSW tentang tata kelola AI di dua kampus tersebut.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
+   "title": "Wamenag Serukan Transformasi Pesantren, Santri Harus Kuasai Teknologi dan Keahlian",
+   "link": "https://kemenag.go.id/nasional/wamenag-serukan-transformasi-pesantren-santri-harus-kuasai-teknologi-dan-keahlian-VafpY",
+   "pubDate": "Wed, 09 Dec 2026 05:03:00 GMT",
+   "description": "Wakil Menteri Agama Romo Muhammad Syafi’i mendorong pesantren memperkuat kompetensi keilmuan dan keterampilan santri agar mampu menjawab tantangan zaman. Menurutnya, lulusan pesantren tidak cukup hanya memiliki pemahaman agama yang kuat, tetapi juga harus menguasai ilmu pengetahuan, teknologi, dan keahlian profesional yang dibutuhkan masyarakat.",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
    "categories": [],
    "content_status": "partial",
-   "content_chars": 167
+   "content_chars": 347
   },
   {
    "source": "kemenag",
    "getter": "auto",
-   "title": "Ditjen Pesantren Perluas Cakupan Pendataan EMIS, Proyeksi Ekosistem Tembus 12 Juta Santri",
-   "link": "https://kemenag.go.id/nasional/ditjen-pesantren-perluas-cakupan-pendataan-emis-proyeksi-ekosistem-tembus-12-juta-santri-D5Jc8",
-   "pubDate": "Tue, 08 Dec 2026 09:47:00 GMT",
-   "description": "Direktorat Jenderal Pesantren Kementerian Agama memperluas cakupan pendataan sistem informasi manajemen pendidikan Islam (EMIS) untuk menyajikan gambaran ekosistem pesantren yang lebih utuh dan akurat. Melalui perluasan basis data ini, jumlah santri dan peserta didik di lingkungan pesantren yang semula tercatat sekitar 4,6 juta diproyeksikan meningkat menjadi 6,2 juta, bahkan berpotensi menembus lebih dari 12 juta apabila menghitung keseluruhan ekosistem pendidikan pesantren.",
-   "fetched_at": "2026-12-08T23:45:24+07:00",
+   "title": "Stop Korupsi! Kokohkan Moralitas dan Integritas",
+   "link": "https://kemenag.go.id/buddha/stop-korupsi-kokohkan-moralitas-dan-integritas-Y6oNJ",
+   "pubDate": "Wed, 09 Dec 2026 04:45:00 GMT",
+   "description": "Korupsi merupakan salah satu bentuk penyimpangan moral, dalam ajaran Buddha korupsi berkaitan erat dengan tiga akar ketidakbaikan (akusala-mula), yaitu keserakahan (lobha), kebencian (dosa), dan kebodohan batin (moha).",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
+   "categories": [
+    "korupsi"
+   ],
+   "content_status": "partial",
+   "content_chars": 218
+  },
+  {
+   "source": "kemenag",
+   "getter": "auto",
+   "title": "Filologi Nusantara Mendunia: Kiprah Ilmiah Prof. Oman Fathurahman di Balik Capaian Top 5% SciRank 2026",
+   "link": "https://kemenag.go.id/internasional/filologi-nusantara-mendunia-kiprah-ilmiah-prof-oman-fathurahman-di-balik-capaian-top-5-scirank-2026-pydI6",
+   "pubDate": "Wed, 09 Dec 2026 04:33:00 GMT",
+   "description": "Guru Besar Filologi Universitas Islam Negeri (UIN) Syarif Hidayatullah Jakarta, Prof. Dr. Oman Fathurahman, M.Hum., menjadi salah satu akademisi Perguruan Tinggi Keagamaan Islam Negeri (PTKIN) yang masuk dalam jajaran World’s Top 5% Scientists versi SciRank Global Registry yang dirilis pada awal Desember 2026. Capaian Prof Oman, panggilan akrabnya, ini menegaskan kuatnya posisi riset naskah keagamaan dan kebudayaan nusantara di kancah akademik internasional.",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
    "categories": [],
    "content_status": "partial",
-   "content_chars": 480
+   "content_chars": 462
+  },
+  {
+   "source": "kemenag",
+   "getter": "auto",
+   "title": "Riset Pembiasaan Tugas Rumah Tangga Antar Widyaiswara BDK Palembang Raih Pemakalah Terbaik KINFTRA 2026",
+   "link": "https://kemenag.go.id/daerah/riset-pembiasaan-tugas-rumah-tangga-antar-widyaiswara-bdk-palembang-raih-pemakalah-terbaik-kinftra-2026-k371k",
+   "pubDate": "Wed, 09 Dec 2026 04:31:00 GMT",
+   "description": "Riset tentang pembiasaan tugas rumah tangga (household chores) dan kemandirian peserta didik yang terinspirasi praktik baik di Republik Rakyat Tiongkok (RRT) mengantarkan Widyaiswara Ahli Madya Balai Diklat Keagamaan (BDK) Palembang, Agustina, meraih predikat Pemakalah Terbaik kategori Kurikulum Berbasis Cinta pada Konferensi Ilmiah Nasional Facilitators-Trainers Road to Bali (KINFTRA) 2026.",
+   "fetched_at": "2026-12-09T08:01:41+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 394
   },
   {
    "source": "undip",
@@ -257,7 +133,7 @@
    "link": "https://undip.ac.id/post/63383/tep-undip-latih-pengolahan-jagung-dan-silase-pakan-ternak-telang-banyuasin.html",
    "pubDate": "Tue, 08 Dec 2026 15:00:00 +0000",
    "description": "<p>UNDIP, Banyuasin (8/12) &#8211; Upaya meningkatkan nilai tambah komoditas pertanian terus dilakukan Tim Ekspedisi Patriot Universitas Diponegoro (TEP UNDIP) di Kawasan Transmigrasi Telang, Kabupaten Banyuasin, Sumatera Selatan. Salah satunya melalui [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63383/tep-undip-latih-pengolahan-jagung-dan-silase-pakan-ternak-telang-banyuasin.html\">TEP UNDIP Dorong Hilirisasi Jagung di Telang, Limbah Tanaman Diolah Menjadi Pakan Ternak Bernilai Ek",
-   "fetched_at": "2026-12-08T23:45:23+07:00",
+   "fetched_at": "2026-12-09T08:01:39+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 6085
@@ -269,7 +145,7 @@
    "link": "https://undip.ac.id/post/63390/puan-maharani-hadir-di-undip-buka-kongres-perempuan-nasional-2026-perkuat-ruang-kolaborasi-undip-dalam-pemberdayaan-perempuan.html",
    "pubDate": "Tue, 08 Dec 2026 03:46:56 +0000",
    "description": "<p>UNDIP, Semarang (8/12) – Universitas Diponegoro (UNDIP) menjadi tuan rumah Kongres Perempuan Nasional 2026 yang berlangsung pada 7–9 Desember 2026. Pembukaan Kongres digelar di Muladi Dome, Kampus UNDIP Tembalang, Semarang, [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63390/puan-maharani-hadir-di-undip-buka-kongres-perempuan-nasional-2026-perkuat-ruang-kolaborasi-undip-dalam-pemberdayaan-perempuan.html\">Puan Maharani Hadir di UNDIP Buka Kongres Perempuan Nasional 2026, Perkuat ",
-   "fetched_at": "2026-12-08T23:45:23+07:00",
+   "fetched_at": "2026-12-09T08:01:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -283,7 +159,7 @@
    "link": "https://undip.ac.id/post/63378/ubah-limbah-jadi-energi-masa-depan-mahasiswa-undip-raih-penghargaan-startup-berbasis-komoditas-terbaik-nasional-2026.html",
    "pubDate": "Mon, 07 Dec 2026 01:18:02 +0000",
    "description": "<p>UNDIP, Jakarta (7/12) &#8211; Limbah buah, molase tebu, dan cangkang telur mengantarkan enam mahasiswa Universitas Diponegoro (UNDIP) ke panggung penghargaan nasional. GENARI (Geni Lestari), startup asal Semarang yang mengembangkan bahan [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63378/ubah-limbah-jadi-energi-masa-depan-mahasiswa-undip-raih-penghargaan-startup-berbasis-komoditas-terbaik-nasional-2026.html\">Ubah Limbah Jadi Energi Masa Depan, Mahasiswa UNDIP Raih Penghargaan S",
-   "fetched_at": "2026-12-08T23:45:23+07:00",
+   "fetched_at": "2026-12-09T08:01:39+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 4270
@@ -295,7 +171,7 @@
    "link": "https://undip.ac.id/post/63352/tep-undip-uji-tanah-sederhana-petani-ppl-senggi-keerom.html",
    "pubDate": "Sat, 05 Dec 2026 23:11:00 +0000",
    "description": "<p>UNDIP, Keerom Papua (6/12) &#8211; Tim Ekspedisi Patriot Universitas Diponegoro (TEP UNDIP) Tim 7 memperkenalkan teknologi uji tanah sederhana melalui demonstrasi perakitan dan pengujian alat bersama anggota kelompok tani dan [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63352/tep-undip-uji-tanah-sederhana-petani-ppl-senggi-keerom.html\">Mengenal Kondisi Lahan Lewat Nyala Lampu: TEP UNDIP Latih Petani Keerom Rakit Alat Uji Tanah</a> appeared first on <a href=\"https://undip.ac.id\"",
-   "fetched_at": "2026-12-08T23:45:23+07:00",
+   "fetched_at": "2026-12-09T08:01:39+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 4190
@@ -307,7 +183,7 @@
    "link": "https://undip.ac.id/post/63370/kunjungan-upn-veteran-jawa-timur-undip-tata-kelola.html",
    "pubDate": "Fri, 04 Dec 2026 15:52:53 +0000",
    "description": "<p>UNDIP, Semarang (4/12) – Universitas Diponegoro (UNDIP) menerima kunjungan delegasi Universitas Pembangunan Nasional (UPN) Veteran Jawa Timur pada Jumat, 4 Desember 2026. Kunjungan ini menjadi kesempatan bagi kedua perguruan tinggi [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63370/kunjungan-upn-veteran-jawa-timur-undip-tata-kelola.html\">Senat Akademik UNDIP Terima Kunjungan UPN Veteran Jawa Timur, Bahas Tata Kelola Perguruan Tinggi</a> appeared first on <a href=\"https://undip.",
-   "fetched_at": "2026-12-08T23:45:23+07:00",
+   "fetched_at": "2026-12-09T08:01:39+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 3727
@@ -319,7 +195,7 @@
    "link": "https://undip.ac.id/post/63320/alumni-undip-memimpin-kampus-bergengsi-dari-binus-hingga-cenderawasih.html",
    "pubDate": "Fri, 04 Dec 2026 02:47:00 +0000",
    "description": "<p>UNDIP, Semarang (4/12) &#8211; Alumni Universitas Diponegoro (UNDIP) menorehkan jejak kepemimpinan di berbagai perguruan tinggi terkemuka di Indonesia, dari BINUS University di Jakarta, Universitas Sebelas Maret di Solo, hingga Universitas Tanjungpura [&#8230;]</p>\n<p>The post <a href=\"https://undip.ac.id/post/63320/alumni-undip-memimpin-kampus-bergengsi-dari-binus-hingga-cenderawasih.html\">Alumni UNDIP Memimpin Kampus Bergengsi: dari BINUS hingga Cenderawasih</a> appeared first on <a href=\"h",
-   "fetched_at": "2026-12-08T23:45:23+07:00",
+   "fetched_at": "2026-12-09T08:01:39+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -329,11 +205,73 @@
   {
    "source": "pesisirselatankab",
    "getter": "auto",
+   "title": "Lindungi Keringat Pekerja Sawit, Diskukmnakertrans dan BPJS Ketenagakerjaan Pessel Gelar Sosialisasi",
+   "link": "https://pesisirselatankab.go.id/berita/lindungi-keringat-pekerja-sawit-diskukmnakertrans-dan-bpjs-ketenagakerjaan-pessel-gelar-sosialisasi",
+   "pubDate": "Wed, 09 Dec 2026 13:18:02 +0700",
+   "description": "Di balik tandan-tandan sawit yang dipanen setiap pekan, tersimpan kerja keras para petani dan pekerja mandiri yang setiap hari bergulat dengan risiko tinggi di tengah kebun. Ketika negara hadir memastikan setiap tetes keringat mereka terlindungi jaminan sosial, ketenangan bekerja tidak lagi menjadi…",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 300
+  },
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
+   "title": "Teguhkan Komitmen Tata Kelola Bersih, Wabup Risnaldi Bersama Forkopimda Ikuti Puncak Hakordia 2026 Secara Daring",
+   "link": "https://pesisirselatankab.go.id/berita/teguhkan-komitmen-tata-kelola-bersih-wabup-risnaldi-bersama-forkopimda-ikuti-puncak-hakordia-2026-se",
+   "pubDate": "Wed, 09 Dec 2026 09:08:17 +0700",
+   "description": "Kepercayaan rakyat adalah napas utama bagi berjalannya roda pemerintahan yang bermartabat. Ketika integritas dijaga bukan karena rasa takut diawasi, melainkan lahir dari kesadaran moral untuk melayani dengan jujur, di sanalah pembangunan daerah menemukan keberkahannya. Semangat memperkokoh benteng…",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 299
+  },
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
+   "title": "Peringati Hakordia 2026, Pemkab Pessel Teguhkan Komitmen Pelayanan Bersih dan Berintegritas",
+   "link": "https://pesisirselatankab.go.id/berita/peringati-hakordia-2026-pemkab-pessel-teguhkan-komitmen-pelayanan-bersih-dan-berintegritas",
+   "pubDate": "Wed, 09 Dec 2026 09:02:06 +0700",
+   "description": "Kepercayaan masyarakat adalah modal terbesar dalam membangun sebuah daerah. Ketika setiap kebijakan lahir dari niat yang tulus dan setiap rupiah anggaran dikelola dengan penuh kejujuran, pembangunan tidak hanya berdiri megah secara fisik, tetapi juga menghadirkan keberkahan dan rasa keadilan yang…",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 298
+  },
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
+   "title": "Sambut Kepulangan Dunsanak Tahap Kedua dari Tanah Papua, Sekda Zainal Arifin Ini tanggung jawab moral.",
+   "link": "https://pesisirselatankab.go.id/berita/sambut-kepulangan-dunsanak-tahap-kedua-dari-tanah-papua-sekda-zainal-arifin-ini-tanggung-jawab-moral",
+   "pubDate": "Wed, 09 Dec 2026 08:48:33 +0700",
+   "description": "Tidak ada pelukan yang lebih menghangatkan setelah melewati hari-hari penuh kecemasan di tanah rantau selain kembali menjejakkan kaki di kampung halaman dan disambut oleh saudara sendiri. Kehadiran pemerintah di tengah kepulangan warga bukan sekadar menjalankan tugas protokol, melainkan wujud nyata…",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 300
+  },
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
+   "title": "Melalui KOPI Pessel, Agustina Ungkap Strategi Dinkes Lindungi Perantau dari Papua",
+   "link": "https://pesisirselatankab.go.id/berita/melalui-kopi-pessel-agustina-ungkap-strategi-dinkes-lindungi-perantau-dari-papua",
+   "pubDate": "Tue, 08 Dec 2026 18:37:12 +0700",
+   "description": "Kepulangan sejumlah perantau asal Kabupaten Pesisir Selatan, Sumatera Barat, dari Papua menjadi perhatian serius Pemerintah Kabupaten Pesisir Selatan (Pemkab Pessel). Tidak hanya memastikan mereka kembali dengan selamat, pemerintah daerah juga menyiapkan pendampingan kesehatan, termasuk pemulihan…",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 298
+  },
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
    "title": "Sinergi di Pematang Sawah, Dinas Pertanian Pessel Canangkan Tanam Serentak di Airpura",
    "link": "https://pesisirselatankab.go.id/berita/sinergi-di-pematang-sawah-dinas-pertanian-pessel-canangkan-tanam-serentak-di-airpura",
    "pubDate": "Tue, 08 Dec 2026 17:49:02 +0700",
    "description": "Dari sepetak lahan berlumpur yang disemai bersama, lahir harapan besar akan kedaulatan pangan yang tangguh di Kabupaten Pesisir Selatan. Kebersamaan antara pemerintah daerah, aparat kewilayahan, penyuluh, dan petani menjadi energi utama dalam menjaga denyut kehidupan agraris masyarakat, sekaligus…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
    "categories": [],
    "content_status": "partial",
    "content_chars": 298
@@ -345,7 +283,7 @@
    "link": "https://pesisirselatankab.go.id/berita/menembus-keterbatasan-demi-hak-identitas-disdukcapil-pessel-datangi-langsung-kediaman-lansia-hingga",
    "pubDate": "Tue, 08 Dec 2026 16:49:08 +0700",
    "description": "Selembar Kartu Tanda Penduduk Elektronik (KTP-el) mungkin terlihat sederhana bagi mereka yang sehat dan mudah melangkah menuju kantor pelayanan. Namun bagi seorang lanjut usia yang sudah renta, penyandang disabilitas, maupun saudara kita Orang dengan Gangguan Jiwa (ODGJ), dokumen kependudukan itu…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
    "categories": [],
    "content_status": "partial",
    "content_chars": 298
@@ -357,7 +295,7 @@
    "link": "https://pesisirselatankab.go.id/berita/kawal-pemulihan-warga-pascabencana-sekda-zainal-arifin-ikuti-rakor-percepatan-rehabilitasi-dan-rekon",
    "pubDate": "Tue, 08 Dec 2026 16:20:56 +0700",
    "description": "Bencana alam kerap meninggalkan jejak luka yang tidak hanya merusak infrastruktur fisik, tetapi juga mengguncang sendi-sendi kehidupan masyarakat. Karena itu, fase pemulihan pascabencana menuntut kerja sama yang solid, terukur, dan berkelanjutan antara pemerintah pusat dan daerah agar warga…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
    "categories": [],
    "content_status": "partial",
    "content_chars": 292
@@ -369,7 +307,7 @@
    "link": "https://pesisirselatankab.go.id/berita/dari-wacana-aplikasi-perantau-hingga-kerendahan-hati-soal-blank-spot-kadis-kominfo-pessel-ajak-jajar",
    "pubDate": "Tue, 08 Dec 2026 09:22:14 +0700",
    "description": "Jabatan publik sering kali diukur dari seberapa banyak program yang selesai dikerjakan. Namun, pengabdian yang sesungguhnya justru lahir ketika seorang pemimpin mampu berhenti sejenak, merenung, lalu merasakan kegelisahan warganya—baik mereka yang berada jauh di tanah rantau maupun masyarakat di…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
    "categories": [],
    "content_status": "partial",
    "content_chars": 297
@@ -381,76 +319,12 @@
    "link": "https://pesisirselatankab.go.id/berita/bupati-hendrajoni-ajak-opd-jaga-kebersihan-wc-masjid",
    "pubDate": "Tue, 08 Dec 2026 09:20:12 +0700",
    "description": "Bupati Pesisir Selatan (Pessel), Hendrajoni, mengajak seluruh Organisasi Perangkat Daerah (OPD) meningkatkan kepedulian terhadap kebersihan fasilitas umum, terutama toilet atau WC masjid yang berada di sepanjang jalur lintas barat Sumatera. Menurut Hendrajoni, Pesisir Selatan merupakan daerah…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
+   "fetched_at": "2026-12-09T08:01:37+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "partial",
    "content_chars": 294
-  },
-  {
-   "source": "pesisirselatankab",
-   "getter": "auto",
-   "title": "WABUP RISNALDI JEMPUT 71 PERANTAU PAPUA DI BIM",
-   "link": "https://pesisirselatankab.go.id/berita/wabup-risnaldi-jemput-71-perantau-papua-di-bim",
-   "pubDate": "Tue, 08 Dec 2026 07:23:32 +0700",
-   "description": "Wakil Bupati Pesisir Selatan, Risnaldi Ibrahim, bersama jajaran Pemerintah Kabupaten Pesisir Selatan menyambut langsung kedatangan 71 perantau asal daerah itu yang kembali dari Papua melalui Bandara Internasional Minangkabau (BIM), Senin malam. Rombongan yang dijadwalkan tiba pukul 20.35 WIB…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 293
-  },
-  {
-   "source": "pesisirselatankab",
-   "getter": "auto",
-   "title": "LPPL RADIO LANGKISAU DINOBATKAN SEBAGAI RADIO TERBAIK SUMBAR 2026",
-   "link": "https://pesisirselatankab.go.id/berita/lppl-radio-langkisau-dinobatkan-sebagai-radio-terbaik-sumbar-2026",
-   "pubDate": "Tue, 08 Dec 2026 05:52:17 +0700",
-   "description": "Lembaga Penyiaran Publik Lokal (LPPL) Radio Langkisau Kabupaten Pesisir Selatan kembali menorehkan prestasi membanggakan. Radio milik Pemerintah Kabupaten Pesisir Selatan itu dinobatkan sebagai radio terbaik di Sumatera Barat pada ajang Anugerah Komisi Penyiaran Indonesia Daerah (KPID) Sumbar 2026…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 299
-  },
-  {
-   "source": "pesisirselatankab",
-   "getter": "auto",
-   "title": "Kadis Pariwisata: Silek Buayo Batu Nango Bukan Sekadar Bela Diri, tetapi Identitas Budaya Pessel",
-   "link": "https://pesisirselatankab.go.id/berita/kadis-pariwisata-silek-buayo-batu-nango-bukan-sekadar-bela-diri-tetapi-identitas-budaya-pessel",
-   "pubDate": "Mon, 07 Dec 2026 18:57:27 +0700",
-   "description": "Kepala Dinas Pariwisata, Pemuda dan Olahraga Kabupaten Pesisir Selatan, Ronald Bernando, S.IP., M.M., menilai dokumentasi Silek Buayo Batu Nango melalui film menjadi salah satu langkah penting dalam menjaga warisan budaya daerah sekaligus memperkenalkan kekayaan tradisi Minangkabau kepada generasi…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 299
-  },
-  {
-   "source": "pesisirselatankab",
-   "getter": "auto",
-   "title": "Hendrajoni: Capaian Pembangunan Harus Diikuti dengan Peningkatan Kualitas Pelayanan",
-   "link": "https://pesisirselatankab.go.id/berita/hendrajoni-capaian-pembangunan-harus-diikuti-dengan-peningkatan-kualitas-pelayanan",
-   "pubDate": "Mon, 07 Dec 2026 18:36:16 +0700",
-   "description": "Bupati Pesisir Selatan, H. Hendrajoni, S.H., M.H., menegaskan bahwa berbagai capaian pembangunan daerah harus diikuti dengan peningkatan kualitas pelayanan publik. Menurutnya, keberhasilan pemerintah tidak cukup hanya dilihat dari pembangunan infrastruktur, penghargaan, maupun capaian program…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 294
-  },
-  {
-   "source": "pesisirselatankab",
-   "getter": "auto",
-   "title": "Hadirkan Rasa Aman di Kawasan Layanan Kesehatan, Dishub Pessel Perbaiki LPJU RSUD Tapan",
-   "link": "https://pesisirselatankab.go.id/berita/hadirkan-rasa-aman-di-kawasan-layanan-kesehatan-dishub-pessel-perbaiki-lpju-rsud-tapan",
-   "pubDate": "Mon, 07 Dec 2026 17:39:48 +0700",
-   "description": "Cahaya lampu penerangan jalan sering kali dianggap hal sederhana di siang hari, namun saat malam tiba, ia menjadi penopang rasa aman dan ketenangan bagi setiap langkah warga yang melintas. Terlebih di kawasan fasilitas kesehatan, penerangan yang memadai bukan sekadar estetika lingkungan, melainkan…",
-   "fetched_at": "2026-12-08T23:45:20+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 299
   },
   {
    "source": "bawaslu",
@@ -458,8 +332,8 @@
    "title": "Puadi Ingatkan Guru Beri Pendidikan Demokrasi Secara Objektif dan Kritis",
    "link": "https://bawaslu.go.id/id/berita/puadi-ingatkan-guru-beri-pendidikan-demokrasi-secara-objektif-dan-kritis",
    "pubDate": "Sat, 05 Dec 2026 10:38:22 +0000",
-   "description": "<span>Puadi Ingatkan Guru Beri Pendidikan Demokrasi Secara Objektif dan Kritis</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-05%20at%2016.12.04.jpeg?itok=iSVGqHcR\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Hendi Purnawan</span></span>\n\n<span><time datetime=\"2026-12-05T17:3",
-   "fetched_at": "2026-12-08T23:45:18+07:00",
+   "description": "<span>Puadi Ingatkan Guru Beri Pendidikan Demokrasi Secara Objektif dan Kritis</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/index.php/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-05%20at%2016.12.04.jpeg?itok=iSVGqHcR\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Hendi Purnawan</span></span>\n\n<span><time datetime=\"2026-",
+   "fetched_at": "2026-12-09T08:01:35+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -472,8 +346,8 @@
    "title": "Bagja: Pengawas Pemilu Harus Menjadi Terang bagi Demokrasi",
    "link": "https://bawaslu.go.id/id/berita/bagja-pengawas-pemilu-harus-menjadi-terang-bagi-demokrasi",
    "pubDate": "Tue, 01 Dec 2026 15:18:54 +0000",
-   "description": "<span>Bagja: Pengawas Pemilu Harus Menjadi Terang bagi Demokrasi</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2020.41.50.jpeg?itok=v1g1FH5b\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bintang Ayudia</span></span>\n\n<span><time datetime=\"2026-12-01T22:18:54+07:00\" ti",
-   "fetched_at": "2026-12-08T23:45:18+07:00",
+   "description": "<span>Bagja: Pengawas Pemilu Harus Menjadi Terang bagi Demokrasi</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/index.php/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2020.41.50.jpeg?itok=v1g1FH5b\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Bintang Ayudia</span></span>\n\n<span><time datetime=\"2026-12-01T22:18:54",
+   "fetched_at": "2026-12-09T08:01:35+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -487,8 +361,8 @@
    "title": "Belum Ada Aturan AI, Bawaslu Jadikan Ekosistem Digital Jadi Dimensi Baru IKP",
    "link": "https://bawaslu.go.id/id/berita/belum-ada-aturan-ai-bawaslu-jadikan-ekosistem-digital-jadi-dimensi-baru-ikp",
    "pubDate": "Tue, 01 Dec 2026 15:03:15 +0000",
-   "description": "<span>Belum Ada Aturan AI, Bawaslu Jadikan Ekosistem Digital Jadi Dimensi Baru IKP</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2014.48.32%281%29.jpeg?itok=cOOvQ5TH\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datetime=\"2026-",
-   "fetched_at": "2026-12-08T23:45:18+07:00",
+   "description": "<span>Belum Ada Aturan AI, Bawaslu Jadikan Ekosistem Digital Jadi Dimensi Baru IKP</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/index.php/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2014.48.32%281%29.jpeg?itok=cOOvQ5TH\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datet",
+   "fetched_at": "2026-12-09T08:01:35+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -501,8 +375,8 @@
    "title": "Bagja Minta Anggota PAW Bawaslu Maluku Tenggara Terlantik Manfaatkan Pengalaman untuk Perkuat Pengawasan Pemilu",
    "link": "https://bawaslu.go.id/id/berita/bagja-minta-anggota-paw-bawaslu-maluku-tenggara-terlantik-manfaatkan-pengalaman-untuk",
    "pubDate": "Tue, 01 Dec 2026 14:52:45 +0000",
-   "description": "<span>Bagja Minta Anggota PAW Bawaslu Maluku Tenggara Terlantik Manfaatkan Pengalaman untuk Perkuat Pengawasan Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2020.23.51.jpeg?itok=bQffq3oY\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n",
-   "fetched_at": "2026-12-08T23:45:18+07:00",
+   "description": "<span>Bagja Minta Anggota PAW Bawaslu Maluku Tenggara Terlantik Manfaatkan Pengalaman untuk Perkuat Pengawasan Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/index.php/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-12-01%20at%2020.23.51.jpeg?itok=bQffq3oY\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</spa",
+   "fetched_at": "2026-12-09T08:01:35+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -515,8 +389,8 @@
    "title": "Lolly: Sistem Informasi IKP Dapat Dipantau Secara Daring",
    "link": "https://bawaslu.go.id/id/berita/lolly-sistem-informasi-ikp-dapat-dipantau-secara-daring",
    "pubDate": "Tue, 01 Dec 2026 06:05:38 +0000",
-   "description": "<span>Lolly: Sistem Informasi IKP Dapat Dipantau Secara Daring</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/709407.jpg?itok=UQSk839F\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Reyn Gloria</span></span>\n\n<span><time datetime=\"2026-12-01T13:05:38+07:00\" title=\"Selasa, Desember 1, 2026 - 13:05\">Sel, 1",
-   "fetched_at": "2026-12-08T23:45:18+07:00",
+   "description": "<span>Lolly: Sistem Informasi IKP Dapat Dipantau Secara Daring</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/index.php/sites/default/files/styles/thumbnail_berita/public/foto_berita/709407.jpg?itok=UQSk839F\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Reyn Gloria</span></span>\n\n<span><time datetime=\"2026-12-01T13:05:38+07:00\" title=\"Selasa, Desember 1, 2026 - 13:",
+   "fetched_at": "2026-12-09T08:01:35+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -529,8 +403,8 @@
    "title": "Diskusi dengan Mahasiswa UI, Bagja Soroti Sejumlah Tantangan Penegakan Hukum Pemilu",
    "link": "https://bawaslu.go.id/id/berita/diskusi-dengan-mahasiswa-ui-bagja-soroti-sejumlah-tantangan-penegakan-hukum-pemilu",
    "pubDate": "Mon, 30 Nov 2026 15:46:37 +0000",
-   "description": "<span>Diskusi dengan Mahasiswa UI, Bagja Soroti Sejumlah Tantangan Penegakan Hukum Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/708791.jpg?itok=vmQXvTMC\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Hendi Purnawan</span></span>\n\n<span><time datetime=\"2026-11-30T22:46:37+07:00\" title=\"Senin, Nov",
-   "fetched_at": "2026-12-08T23:45:18+07:00",
+   "description": "<span>Diskusi dengan Mahasiswa UI, Bagja Soroti Sejumlah Tantangan Penegakan Hukum Pemilu</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/index.php/sites/default/files/styles/thumbnail_berita/public/foto_berita/708791.jpg?itok=vmQXvTMC\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Hendi Purnawan</span></span>\n\n<span><time datetime=\"2026-11-30T22:46:37+07:00\" title=\"",
+   "fetched_at": "2026-12-09T08:01:35+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -545,7 +419,7 @@
    "link": "https://bawaslu.go.id/id/berita/bawaslu-perkuat-deteksi-dini-kerawanan-pemilu-2029",
    "pubDate": "Thu, 26 Nov 2026 09:11:05 +0000",
    "description": "<span>Bawaslu Perkuat Deteksi Dini Kerawanan Pemilu 2029</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2015.47.28.jpeg?itok=LZSI2hrd\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Nofiar</span></span>\n\n<span><time datetime=\"2026-11-26T16:11:05+07:00\" title=\"Kamis, Nove",
-   "fetched_at": "2026-12-08T23:45:18+07:00",
+   "fetched_at": "2026-12-09T08:01:35+07:00",
    "categories": [
     "hukum-kriminal",
     "pemerintahan"
@@ -559,8 +433,8 @@
    "title": "Bawaslu Tegaskan Tak Dapat Akses dan Pengawasan Silon Dibatasi KPU",
    "link": "https://bawaslu.go.id/id/berita/bawaslu-tegaskan-tak-dapat-akses-dan-pengawasan-silon-dibatasi-kpu",
    "pubDate": "Mon, 23 Nov 2026 11:58:34 +0000",
-   "description": "<span>Bawaslu Tegaskan Tak Dapat Akses dan Pengawasan Silon Dibatasi KPU</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2017.55.41.jpeg?itok=Dmm_68w8\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datetime=\"2026-11-23T18:58:34+07",
-   "fetched_at": "2026-12-08T23:45:18+07:00",
+   "description": "<span>Bawaslu Tegaskan Tak Dapat Akses dan Pengawasan Silon Dibatasi KPU</span>\n            <div class=\"field field--name-field-foto-berita field--type-image field--label-hidden field__item\">  <img loading=\"lazy\" src=\"https://bawaslu.go.id/index.php/sites/default/files/styles/thumbnail_berita/public/foto_berita/WhatsApp%20Image%202026-11-26%20at%2017.55.41.jpeg?itok=Dmm_68w8\" width=\"187\" height=\"125\" alt>\n\n\n</div>\n      \n<span><span>Robi Ardianto</span></span>\n\n<span><time datetime=\"2026-11-23T1",
+   "fetched_at": "2026-12-09T08:01:35+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -570,11 +444,25 @@
   {
    "source": "kemhan",
    "getter": "auto",
+   "title": "Plt. Sekjen Kemhan Tekankan Integritas dan Profesionalisme dalam Pengelolaan Logistik Pertahanan",
+   "link": "https://www.kemhan.go.id/2026/12/09/plt-sekjen-kemhan-tekankan-integritas-dan-profesionalisme-dalam-pengelolaan-logistik-pertahanan.html",
+   "pubDate": "Wed, 09 Dec 2026 07:09:37 +0000",
+   "description": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema memberikan pengarahan kepada jajaran Badan...",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 1607
+  },
+  {
+   "source": "kemhan",
+   "getter": "auto",
    "title": "RI–Inggris Perkuat Kemitraan Strategis melalui Dialog 2+2 Foreign-Defence Perdana",
    "link": "https://www.kemhan.go.id/2026/12/08/ri-inggris-perkuat-kemitraan-strategis-melalui-dialog-22-foreign-defence-perdana.html",
    "pubDate": "Tue, 08 Dec 2026 10:51:58 +0000",
    "description": "London – Indonesia dan Inggris memperkuat kemitraan strategis di bidang politik, keamanan, dan pertahanan melalui pelaksanaan Inaugural UK-Indonesia 2+2 Foreign-Defence...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 1645
@@ -586,7 +474,7 @@
    "link": "https://www.kemhan.go.id/2026/12/08/plt-sekjen-kemhan-tekankan-integritas-dan-peningkatan-kinerja-personel-baharwathan-kemhan.html",
    "pubDate": "Tue, 08 Dec 2026 06:01:05 +0000",
    "description": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema memberikan pengarahan kepada personel Badan...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 1218
@@ -598,7 +486,7 @@
    "link": "https://www.kemhan.go.id/2026/12/07/indonesia-australia-dan-papua-nugini-perkuat-kemitraan-pertahanan-lewat-trilateral-dmm-2026.html",
    "pubDate": "Mon, 07 Dec 2026 13:01:34 +0000",
    "description": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin memimpin The 2nd Trilateral Defence Ministers’ Meeting (DMM) 2026 bersama...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -612,7 +500,7 @@
    "link": "https://www.kemhan.go.id/2026/12/07/plt-sekjen-kemhan-buka-pertandingan-tenis-lapangan-dalam-rangka-hari-bela-negara-2026.html",
    "pubDate": "Mon, 07 Dec 2026 10:26:11 +0000",
    "description": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema membuka pertandingan tenis lapangan dalam...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -626,7 +514,7 @@
    "link": "https://www.kemhan.go.id/2026/12/05/bersaing-dengan-13-negara-kadet-unhan-ri-raih-dua-penghargaan-di-siif-2026-seoul.html",
    "pubDate": "Sat, 05 Dec 2026 13:31:27 +0000",
    "description": "Seoul, Korea Selatan — Kadet Mahasiswa Fakultas Teknik dan Teknologi Pertahanan (FTTP) Universitas Pertahanan Republik Indonesia (Unhan RI) yang tergabung...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 1619
@@ -638,7 +526,7 @@
    "link": "https://www.kemhan.go.id/2026/12/05/menhan-ri-tutup-munas-xi-fkppi-lantik-pengurus-pusat-periode-2026-2031.html",
    "pubDate": "Sat, 05 Dec 2026 09:09:39 +0000",
    "description": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin secara resmi menutup Musyawarah Nasional (Munas) XI Keluarga Besar Forum...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 1497
@@ -650,7 +538,7 @@
    "link": "https://www.kemhan.go.id/2026/12/05/kemhan-peringati-hari-disabilitas-internasional-2026-teguhkan-kepedulian-dan-kesempatan-setara-bagi-semua.html",
    "pubDate": "Sat, 05 Dec 2026 08:14:30 +0000",
    "description": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letnan Jenderal TNI Gabriel Lema menghadiri Peringatan Hari Disabilitas...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -664,7 +552,7 @@
    "link": "https://www.kemhan.go.id/2026/12/04/kemhan-gelar-dicc-perdana-indonesia-prancis-perkuat-kemitraan-strategis-industri-pertahanan.html",
    "pubDate": "Fri, 04 Dec 2026 01:51:31 +0000",
    "description": "Jakarta – Kementerian Pertahanan Republik Indonesia (Kemhan RI) melalui Direktorat Jenderal Potensi Pertahanan menyelenggarakan pertemuan perdana Defence Industry Cooperation Committee...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -678,26 +566,12 @@
    "link": "https://www.kemhan.go.id/2026/12/03/irjen-kemhan-hadiri-new-asia-forum-2026-di-bali.html",
    "pubDate": "Thu, 03 Dec 2026 15:08:24 +0000",
    "description": "Bali &#8211; lnspektur Jenderal Kementerian Pertahanan (Irjen Kemhan) Letjen TNI Rui F.G.P. Duarte, hadir mewakili Menteri Pertahanan dalam forum internasional...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
+   "fetched_at": "2026-12-09T08:01:34+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
    "content_chars": 800
-  },
-  {
-   "source": "kemhan",
-   "getter": "auto",
-   "title": "Kemhan RI-Jerman Perkuat Kerja Sama Pertahanan melalui Lecture and Discussion “Strategic Perspectives and Defence Cooperation”",
-   "link": "https://www.kemhan.go.id/2026/12/03/kemhan-ri-jerman-perkuat-kerja-sama-pertahanan-melalui-lecture-and-discussion-strategic-perspectives-and-defence-cooperation.html",
-   "pubDate": "Thu, 03 Dec 2026 14:38:30 +0000",
-   "description": "Jakarta – Usai melaksanakan courtesy call, Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal...",
-   "fetched_at": "2026-12-08T23:45:16+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 1722
   },
   {
    "source": "kemenkopmk",
@@ -706,7 +580,7 @@
    "link": "https://kemenkopmk.go.id/menko-pmk-sugiono-pastikan-kelancaran-ibadah-dan-mobilitas-libur-nataru-20262027",
    "pubDate": "Tue, 08 Dec 2026 11:56:57 +0000",
    "description": "<span property=\"schema:name\">Menko PMK Sugiono Pastikan Kelancaran Ibadah dan Mobilitas Libur Nataru 2026/2027</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-08T11:56:57+00:00\">Tue, 12/08/2026 - 18:56</span>",
-   "fetched_at": "2026-12-08T23:45:13+07:00",
+   "fetched_at": "2026-12-09T08:01:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -720,7 +594,7 @@
    "link": "https://kemenkopmk.go.id/penandaan-anggaran-pintu-masuk-keterpaduan-intervensi-pembangunan-kependudukan-lintas-sektor",
    "pubDate": "Tue, 08 Dec 2026 11:53:34 +0000",
    "description": "<span property=\"schema:name\">Penandaan Anggaran Pintu Masuk Keterpaduan Intervensi Pembangunan Kependudukan Lintas Sektor</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-08T11:53:34+00:00\">Tue, 12/08/2026 - 18:53</span>",
-   "fetched_at": "2026-12-08T23:45:13+07:00",
+   "fetched_at": "2026-12-09T08:01:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -734,7 +608,7 @@
    "link": "https://kemenkopmk.go.id/komite-sektoral-berbasis-co-creation-kunci-atasi-kesenjangan-keterampilan-tenaga-kerja",
    "pubDate": "Tue, 08 Dec 2026 04:22:54 +0000",
    "description": "<span property=\"schema:name\">Komite Sektoral Berbasis Co-Creation Kunci Atasi Kesenjangan Keterampilan Tenaga Kerja</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-08T04:22:54+00:00\">Tue, 12/08/2026 - 11:22</span>",
-   "fetched_at": "2026-12-08T23:45:13+07:00",
+   "fetched_at": "2026-12-09T08:01:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -748,7 +622,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-perkuat-sinergi-lintas-sektor-dan-sistem-komando-klaster-kebencanaan-di-dki-jakarta",
    "pubDate": "Mon, 07 Dec 2026 23:48:02 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Perkuat Sinergi Lintas Sektor dan Sistem Komando Klaster Kebencanaan di DKI Jakarta</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-07T23:48:02+00:00\">Tue, 12/08/2026 - 06:48</span>",
-   "fetched_at": "2026-12-08T23:45:13+07:00",
+   "fetched_at": "2026-12-09T08:01:30+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -763,7 +637,7 @@
    "link": "https://kemenkopmk.go.id/forum-prb-berperan-penting-dalam-surveilans-berbasis-masyarakat",
    "pubDate": "Sat, 05 Dec 2026 03:44:10 +0000",
    "description": "<span property=\"schema:name\">Forum PRB Berperan Penting dalam Surveilans Berbasis Masyarakat</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-05T03:44:10+00:00\">Sat, 12/05/2026 - 10:44</span>",
-   "fetched_at": "2026-12-08T23:45:13+07:00",
+   "fetched_at": "2026-12-09T08:01:30+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -778,7 +652,7 @@
    "link": "https://kemenkopmk.go.id/dwp-kemenko-pmk-deklarasikan-kirana-dorong-keluarga-jadi-ruang-aman-bagi-perempuan-dan-anak",
    "pubDate": "Thu, 03 Dec 2026 11:57:58 +0000",
    "description": "<span property=\"schema:name\">DWP Kemenko PMK Deklarasikan KIRANA, Dorong Keluarga Jadi Ruang Aman bagi Perempuan dan Anak</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-03T11:57:58+00:00\">Thu, 12/03/2026 - 18:57</span>",
-   "fetched_at": "2026-12-08T23:45:13+07:00",
+   "fetched_at": "2026-12-09T08:01:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -792,7 +666,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-resmi-kantongi-sertifikat-isoiec-270012022-perkuat-benteng-keamanan-informasi-dan-tata",
    "pubDate": "Thu, 03 Dec 2026 11:56:06 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Resmi Kantongi Sertifikat ISO/IEC 27001:2022, Perkuat Benteng Keamanan Informasi dan Tata Kelola Digital</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-03T11:56:06+00:00\">Thu, 12/03/2026 - 18:56</s",
-   "fetched_at": "2026-12-08T23:45:13+07:00",
+   "fetched_at": "2026-12-09T08:01:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -806,7 +680,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-dorong-perempuan-dan-orang-muda-jadi-penggerak-transisi-energi-berkeadilan-di-muara",
    "pubDate": "Thu, 03 Dec 2026 07:26:23 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Dorong Perempuan dan Orang Muda Jadi Penggerak Transisi Energi Berkeadilan di Muara Enim</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-03T07:26:23+00:00\">Thu, 12/03/2026 - 14:26</span>",
-   "fetched_at": "2026-12-08T23:45:13+07:00",
+   "fetched_at": "2026-12-09T08:01:30+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -814,132 +688,16 @@
    "content_chars": 3081
   },
   {
-   "source": "vidio",
+   "source": "unas",
    "getter": "auto",
-   "title": "Pororo's Thematic Show Season 2 - 09 Desember 2026",
-   "link": "https://www.vidio.com/watch/9793773-pororo-s-thematic-show-season-2-09-desember-2026",
-   "pubDate": "Wed, 09 Dec 2026 06:32:00 +0700",
-   "description": "Tema cerita Pororo dan kawan-kawan. Anda akan diajak ke desa Porong Porong, sebuah tempat yang penuh dengan petualangan.",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
+   "title": "UNAS Dorong Penguatan Riset, Publikasi Ilmiah, dan Kolaborasi Internasional Menuju Pre Research University 2031",
+   "link": "https://www.unas.ac.id/berita/unas-dorong-penguatan-riset-publikasi-ilmiah-dan-kolaborasi-internasional-menuju-pre-research-university-2031/",
+   "pubDate": "Wed, 09 Dec 2026 02:02:24 +0000",
+   "description": "Jakarta (Humas UNAS) &#8211; Universitas Nasional (UNAS) mendorong penguatan ekosistem penelitian, pengabdian kepada masyarakat, dan kerja sama sebagai bagian dari",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 120
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Robot Militer Humanoid Berhelm Mencuri Sorotan Utama di Pameran Dirgantara Zhuhai | Liputan 6",
-   "link": "https://www.vidio.com/watch/9793758-robot-militer-humanoid-berhelm-mencuri-sorotan-utama-di-pameran-dirgantara-zhuhai-liputan-6",
-   "pubDate": "Wed, 09 Dec 2026 06:19:12 +0700",
-   "description": "Pameran dirgantara terbesar di Tiongkok yang digelar di Zhuhai sukses mencuri perhatian pengunjung. Bukan deretan jet tempur canggih ataupun rudal balistik yang paling menyedot perhatian, melainkan sesosok robot militer humanoid berhelm dan berlapis zirah.",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 256
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Tiga Skenario Pemilihan Wapres di MPR, Pelantikan Digelar Jumat | Liputan 6",
-   "link": "https://www.vidio.com/watch/9793757-tiga-skenario-pemilihan-wapres-di-mpr-pelantikan-digelar-jumat-liputan-6",
-   "pubDate": "Wed, 09 Dec 2026 06:16:47 +0700",
-   "description": "MPR menyiapkan tiga skenario untuk memilih wakil presiden pada Jumat mendatang. Skenario musyawarah mufakat pada opsi pertama, lalu voting pada skenario kedua, dan keputusan Presiden Prabowo pada skenario ketiga. Lalu, jam berapa kira-kira MPR akan melantik wakil presiden yang baru? Berikut laporannya.",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 303
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Pemerintah Inggris Larang Anak di Bawah 16 Tahun Gunakan Media Sosial Mulai 2027 | Liputan 6",
-   "link": "https://www.vidio.com/watch/9793756-pemerintah-inggris-larang-anak-di-bawah-16-tahun-gunakan-media-sosial-mulai-2027-liputan-6",
-   "pubDate": "Wed, 09 Dec 2026 06:15:43 +0700",
-   "description": "Pemerintah Inggris akan melarang anak-anak di bawah usia 16 tahun menggunakan media sosial mulai 26 Mei 2027.",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 109
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Gerindra, Nasdem, dan PAN Kompak Dukung Sugiono Jadi Wapres | Liputan 6",
-   "link": "https://www.vidio.com/watch/9793755-gerindra-nasdem-dan-pan-kompak-dukung-sugiono-jadi-wapres-liputan-6",
-   "pubDate": "Wed, 09 Dec 2026 06:12:32 +0700",
-   "description": "Dua hari jelang pemilihan wakil presiden di MPR, dukungan partai koalisi pemerintah mengarah ke Sugiono. Tiga fraksi, yaitu Gerindra, NasDem, dan PAN, jelas menyebutkan dukungan ke Sugiono.",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "partial",
-   "content_chars": 189
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Kebakaran Gardu Induk Picu Pemadaman Listrik di Kuala Lumpur | Liputan 6",
-   "link": "https://www.vidio.com/watch/9793752-kebakaran-gardu-induk-picu-pemadaman-listrik-di-kuala-lumpur-liputan-6",
-   "pubDate": "Wed, 09 Dec 2026 06:09:45 +0700",
-   "description": "Kebakaran terjadi di sebuah gardu induk listrik di kawasan Bangsar, Kuala Lumpur, Malaysia, yang menyebabkan pemadaman listrik secara meluas.",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [
-    "kebakaran"
-   ],
-   "content_status": "partial",
-   "content_chars": 141
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Tayo Season 2 - 09 Desember 2026",
-   "link": "https://www.vidio.com/watch/9793716-tayo-season-2-09-desember-2026",
-   "pubDate": "Wed, 09 Dec 2026 06:02:05 +0700",
-   "description": "Di kota besar di mana berbagai kendaraan hidup bahagia bersama, bus kecil Tayo baru saja mulai mempelajari rutenya di kota. Ada banyak lagi yang harus dipelajari untuk Tayo. Tayo dan teman-temannya yang ramah, Rogi, Lani, dan Gani saling membantu untuk menjadi bus dewasa yang hebat.",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 283
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Cocomelon Ind - 09 Desember 2026",
-   "link": "https://www.vidio.com/watch/9793722-cocomelon-ind-09-desember-2026",
-   "pubDate": "Wed, 09 Dec 2026 06:02:05 +0700",
-   "description": "Cocomelon Ind",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 13
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Tayo's Quiz & Show - 09 Desember 2026",
-   "link": "https://www.vidio.com/watch/9793707-tayo-s-quiz-show-09-desember-2026",
-   "pubDate": "Wed, 09 Dec 2026 05:32:03 +0700",
-   "description": "Belajar bahasa Inggris dengan Tayo menggunakan berbagai suara di sekitar kita!",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 78
-  },
-  {
-   "source": "vidio",
-   "getter": "auto",
-   "title": "Little Angel Core - 09 Desember 2026",
-   "link": "https://www.vidio.com/watch/9793704-little-angel-core-09-desember-2026",
-   "pubDate": "Wed, 09 Dec 2026 05:32:03 +0700",
-   "description": "Little Angel Core",
-   "fetched_at": "2026-12-08T23:45:11+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 17
+   "content_status": "full",
+   "content_chars": 7728
   },
   {
    "source": "unas",
@@ -948,7 +706,7 @@
    "link": "https://www.unas.ac.id/berita/dari-snorkeling-hingga-transplantasi-karang-urbio-unas-ajak-generasi-muda-caniearth-jaga-biodiversitas-pulau-pramuka/",
    "pubDate": "Mon, 07 Dec 2026 10:55:00 +0000",
    "description": "Jakarta (Humas UNAS) &#8211; Menjaga kelestarian laut dan pesisir tidak cukup hanya dipelajari di dalam kelas. Berangkat dari semangat tersebut,",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 4256
@@ -960,7 +718,7 @@
    "link": "https://www.unas.ac.id/berita/urbio-dan-prodi-magister-biologi-unas-mendampingi-generasi-muda-melakukan-eksplorasi-biodiversitas-pesisir-pulau-pramuka/",
    "pubDate": "Mon, 07 Dec 2026 10:50:00 +0000",
    "description": "Jakarta (Humas UNAS) &#8211; Pusat Studi Biodiversitas Perkotaan (URBIO), Universitas Nasional mendampingi para calon peneliti muda pelajar SMU Kolese Kanisius",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 4070
@@ -972,7 +730,7 @@
    "link": "https://www.unas.ac.id/berita/urbio-unas-bersama-generasi-muda-caniearth-lestarikan-ekosistem-pulau-pramuka/",
    "pubDate": "Mon, 07 Dec 2026 10:50:00 +0000",
    "description": "Jakarta (Humas UNAS) &#8211; Pusat Studi Biodiversitas Perkotaan (URBIO) UNAS bersama CANIEARTH &#8211; komunitas pelajar SMU Kolese Kanisius Jakarta menginisiasi",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 4334
@@ -984,7 +742,7 @@
    "link": "https://www.unas.ac.id/berita/unas-perkuat-ekosistem-akademik-menuju-pre-research-university-2031-melalui-rapat-kerja-universitas-2/",
    "pubDate": "Mon, 07 Dec 2026 09:26:03 +0000",
    "description": "Jakarta (Humas UNAS) &#8211; Universitas Nasional (UNAS) memperkuat langkah transformasi akademik menuju Pre Research University 2031 melalui Rapat Kerja Universitas",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 9627
@@ -996,7 +754,7 @@
    "link": "https://www.unas.ac.id/berita/unas-perkuat-tata-kelola-keuangan-dan-sdm-untuk-dukung-transformasi-menuju-pre-research-university-2031/",
    "pubDate": "Mon, 07 Dec 2026 08:53:55 +0000",
    "description": "Jakarta (Humas UNAS) &#8211; Universitas Nasional (UNAS) memperkuat tata kelola administrasi umum, keuangan, dan sumber daya manusia (SDM) melalui sejumlah",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [
     "pemerintahan"
    ],
@@ -1010,7 +768,7 @@
    "link": "https://www.unas.ac.id/berita/unas-perkuat-ekosistem-akademik-menuju-pre-research-university-2031-melalui-rapat-kerja-universitas/",
    "pubDate": "Mon, 07 Dec 2026 08:16:09 +0000",
    "description": "Jakarta (Humas UNAS) &#8211; Universitas Nasional (UNAS) menyiapkan lima program prioritas bidang akademik untuk memperkuat ekosistem pendidikan, meningkatkan daya saing,",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 7977
@@ -1022,7 +780,7 @@
    "link": "https://www.unas.ac.id/berita/fikes-unas-lantik-73-lulusan-profesi-ners-dan-bidanorganisasi-profesi-tekankan-kompetensi-serta-etika-pelayanan/",
    "pubDate": "Sat, 05 Dec 2026 09:19:38 +0000",
    "description": "Jakarta (Humas UNAS) &#8211; Fakultas Ilmu Kesehatan (FIKES) Universitas Nasional (UNAS) melantik dan mengangkat sumpah 73 lulusan Pendidikan Profesi Ners",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 13218
@@ -1034,7 +792,7 @@
    "link": "https://www.unas.ac.id/berita/universitas-nasional-ajak-peserta-icncd-2026-mengenal-kekayaan-budaya-indonesia-di-tmii/",
    "pubDate": "Fri, 04 Dec 2026 09:40:35 +0000",
    "description": "Jakarta (UNAS) &#8211; Setelah rangkaian kegiatan The 4th International Conference on Natural Products and Chronic Diseases 2026 (ICNCD 2026) yang",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 6574
@@ -1046,267 +804,504 @@
    "link": "https://www.unas.ac.id/berita/visiting-professor-fh-unas-prof-shawkat-alam-bahas-tata-kelola-pertambangan-dan-pemulihan-lingkungan/",
    "pubDate": "Fri, 04 Dec 2026 08:39:54 +0000",
    "description": "JAKARTA (UNAS) &#8211; Fakultas Hukum (FH) Universitas Nasional (UNAS) menyelenggarakan kegiatan Visiting Professor bertema &#8220;Mining Industries and its Impact on",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
    "content_status": "full",
    "content_chars": 5458
   },
   {
-   "source": "unas",
+   "source": "vidio",
    "getter": "auto",
-   "title": "Hari Kedua ICNCD 2026, Prof. Poppy Anjeliza Ungkap Potensi Daun Afrika sebagai Kandidat Antikanker",
-   "link": "https://www.unas.ac.id/berita/hari-kedua-icncd-2026-prof-poppy-anjeliza-ungkap-potensi-daun-afrika-sebagai-kandidat-antikanker/",
-   "pubDate": "Thu, 03 Dec 2026 08:39:55 +0000",
-   "description": "Jakarta (UNAS) &#8211; Potensi kekayaan tanaman herbal Indonesia kembali menjadi perhatian dalam pengembangan ilmu pengetahuan dan teknologi kesehatan. Hal tersebut",
-   "fetched_at": "2026-12-08T23:45:10+07:00",
-   "categories": [],
-   "content_status": "full",
-   "content_chars": 6301
-  },
-  {
-   "source": "timesindonesia",
-   "getter": "auto",
-   "title": "Beda Valuasi, Ambisi Merger Tesla dan SpaceX Milik Elon Musk Kandas",
-   "link": "https://timesindonesia.co.id/tekno/621432/beda-valuasi-ambisi-merger-tesla-dan-spacex-milik-elon-musk-kandas",
-   "pubDate": "Wed, 09 Dec 2026 06:25:00 +0000",
-   "description": "Tesla dan SpaceX resmi membatalkan rencana merger setelah gagal menyepakati valuasi perusahaan. Keputusan ini menggagalkan ambisi Elon Musk menyatukan bisnisnya.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
-   "categories": [],
-   "content_status": "full",
-   "content_chars": 2467
-  },
-  {
-   "source": "timesindonesia",
-   "getter": "auto",
-   "title": "Apple Siapkan Gebrakan Awal 2027, iPhone 18 dan iPad Pro Masuk Daftar Produk Baru",
-   "link": "https://timesindonesia.co.id/tekno/621433/apple-siapkan-gebrakan-awal-2027-iphone-18-dan-ipad-pro-masuk-daftar-produk-baru",
-   "pubDate": "Wed, 09 Dec 2026 05:32:00 +0000",
-   "description": "Apple dikabarkan meluncurkan iPhone 18, iPad Pro, dan MacBook terbaru dalam dua gelombang pada awal 2027.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
-   "categories": [],
-   "content_status": "full",
-   "content_chars": 2190
-  },
-  {
-   "source": "timesindonesia",
-   "getter": "auto",
-   "title": "Hakordia: Integritas Tidak Boleh Hidup Hanya Sehari",
-   "link": "https://timesindonesia.co.id/peristiwa-nasional/621504/hakordia-integritas-tidak-boleh-hidup-hanya-sehari",
-   "pubDate": "Wed, 09 Dec 2026 05:11:00 +0000",
-   "description": "Hakordia tidak boleh menjadi satu hari untuk mengutuk korupsi, lalu 364 hari berikutnya berdamai dengan ketidakjujuran. Indonesia Berintegritas tumbuh ketika keberanian menindak korupsi berjalan bersama keteladanan dan keterbukaan.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
+   "title": "Airlangga Lapor ke Prabowo: Angka Kemiskinan dan Pengangguran Indonesia Turun | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794504-airlangga-lapor-ke-prabowo-angka-kemiskinan-dan-pengangguran-indonesia-turun-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:38:45 +0700",
+   "description": "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto melaporkan perkembangan ekonomi Indonesia kepada Presiden Prabowo Subianto dalam rapat koordinasi bidang ekonomi, Selasa (8/12/2026).\n\nDalam laporannya, Airlangga mengungkap angka kemiskinan Indonesia turun 0,16 poin menjadi 8,07 persen pada Maret 2026. Sementara itu, tingkat pengangguran juga mengalami penurunan menjadi 4,75 persen pada Agustus 2026.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [
-    "korupsi"
+    "pemerintahan"
    ],
-   "content_status": "full",
-   "content_chars": 8209
+   "content_status": "partial",
+   "content_chars": 412
   },
   {
-   "source": "timesindonesia",
+   "source": "vidio",
    "getter": "auto",
-   "title": "Iran’s Supreme Leader Has Yet to Approve Nuclear Talks with the United States",
-   "link": "https://timesindonesia.co.id/english/621414/irans-supreme-leader-has-yet-to-approve-nuclear-talks-with-the-united-states",
-   "pubDate": "Wed, 09 Dec 2026 04:15:00 +0000",
-   "description": "Iranian Supreme Leader Mojtaba Khamenei has yet to approve nuclear negotiations with the US, while Tehran questions IAEA inspections of its nuclear facilities.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
+   "title": "Prabowo: Ada yang Ingin Indonesia Terus Miskin, Namun Ekonomi Tetap Tumbuh 5 Persen | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794505-prabowo-ada-yang-ingin-indonesia-terus-miskin-namun-ekonomi-tetap-tumbuh-5-persen-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:35:09 +0700",
+   "description": "Presiden Prabowo Subianto menyebut kondisi perekonomian Indonesia tetap kuat di tengah berbagai tantangan selama dua tahun masa pemerintahannya. Dia menilai sejumlah indikator ekonomi menunjukkan daya beli masyarakat masih terjaga, tercermin dari peningkatan penjualan kendaraan bermotor.\n\n\"Saya dapat laporan kemarin, cadangan devisa kita naik, inflasi kita terkendali, penjualan motor meningkat luar biasa, penjualan mobil meningkat luar biasa. Berarti rakyat punya uang,\" ujar Prabowo dalam pidato",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
-   "content_status": "full",
-   "content_chars": 2132
+   "content_status": "partial",
+   "content_chars": 500
   },
   {
-   "source": "timesindonesia",
+   "source": "vidio",
    "getter": "auto",
-   "title": "Reddit Perketat Fitur untuk Remaja, AI Kini Digunakan untuk Mendeteksi Usia Pengguna",
-   "link": "https://timesindonesia.co.id/tekno/621431/reddit-perketat-fitur-untuk-remaja-ai-kini-digunakan-untuk-mendeteksi-usia-pengguna",
-   "pubDate": "Wed, 09 Dec 2026 03:21:00 +0000",
-   "description": "Reddit membatasi akses remaja ke fitur chat, profil publik, pengikut, dan konten dewasa. Platform ini menggunakan AI untuk memperkirakan usia pengguna.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
+   "title": "Tungku Pembakaran Ambruk, Satu Orang Tewas | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794288-tungku-pembakaran-ambruk-satu-orang-tewas-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:34:19 +0700",
+   "description": "Tungku pembakaran batu kapur, untuk proses pembuatan bahan bangunan tiba-tiba ambruk. Satu orang tewas tertimpa.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
-   "content_status": "full",
-   "content_chars": 2411
+   "content_status": "partial",
+   "content_chars": 112
   },
   {
-   "source": "timesindonesia",
+   "source": "vidio",
    "getter": "auto",
-   "title": "Angkat Warisan Budaya, Nilam Onasis Kenalkan Motif Kawung Lewat Lukis Keramik",
-   "link": "https://timesindonesia.co.id/sosok/621339/angkat-warisan-budaya-nilam-onasis-kenalkan-motif-kawung-lewat-lukis-keramik",
-   "pubDate": "Wed, 09 Dec 2026 02:06:00 +0000",
-   "description": "Lewat perannya sebagai penyandang gelar Puteri Indonesia Kebudayaan 2026, Nilam konsisten menyuarakan pentingnya kesadaran nilai diri, kecerdasan emosional, serta kesehatan mental bagi kalangan muda agar tumbuh lebih berdaya dan berkarakter.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
+   "title": "Fasilitas Kesehatan Terendam Banjir | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794285-fasilitas-kesehatan-terendam-banjir-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:33:12 +0700",
+   "description": "Banjir merendam fasilitas kesehatan di Padang, Sumatra Barat. Tak terkecuali ruangan yang sedang berisi pasien.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 111
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Pororo's Thematic Show Season 2 - 09 Desember 2026",
+   "link": "https://www.vidio.com/watch/9794501-pororo-s-thematic-show-season-2-09-desember-2026",
+   "pubDate": "Wed, 09 Dec 2026 14:32:16 +0700",
+   "description": "Tema cerita Pororo dan kawan-kawan. Anda akan diajak ke desa Porong Porong, sebuah tempat yang penuh dengan petualangan.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
    "categories": [],
-   "content_status": "full",
-   "content_chars": 1915
+   "content_status": "partial",
+   "content_chars": 120
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Meleng Semenit, Motor Hilang Dicuri | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794283-meleng-semenit-motor-hilang-dicuri-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:32:06 +0700",
+   "description": "Selalu waspada, hari apes tak bisa ditebak, bisa menghampiri seketika. Meleng sedikit saja saat mengisi paket data internet, seorang bapak kehilangan motor yang digasak pencuri.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 177
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Sekolah Diperbaiki, Mimpi Siswa Dirajut Kembali | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794281-sekolah-diperbaiki-mimpi-siswa-dirajut-kembali-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:31:05 +0700",
+   "description": "Siswa SD Negeri 49 Batang Kabung, Kota Padang, Sumatra Barat, kembali bisa belajar dengan tenang. Sekolah yang rusak diterjang banjir bandang pada November 2025 silam, sudah diperbaiki.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 185
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Tiga Skenario Pemilihan Wapres | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794279-tiga-skenario-pemilihan-wapres-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:29:54 +0700",
+   "description": "MPR menyiapkan tiga skenario untuk memilih wakil presiden pada Jumat mendatang. Dan terbaru, kedua cawapres direncanakan diberi waktu menyampaikan visi misi dalam membantu presiden.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 181
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Mendekati Nataru, Harga Bahan Pangan Naik | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794275-mendekati-nataru-harga-bahan-pangan-naik-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:28:19 +0700",
+   "description": "Sekitar dua pekan jelang Natal dan Tahun Baru, harga bahan pangan di pasar tradisional naik.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
+   "categories": [],
+   "content_status": "partial",
+   "content_chars": 92
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Prabowo Mengaku Tegang Tunggu Pemilihan Wakil Presiden: Siapa ya Wapres Saya | Liputan 6",
+   "link": "https://www.vidio.com/watch/9794478-prabowo-mengaku-tegang-tunggu-pemilihan-wakil-presiden-siapa-ya-wapres-saya-liputan-6",
+   "pubDate": "Wed, 09 Dec 2026 14:15:02 +0700",
+   "description": "Presiden RI Prabowo Subianto menyebut publik kini sedang tegang menunggu proses pemilihan wakil presiden baru, yang akan digelar lusa. Prabowo mengakui merasakan hal serupa.\nHal itu disampaikan Prabowo saat meresmikan pabrik baterai kendaraan listrik di Karawang, Jawa Barat, Rabu (9/12/2026). Prabowo awalnya bicara tidak suka dengan acara groundbreaking. Ia lebih suka dengan peresmian.",
+   "fetched_at": "2026-12-09T08:01:29+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 388
   },
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "Diskon Tol Nataru 2026–2027: Daftar 27 Ruas, Jadwal, dan Cara Mendapatkannya",
-   "link": "https://timesindonesia.co.id/times-x/621492/diskon-tol-nataru-20262027-daftar-27-ruas-jadwal-dan-cara-mendapatkannya",
-   "pubDate": "Wed, 09 Dec 2026 01:42:00 +0000",
-   "description": "Cek daftar 27 ruas diskon tol Nataru 2026–2027 di Jawa dan Sumatra, jadwal potongan 30 persen, syarat kendaraan, serta cara mendapatkan diskon.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
+   "title": "Kecemasan Generasi Z terhadap Pernikahan",
+   "link": "https://timesindonesia.co.id/kopi-times-forum-dosen/621606/kecemasan-generasi-z-terhadap-pernikahan",
+   "pubDate": "Wed, 09 Dec 2026 14:56:00 +0000",
+   "description": "Keluarga yang kokoh tidak lahir semata-mata dari keberanian untuk menikah, tetapi juga dari kesiapan untuk menjalani, merawat, dan mempertanggungjawabkan ikatan perkawinan.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 15664
+   "content_chars": 12224
   },
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "Ophiuchus Zodiak ke-13? Begini Penjelasannya",
-   "link": "https://timesindonesia.co.id/gaya-hidup/621387/ophiuchus-zodiak-ke13-begini-penjelasannya",
-   "pubDate": "Wed, 09 Dec 2026 01:09:00 +0000",
-   "description": "NASA menegaskan perhitungan perputaran bumi dan rasi bintang ini berdasar pada ilmu astronomi, bukan astrologi.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
+   "title": "Rajin Makan Ikan Bisa Lindungi Jantung, Ini Jenis yang Kaya Omega-3",
+   "link": "https://timesindonesia.co.id/kesehatan/621605/rajin-makan-ikan-bisa-lindungi-jantung-ini-jenis-yang-kaya-omega3",
+   "pubDate": "Wed, 09 Dec 2026 14:48:00 +0000",
+   "description": "Rutin makan ikan kaya omega-3 dapat membantu menjaga kesehatan jantung, mengontrol lemak darah, dan mendukung fungsi pembuluh darah. Ini enam jenis ikan yang direkomendasikan.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
    "categories": [],
    "content_status": "full",
-   "content_chars": 2248
+   "content_chars": 2823
   },
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "Bawa Anabul Perjalanan Jauh Saat Liburan? Perhatikan Kandang hingga Waktu Makannya",
-   "link": "https://timesindonesia.co.id/gaya-hidup/621451/bawa-anabul-perjalanan-jauh-saat-liburan-perhatikan-kandang-hingga-waktu-makannya",
-   "pubDate": "Wed, 09 Dec 2026 00:37:00 +0000",
-   "description": "Natal dan libur semester kerap menjadi momen keluarga bepergian keluar kota. Bagi pemilik hewan peliharaan atau anabul, rencana membawa hewan kesayangan ikut menempuh perjalanan jauh memerlukan persiapan keselamatan khusus.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
+   "title": "Anak Sulit Berhenti Main Gadget? Terapkan Aturan Ini di Rumah",
+   "link": "https://timesindonesia.co.id/gaya-hidup/621603/anak-sulit-berhenti-main-gadget-terapkan-aturan-ini-di-rumah",
+   "pubDate": "Wed, 09 Dec 2026 14:45:00 +0000",
+   "description": "Anak sulit berhenti main gadget? Orang tua bisa menerapkan aturan sederhana di rumah untuk membangun disiplin digital melalui konsistensi dan keteladanan.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
    "categories": [],
    "content_status": "full",
-   "content_chars": 2371
+   "content_chars": 2783
   },
   {
    "source": "timesindonesia",
    "getter": "auto",
-   "title": "Iran Says Lebanon Must Decide on Hezbollah’s Weapons",
-   "link": "https://timesindonesia.co.id/english/621410/iran-says-lebanon-must-decide-on-hezbollahs-weapons",
-   "pubDate": "Wed, 09 Dec 2026 00:15:00 +0000",
-   "description": "Iran says it does not interfere in Lebanon’s internal affairs, stressing that decisions over Hezbollah’s weapons are solely Lebanon’s responsibility.",
-   "fetched_at": "2026-12-08T23:45:05+07:00",
+   "title": "Merawat Nalar dan Harapan di Tengah Badai Zaman",
+   "link": "https://timesindonesia.co.id/kopi-times-forum-mahasiswa/621601/merawat-nalar-dan-harapan-di-tengah-badai-zaman",
+   "pubDate": "Wed, 09 Dec 2026 14:42:00 +0000",
+   "description": "Bangsa ini memiliki sejarah panjang perjuangan. Tugas kita hari ini adalah meneruskan semangat itu dengan berpikir jernih, bekerja sungguh-sungguh, dan melangkah bersama demi Indonesia adil.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
    "categories": [],
    "content_status": "full",
-   "content_chars": 2153
+   "content_chars": 7426
   },
   {
-   "source": "cnbcindonesia",
+   "source": "timesindonesia",
    "getter": "auto",
-   "title": "Harga Emas Mulai Bikin Cemas, Semua Menanti Keputusan Genting Hari Ini",
-   "link": "https://www.cnbcindonesia.com/research/20261209061247-128-792223/harga-emas-mulai-bikin-cemas-semua-menanti-keputusan-genting-hari-ini",
-   "pubDate": "Wed, 09 Dec 2026 06:40:02 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2022/05/30/emas_169.jpeg?w=1200&amp;q=90\"/> Harga emas melemah tipis pada perdagangan Selasa (8/12/2026)",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
-   "categories": [],
+   "title": "El Niño Picu Bencana di Ekuador, 47 Orang Tewas dan 180 Ribu Warga Terdampak",
+   "link": "https://timesindonesia.co.id/peristiwa-internasional/621593/el-nio-picu-bencana-di-ekuador-47-orang-tewas-dan-180-ribu-warga-terdampak",
+   "pubDate": "Wed, 09 Dec 2026 14:30:00 +0000",
+   "description": "El Niño memicu hujan ekstrem di Ekuador. Sebanyak 47 orang tewas, 180 ribu warga terdampak, dan puluhan ribu rumah mengalami kerusakan akibat banjir dan longsor.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
+   "categories": [
+    "bencana"
+   ],
    "content_status": "full",
-   "content_chars": 3412
+   "content_chars": 2376
   },
   {
-   "source": "cnbcindonesia",
+   "source": "timesindonesia",
    "getter": "auto",
-   "title": "Yield Capai 7,97%, Pemerintah Serap Rp32 T Hasil Lelang Surat Utang",
-   "link": "https://www.cnbcindonesia.com/market/20261209043004-17-792213/yield-capai-797-pemerintah-serap-rp32-t-hasil-lelang-surat-utang",
-   "pubDate": "Wed, 09 Dec 2026 06:35:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2022/01/19/gedung-kementerian-keuangan-cnbc-indonesiaandrean-kristianto-1_169.jpeg?w=1200&amp;q=90\"/> Pemerintah telah menetapkan hasil lelang surat utang negara (SUN) pada 8 Desember 2026 senilai Rp 32,3 triliun",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
+   "title": "P21 Kasus Silva, Hotman Paris Ingatkan Potensi Hukuman Ringan Para Pelaku",
+   "link": "https://timesindonesia.co.id/hukum-kriminal/621589/p21-kasus-silva-hotman-paris-ingatkan-potensi-hukuman-ringan-para-pelaku",
+   "pubDate": "Wed, 09 Dec 2026 14:28:00 +0000",
+   "description": "Hotman Paris Hutapea menyoroti penetapan berkas perkara empat pelaku anak berhadapan dengan hukum (ABH) pembunuhan berencana terhadap Silva Nur Intania Putri (17) yang dinyatakan lengkap atau P21.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "full",
+   "content_chars": 4150
+  },
+  {
+   "source": "timesindonesia",
+   "getter": "auto",
+   "title": "Iran Ancam Ganggu Jaringan Internet Global, Kabel Bawah Laut Selat Hormuz Jadi Sasaran",
+   "link": "https://timesindonesia.co.id/peristiwa-internasional/621591/iran-ancam-ganggu-jaringan-internet-global-kabel-bawah-laut-selat-hormuz-jadi-sasaran",
+   "pubDate": "Wed, 09 Dec 2026 14:26:00 +0000",
+   "description": "Iran mengancam memutus kabel komunikasi bawah laut di Selat Hormuz jika AS tidak mencabut blokade ekonomi. Ancaman ini berpotensi mengganggu jaringan internet internasional.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 3139
+   "content_chars": 2603
   },
   {
-   "source": "cnbcindonesia",
+   "source": "timesindonesia",
    "getter": "auto",
-   "title": "Investor Arab Saudi Siap Caplok MU, Nilai Akuisisi Rp183 triliun",
-   "link": "https://www.cnbcindonesia.com/lifestyle/20261209061320-33-792224/investor-arab-saudi-siap-caplok-mu-nilai-akuisisi-rp183-triliun",
-   "pubDate": "Wed, 09 Dec 2026 06:30:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/soccer-champions-mun-rbl-1796771759029_169.jpeg?w=1200&amp;q=90\"/> Manchester United berpotensi dijual ke konsorsium Arab Saudi dengan valuasi hingga US$10 miliar. Saham klub melonjak 12% setelah kabar ini.",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
-   "categories": [],
-   "content_status": "full",
-   "content_chars": 2080
-  },
-  {
-   "source": "cnbcindonesia",
-   "getter": "auto",
-   "title": "Dalam Sebulan 3 BPR Tumbang, Total 18 Bank Tutup per November 2026",
-   "link": "https://www.cnbcindonesia.com/market/20261208182720-17-792176/dalam-sebulan-3-bpr-tumbang-total-18-bank-tutup-per-november-2026",
-   "pubDate": "Wed, 09 Dec 2026 06:20:21 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2019/08/15/c9657a6f-57f7-4330-b592-639fd644df77_169.jpeg?w=1200&amp;q=90\"/> OJK mencabut izin usaha 3 BPR pada November 2026 untuk penegakan hukum. Total, 18 bank telah dicabut izinnya.",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
-   "categories": [],
-   "content_status": "full",
-   "content_chars": 2113
-  },
-  {
-   "source": "cnbcindonesia",
-   "getter": "auto",
-   "title": "Dunia dan RI Bersiap Menghadapi 20 Jam Penuh Kecemasan dan Gejolak",
-   "link": "https://www.cnbcindonesia.com/research/20261208181541-128-792210/dunia-ri-bersiap-menghadapi-20-jam-penuh-kecemasan-gejolak",
-   "pubDate": "Wed, 09 Dec 2026 06:15:03 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/09/15/ketua-bank-sentral-amerika-serikat-as-kevin-warsh-1789478833323_169.jpeg?w=1200&amp;q=90\"/> Pasar keuangan Indonesia beragam, IHSG melemah tipis, Rupiah menguat. Fokus pasar pada keputusan suku bunga The Fed dan inflasi China.",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
+   "title": "Insiden Pesawat di Havana Picu Ketegangan Baru antara Kuba dan AS",
+   "link": "https://timesindonesia.co.id/peristiwa-internasional/621588/insiden-pesawat-di-havana-picu-ketegangan-baru-antara-kuba-dan-as",
+   "pubDate": "Wed, 09 Dec 2026 14:21:00 +0000",
+   "description": "Kuba memperingatkan AS setelah pesawat ringan yang diterbangkan warga Kanada memasuki wilayah udaranya dan menyebarkan selebaran di Havana.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
    "categories": [
-    "hukum-kriminal",
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 20947
+   "content_chars": 2640
+  },
+  {
+   "source": "timesindonesia",
+   "getter": "auto",
+   "title": "PBB Siapkan Opsi Sekjen Sementara, Pemilihan Pengganti Guterres Masih Buntu",
+   "link": "https://timesindonesia.co.id/peristiwa-internasional/621585/pbb-siapkan-opsi-sekjen-sementara-pemilihan-pengganti-guterres-masih-buntu",
+   "pubDate": "Wed, 09 Dec 2026 14:18:00 +0000",
+   "description": "DK PBB membahas kemungkinan menunjuk Sekjen sementara setelah sepuluh putaran pemilihan pengganti Antonio Guterres belum menghasilkan kesepakatan.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 2496
+  },
+  {
+   "source": "timesindonesia",
+   "getter": "auto",
+   "title": "Pasokan Gas Qatar Kembali Mengalir ke Inggris Setelah Konflik Timur Tengah",
+   "link": "https://timesindonesia.co.id/peristiwa-internasional/621582/pasokan-gas-qatar-kembali-mengalir-ke-inggris-setelah-konflik-timur-tengah",
+   "pubDate": "Wed, 09 Dec 2026 14:14:00 +0000",
+   "description": "Inggris menerima pengiriman LNG pertama dari Qatar sejak konflik Timur Tengah pecah pada Februari 2026. Pasokan melewati Selat Hormuz yang sempat terganggu.",
+   "fetched_at": "2026-12-09T08:01:24+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 2642
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Kabur ke Dubai, Mantan Presiden Diduga \"Tilep\" Duit Negara Rp202 M",
-   "link": "https://www.cnbcindonesia.com/news/20261209055318-4-792219/kabur-ke-dubai-mantan-presiden-diduga-tilep-duit-negara-rp202-m",
-   "pubDate": "Wed, 09 Dec 2026 06:05:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/07/presiden-madagaskar-andry-rajoelina-memberikan-isyarat-saat-menunjuk-jenderal-militer-ruphin-fortunat-zafisambo-sebagai-perdan-1796633902908_169.jpeg?w=1200&amp;q=90\"/> Mantan Presiden Madagaskar Andry Rajoelina dan mantan PM Christian Ntsay terlibat dugaan penyelewengan dana negara senilai US$11 juta. Penyelidikan berlanjut.",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
+   "title": "8 Potensi Manfaat Daun Kentut bagi Kesehatan",
+   "link": "https://www.cnbcindonesia.com/lifestyle/20261209132836-33-792397/8-potensi-manfaat-daun-kentut-bagi-kesehatan",
+   "pubDate": "Wed, 09 Dec 2026 14:55:30 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/daun-kentut-paederia-foetida-1796797985837_169.webp?w=1200&amp;q=90\"/> Daun kentut, meski beraroma menyengat, memiliki delapan manfaat kesehatan, termasuk meredakan radang usus dan diare.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 6987
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Profil PT PSMI, Tersangka Korupsi Lahan Hutan di Lampung",
+   "link": "https://www.cnbcindonesia.com/news/20261209144503-4-792432/profil-pt-psmi-tersangka-korupsi-lahan-hutan-di-lampung",
+   "pubDate": "Wed, 09 Dec 2026 14:52:29 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/pt-pemukasakti-manisindah-pt-psmi-1796802253471_169.jpeg?w=1200&amp;q=90\"/> Kejaksaan Agung menetapkan PT PSMI sebagai tersangka korporasi dalam kasus dugaan korupsi penggunaan kawasan hutan. Ini profilnya.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
    "categories": [
     "hukum-kriminal",
     "korupsi",
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 3155
+   "content_chars": 4978
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Perang 2 Negara Muslim Memanas Lagi, Saling Rudal-Ratusan Tewas",
-   "link": "https://www.cnbcindonesia.com/news/20261209053109-4-792215/perang-2-negara-muslim-memanas-lagi-saling-rudal-ratusan-tewas",
-   "pubDate": "Wed, 09 Dec 2026 05:35:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/afghanistan-pakistan-1796769154274_169.jpeg?w=1200&amp;q=90\"/> Ketegangan antara Afghanistan dan Pakistan meningkat setelah serangan udara Afghanistan ke wilayah Pakistan. Kabul menuduh Islamabad mendukung kelompok militan.",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
+   "title": "Zulhas Kebut Proyek Budidaya Ikan Tematik di 1.500 Lokasi Tahun Ini",
+   "link": "https://www.cnbcindonesia.com/news/20261209131811-4-792389/zulhas-kebut-proyek-budidaya-ikan-tematik-di-1500-lokasi-tahun-ini",
+   "pubDate": "Wed, 09 Dec 2026 14:50:12 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/rakor-kemenko-pangan-bersama-kementerian-kkp-kemendes-dan-beberapa-kementerianlembaga-lainnya-dalam-percepatan-pengembangan-bu-1796796518764_169.jpeg?w=1200&amp;q=90\"/> Pemerintah percepat pengembangan budidaya ikan darat tematik untuk program Makan Bergizi Gratis di 40.000 desa, target 1.500 lokasi tahun ini.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
    "categories": [
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 4034
+   "content_chars": 4472
   },
   {
    "source": "cnbcindonesia",
    "getter": "auto",
-   "title": "Jepara dan Arsitektur Ketahanan Pangan Jawa Tengah",
-   "link": "https://www.cnbcindonesia.com/opini/20261204094944-14-791087/jepara-dan-arsitektur-ketahanan-pangan-jawa-tengah",
-   "pubDate": "Wed, 09 Dec 2026 05:05:45 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2024/12/03/padi-siap-panen-2_169.jpeg?w=1200&amp;q=90\"/> Jawa Tengah, lumbung pangan nasional, perlu infrastruktur silo modern untuk ketahanan pangan. Silo menjaga mutu hasil panen dan mendukung industri pakan.",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
-   "categories": [
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 6699
-  },
-  {
-   "source": "cnbcindonesia",
-   "getter": "auto",
-   "title": "Potret Terkini Chaos di Tanah Arab, Pembakaran Menggila-Jalan Diblokir",
-   "link": "https://www.cnbcindonesia.com/news/20261208191822-7-792183/potret-terkini-chaos-di-tanah-arab-pembakaran-menggila-jalan-diblokir",
-   "pubDate": "Wed, 09 Dec 2026 05:00:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/08/para-pendukung-hizbullah-berunjuk-rasa-di-samping-barikade-yang-terbakar-untuk-memprotes-apa-yang-mereka-sebut-sebagai-tekanan-1796732274836_169.jpeg?w=1200&amp;q=90\"/> Demo pendukung Hizbullah di Beirut berlanjut dengan pembakaran benda untuk memblokir jalan. Sedikitnya 80 personel keamanan terluka sejak aksi dimulai.",
-   "fetched_at": "2026-12-08T23:45:04+07:00",
+   "title": "Bisa Mindful Saat Jajan, 5 Tanda Financial Awareness Makin Terbentuk",
+   "link": "https://www.cnbcindonesia.com/mymoney/20261209142445-72-792426/bisa-mindful-saat-jajan-5-tanda-financial-awareness-makin-terbentuk",
+   "pubDate": "Wed, 09 Dec 2026 14:50:07 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/ilustrasi-pengeluaran-1796802576910_169.jpeg?w=1200&amp;q=90\"/> Membangun financial awareness penting untuk stabilitas keuangan. Pelajari 5 tanda kesadaran finansial dan cara mengelola pengeluaran dengan bijak.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 223
+   "content_status": "full",
+   "content_chars": 6141
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Perajin Tahu-Tempe Merapat, Pemerintah Mau Gelar Operasi Pasar Kedelai",
+   "link": "https://www.cnbcindonesia.com/news/20261209125828-4-792383/perajin-tahu-tempe-merapat-pemerintah-mau-gelar-operasi-pasar-kedelai",
+   "pubDate": "Wed, 09 Dec 2026 14:45:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/menteri-perdagangan-mendag-budi-santoso-saat-ditemui-di-kompleks-parlemen-jakarta-rabu-9122026-1796795933267_169.jpeg?w=1200&amp;q=90\"/> Pemerintah siapkan operasi pasar kedelai untuk menstabilkan harga tahu dan tempe. Ini bocorannya.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 4445
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Arah Industri Internet Indonesia di Tengah Ledakan Ekonomi Digital",
+   "link": "https://www.cnbcindonesia.com/news/20261209141501-8-792421/arah-industri-internet-indonesia-di-tengah-ledakan-ekonomi-digital",
+   "pubDate": "Wed, 09 Dec 2026 14:40:11 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/arah-industri-internet-indonesia-di-tengah-ledakan-ekonomi-digital-1796800809475_169.png?w=1200&amp;q=90\"/> Arah Industri Internet Indonesia di Tengah Ledakan Ekonomi Digital",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 733
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Tarif Impor dari Kanada Lebih Murah, Bea Cukai Ungkap Syaratnya",
+   "link": "https://www.cnbcindonesia.com/news/20261209125148-4-792375/tarif-impor-dari-kanada-lebih-murah-bea-cukai-ungkap-syaratnya",
+   "pubDate": "Wed, 09 Dec 2026 14:40:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/06/23/sejumlah-petugas-bersenjata-berjaga-di-depan-kontainer-saat-penindakan-bea-cukai-berupa-peti-kemas-berisi-pakaian-bekas-di-buf-1782181138555_169.jpeg?w=1200&amp;q=90\"/> Kesepakatan ICA-CEPA antara Indonesia dan Kanada memberikan tarif bea masuk preferensi.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 5841
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Layanan Apple Error, App Store Sampai Apple Music Tak Bisa Diakses",
+   "link": "https://www.cnbcindonesia.com/tech/20261209140206-37-792418/layanan-apple-error-app-store-sampai-apple-music-tak-bisa-diakses",
+   "pubDate": "Wed, 09 Dec 2026 14:35:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/09/10/iphone-18-pro-1789019458704_169.jpeg?w=1200&amp;q=90\"/> Pengguna Apple di seluruh dunia mengalami gangguan layanan pada 9 Desember 2026, meliputi App Store, Apple Music, dan lainnya.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 3042
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Gimana Nasib Harga BBM Subsidi di Awal Tahun 2027? Ini Kata ESDM",
+   "link": "https://www.cnbcindonesia.com/news/20261209142448-4-792423/gimana-nasib-harga-bbm-subsidi-di-awal-tahun-2027-ini-kata-esdm",
+   "pubDate": "Wed, 09 Dec 2026 14:26:47 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/08/20/petugas-melakukan-pengisian-bahan-bakar-minyak-bbm-jenis-pertalite-pada-spbu-pertamina-3410301-di-kawasan-menteng-jakarta-kami-1787226764306_169.jpeg?w=1200&amp;q=90\"/> Ditjen Migas Kementerian ESDM Laode Sulaeman buka suara terkait harga BBM subsidi di tahun 2027",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 1378
+  },
+  {
+   "source": "cnbcindonesia",
+   "getter": "auto",
+   "title": "Bagaimana Nasib Nasabah Jika Perusahaan Asuransi Bangkrut?",
+   "link": "https://www.cnbcindonesia.com/mymoney/20261209120207-72-792352/bagaimana-nasib-nasabah-jika-perusahaan-asuransi-bangkrut",
+   "pubDate": "Wed, 09 Dec 2026 14:25:00 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/09/16/ilustrasi-asuransi-1789532391149_169.webp?w=1200&amp;q=90\"/> Program Penjaminan Polis (PPP) akan melindungi nasabah asuransi dari risiko kegagalan perusahaan asuransi.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 11621
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Tahun Ini Harga Emas Bikin Asam Lambung Naik, 4 Faktor Jadi Pemicunya",
+   "link": "https://www.cnbcindonesia.com/research/20261209113017-128-792322/tahun-ini-harga-emas-bikin-asam-lambung-naik-4-faktor-jadi-pemicunya",
+   "pubDate": "Wed, 09 Dec 2026 14:20:35 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2023/03/12/emas_169.jpeg?w=1200&amp;q=90\"/> Harga emas Antam naik tipis meski terkoreksi tajam dari puncaknya. Emas dunia turun lebih dalam",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 7202
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "ANTAM Apresiasi 4 Pemenang Lomba Desain Sayembara Karya Emas Nusantara",
+   "link": "https://www.cnbcindonesia.com/news/20261209135445-4-792412/antam-apresiasi-4-pemenang-lomba-desain-sayembara-karya-emas-nusantara",
+   "pubDate": "Wed, 09 Dec 2026 14:16:08 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/dok-antam-1796800482197_169.jpeg?w=1200&amp;q=90\"/> PT ANTAM mengumumkan pemenang Sayembara Karya Emas Nusantara 2026 dengan 468 karya. Pemenang akan menerima hadiah dalam Konser UNGU dan produk edisi khusus.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 3669
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "3 Proyek Ekosistem Baterai EV Diresmikan, Total Investasi Rp105,19 T",
+   "link": "https://www.cnbcindonesia.com/news/20261209140821-4-792420/3-proyek-ekosistem-baterai-ev-diresmikan-total-investasi-rp10519-t",
+   "pubDate": "Wed, 09 Dec 2026 14:15:46 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/presiden-prabowo-resmikan-pabrik-baterai-kendaraan-listrik-dan-peletakan-batu-pertama-smelter-hpal-karawang-jawa-barat-rabu-91-1796794793962_169.png?w=1200&amp;q=90\"/> Presiden RI Prabowo Subianto meresmikan 3 proyek ekosistem baterai EV dengan total nilai investasi mencapai Rp105,19 triliun",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3196
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Bank Dunia Ramal Restitusi Pajak RI Turun, Ini Dampaknya ke APBN",
+   "link": "https://www.cnbcindonesia.com/news/20261209132145-4-792390/bank-dunia-ramal-restitusi-pajak-ri-turun-ini-dampaknya-ke-apbn",
+   "pubDate": "Wed, 09 Dec 2026 14:15:26 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/world-bank-dok-world-bank-group-1796781118170_169.jpeg?w=1200&amp;q=90\"/> Bank Dunia memproyeksikan restitusi pajak Indonesia hanya 0,9% dari PDB pada 2026, di bawah rata-rata. Fokus pemerintah pada UMKM dan penerimaan negara.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3530
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Siaga Negara-Negara Dunia, Utang Tembus Rp 6.800 Kuadriliun",
+   "link": "https://www.cnbcindonesia.com/news/20261209135148-4-792414/siaga-negara-negara-dunia-utang-tembus-rp-6800-kuadriliun",
+   "pubDate": "Wed, 09 Dec 2026 14:11:07 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/07/28/10-mata-uang-tertua-di-dunia-yang-masih-beredar-bertahan-1250-tahun-1785235706663_169.png?w=1200&amp;q=90\"/> Utang global mencapai rekor US$372 triliun pada kuartal III-2026, didorong oleh pinjaman di AS dan China. Risiko meningkat seiring lonjakan biaya pendanaan.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 3106
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Bahlil Ungkap Alasan Pilih CATL Bangun Pabrik Baterai EV di Karawang",
+   "link": "https://www.cnbcindonesia.com/news/20261209135351-4-792409/bahlil-ungkap-alasan-pilih-catl-bangun-pabrik-baterai-ev-di-karawang",
+   "pubDate": "Wed, 09 Dec 2026 14:10:03 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/menteri-esdm-dalam-peresmian-pabrik-baterai-kendaraan-listrik-dan-peletakan-batu-pertama-smelter-hpal-karawang-jawa-barat-rabu-1796793014051_169.png?w=1200&amp;q=90\"/> Menko Hilirisasi dan Energi Bahlil Lahadalia ungkap alasan pilih CATL bangun pabrik baterai EV di karawang",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3361
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Bukan Cuma Susu, 7 Makanan Ini Bisa Bantu Jaga Kepadatan Tulang",
+   "link": "https://www.cnbcindonesia.com/lifestyle/20261209131546-33-792388/bukan-cuma-susu-7-makanan-ini-bisa-bantu-jaga-kepadatan-tulang",
+   "pubDate": "Wed, 09 Dec 2026 14:05:45 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/10/16/tulang-belikat-kiri-individu-neanderthal-bernama-shanidar-a-yang-hidup-sekitar-75000-tahun-lalu-menunjukkan-lubang-melingkar-y-1792129926430_169.png?w=1200&amp;q=90\"/> Jaga kesehatan tulang dengan makanan kaya kalsium, vitamin D, dan protein. Temukan tujuh pilihan makanan terbaik untuk menjaga kepadatan tulang Anda.<br /><br /><br />",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 6660
+  },
+  {
+   "source": "cnbcindonesia2",
+   "getter": "auto",
+   "title": "Cerita Batik Srihanna, Bertahan dan Bertumbuh di Tengah Tantangan",
+   "link": "https://www.cnbcindonesia.com/entrepreneur/20261209125433-25-792380/cerita-batik-srihanna-bertahan-dan-bertumbuh-di-tengah-tantangan",
+   "pubDate": "Wed, 09 Dec 2026 14:04:34 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/09/profil-batik-srihanna-1796792597900_169.jpeg?w=1200&amp;q=90\"/> Batik Srihanna, milik Sri Ambarwati, bertahan di tengah pandemi dengan dukungan Pertamina. Program pembinaan meningkatkan kapasitas dan daya saing UMKM.",
+   "fetched_at": "2026-12-09T08:01:22+07:00",
+   "categories": [],
+   "content_status": "full",
+   "content_chars": 3822
   }
  ]
 }
