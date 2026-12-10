@@ -1,11 +1,8 @@
 {
- "updated_at": "2026-12-10T04:59:55+07:00",
+ "updated_at": "2026-12-10T17:15:17+07:00",
  "mode": "google",
- "translated": [
-  "aa9c43487bc77e02",
-  "539915cc2fdfd88c"
- ],
+ "translated": [],
  "failed": [],
- "held_partial": 3367,
- "candidates": 2
+ "held_partial": 3421,
+ "candidates": 0
 }
