@@ -1,8 +1,39 @@
 {
- "updated_at": "2026-12-10T17:15:18+07:00",
+ "updated_at": "2026-12-11T11:18:38+07:00",
  "category": "bencana",
- "count": 9,
+ "count": 10,
  "articles": [
+  {
+   "source": "pesisirselatankab",
+   "getter": "auto",
+   "title": "Perjuangkan Perlindungan Warga dari Banjir dan Abrasi, Dinas PUPR Pessel Serahkan Usulan Rp386 Miliar ke Kementerian PUPR",
+   "link": "https://pesisirselatankab.go.id/berita/perjuangkan-perlindungan-warga-dari-banjir-dan-abrasi-dinas-pupr-pessel-serahkan-usulan-rp386-miliar",
+   "pubDate": "Thu, 10 Dec 2026 16:29:39 +0700",
+   "description": "Terbentang sepanjang 234 kilometer di bibir Samudra Hindia dan dialiri 23 sungai besar, Kabupaten Pesisir Selatan menyimpan pesona alam yang luar biasa sekaligus tantangan kerentanan bencana hidrometeorologi yang nyata. Di balik setiap tebing sungai yang tergerus banjir dan garis pantai yang…",
+   "fetched_at": "2026-12-10T11:32:20+07:00",
+   "categories": [
+    "bencana",
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 293,
+   "content": "Terbentang sepanjang 234 kilometer di bibir Samudra Hindia dan dialiri 23 sungai besar, Kabupaten Pesisir Selatan menyimpan pesona alam yang luar biasa sekaligus tantangan kerentanan bencana hidrometeorologi yang nyata. Di balik setiap tebing sungai yang tergerus banjir dan garis pantai yang…"
+  },
+  {
+   "source": "kemenkopmk",
+   "getter": "auto",
+   "title": "Kemenko PMK dan BPBD Jatim Perkuat Kesiapsiagaan Pesantren Tangguh Bencana",
+   "link": "https://kemenkopmk.go.id/kemenko-pmk-dan-bpbd-jatim-perkuat-kesiapsiagaan-pesantren-tangguh-bencana",
+   "pubDate": "Thu, 10 Dec 2026 04:00:54 +0000",
+   "description": "<span property=\"schema:name\">Kemenko PMK dan BPBD Jatim Perkuat Kesiapsiagaan Pesantren Tangguh Bencana</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-10T04:00:54+00:00\">Thu, 12/10/2026 - 11:00</span>",
+   "fetched_at": "2026-12-10T11:32:11+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 106,
+   "content": "Kemenko PMK dan BPBD Jatim Perkuat Kesiapsiagaan Pesantren Tangguh Bencana\n\nhumas\n\nThu, 12/10/2026 - 11:00"
+  },
   {
    "source": "kemenkopmk",
    "getter": "auto",
@@ -10,7 +41,7 @@
    "link": "https://kemenkopmk.go.id/kemenko-pmk-perkuat-sinergi-lintas-sektor-dan-sistem-komando-klaster-kebencanaan-di-dki-jakarta",
    "pubDate": "Mon, 07 Dec 2026 23:48:02 +0000",
    "description": "<span property=\"schema:name\">Kemenko PMK Perkuat Sinergi Lintas Sektor dan Sistem Komando Klaster Kebencanaan di DKI Jakarta</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-07T23:48:02+00:00\">Tue, 12/08/2026 - 06:48</span>",
-   "fetched_at": "2026-12-09T23:22:52+07:00",
+   "fetched_at": "2026-12-10T11:32:11+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -26,7 +57,7 @@
    "link": "https://kemenkopmk.go.id/forum-prb-berperan-penting-dalam-surveilans-berbasis-masyarakat",
    "pubDate": "Sat, 05 Dec 2026 03:44:10 +0000",
    "description": "<span property=\"schema:name\">Forum PRB Berperan Penting dalam Surveilans Berbasis Masyarakat</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-05T03:44:10+00:00\">Sat, 12/05/2026 - 10:44</span>",
-   "fetched_at": "2026-12-09T23:22:52+07:00",
+   "fetched_at": "2026-12-10T11:32:11+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -42,7 +73,7 @@
    "link": "https://darilaut.id/berita/kesiapsiagaan-tsunami-di-pangandaran-pesisir-selatan-jawa",
    "pubDate": "Wed, 09 Dec 2026 17:46:18 +0000",
    "description": "<p>Darilaut &#8211; Tsunami dahsyat menghantam pesisir selatan Jawa tahun 2006. Sejak tsunami tahun 2006, Pangandaran, Jawa Barat, telah mencapai kemajuan signifikan dalam kesiapsiagaan bencana. Pada tahun 2022, Desa Pangandaran menerima pengakuan di bawah Program Tsunami Ready (Siap Tsunami) dari UNESCO-IOC. Program ini mendukung masyarakat pesisir dalam menilai risiko tsunami, menetapkan jalur evakuasi, melaksanakan latihan rutin, [&#8230;]</p>\n<p>The post <a href=\"https://darilaut.id/berita/k",
-   "fetched_at": "2026-12-09T23:22:44+07:00",
+   "fetched_at": "2026-12-10T11:32:00+07:00",
    "categories": [
     "bencana"
    ],
@@ -51,29 +82,13 @@
    "content": "Darilaut – Tsunami dahsyat menghantam pesisir selatan Jawa tahun 2006. Sejak tsunami tahun 2006, Pangandaran, Jawa Barat, telah mencapai kemajuan signifikan dalam kesiapsiagaan bencana.\n\nPada tahun 2022, Desa Pangandaran menerima pengakuan di bawah Program Tsunami Ready (Siap Tsunami) dari UNESCO-IOC. Program ini mendukung masyarakat pesisir dalam menilai risiko tsunami, menetapkan jalur evakuasi, melaksanakan latihan rutin, serta memastikan peringatan dini sampai kepada pihak-pihak yang berisiko.\n\nUNESCO dan para mitra mengumpulkan pelajar serta masyarakat setempat di Pangandaran, untuk memperingati Hari Kesadaran Tsunami Sedunia 2026.\n\nMelansir Unesco.org rangkaian kegiatan edukasi dan kemasyarakatan yang berlangsung dari tanggal 4 hingga 6 November 2026 ini berfokus pada penerapan kesiapsiagaan tsunami, sejalan dengan tema tahun ini, “Siap Menghadapi Tsunami: Ketangguhan Dimulai dari Anda.”\n\nMenjaga kesiapsiagaan ini memerlukan keterlibatan yang berkelanjutan, terutama karena kini tumbuh generasi baru yang tidak memiliki pengalaman langsung mengenai bencana tahun 2006, sementara Pangandaran terus menarik banyak pengunjung yang mungkin belum memahami risiko tsunami di wilayah tersebut.\n\nPejabat Program Nasional, Kantor Regional UNESCO di Jakarta, Willy Wicaksono, mengatakan kesiapsiagaan menghadapi tsunami memerlukan latihan rutin. Khususnya di komunitas yang telah mendapatkan pengakuan Tsunami Ready, latihan evakuasi berkala dan edukasi publik menjadi kewajiban untuk memastikan penduduk maupun pengunjung mengetahui cara bertindak saat tsunami terjadi.\n\nMenginformasikan berbagai perihal tentang laut, pesisir, ikan, kapal, berita terkini dan lain sebagainya."
   },
   {
-   "source": "partainasdem",
-   "getter": "auto",
-   "title": "Persoalan Administrasi Jangan Hambat Bantuan Bencana Bener Meriah",
-   "link": "https://partainasdem.id/2026/12/09/persoalan-administrasi-jangan-hambat-bantuan-bencana-bener-meriah/",
-   "pubDate": "Tue, 08 Dec 2026 22:48:00 +0000",
-   "description": "JAKARTA (9 Desember): Anggota Komisi VIII DPR RI dari Fraksi Partai NasDem, Dini Rahmania, mendesak pemerintah mempercepat penyaluran bantuan dan penanganan darurat bencana banjir bandang serta tanah longsor di Kabupaten Bener Meriah, Aceh. Persoalan administratif tidak boleh menjadi penghambat pemenuhan kebutuhan masyarakat terdampak. Dini meminta Badan Nasional Penanggulangan Bencana (BNPB) memastikan ketersediaan anggaran, terutama dana [&#8230;]",
-   "fetched_at": "2026-12-09T23:22:40+07:00",
-   "categories": [
-    "bencana",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 2832,
-   "content": "JAKARTA (9 Desember): Anggota Komisi VIII DPR RI dari Fraksi Partai NasDem, Dini Rahmania, mendesak pemerintah mempercepat penyaluran bantuan dan penanganan darurat bencana banjir bandang serta tanah longsor di Kabupaten Bener Meriah, Aceh. Persoalan administratif tidak boleh menjadi penghambat pemenuhan kebutuhan masyarakat terdampak.\n\nDini meminta Badan Nasional Penanggulangan Bencana (BNPB) memastikan ketersediaan anggaran, terutama dana siap pakai (DSP), agar penanganan bencana dapat berjalan cepat dan tepat sasaran. Menurut dia, masyarakat membutuhkan bantuan segera, bukan proses birokrasi yang berlarut-larut.\n\n“Percepatan pencairan anggaran harus diiringi pengawasan dan pertanggungjawaban yang jelas. Saya ingin memastikan bahwa setiap rupiah anggaran kebencanaan yang dikeluarkan oleh negara memberikan manfaat nyata bagi keselamatan dan pemulihan kehidupan masyarakat,” kata Dini di Jakarta, Selasa (8/12/2026).\n\nLegislator NasDem dari Dapil Jatim II (Probolinggo-Pasuruan) itu menyampaikan keprihatinan atas bencana yang kembali melanda Bener Meriah. Musibah tersebut menambah beban masyarakat yang masih berjuang memulihkan kehidupan setelah banjir dan tanah longsor besar pada akhir 2025.\n\nDini menegaskan, penggunaan DSP harus diprioritaskan untuk evakuasi, pemenuhan kebutuhan dasar, penyediaan logistik, serta pembukaan akses menuju wilayah terisolasi. BNPB juga perlu menyampaikan perkembangan pengajuan, pencairan, dan realisasi penggunaan anggaran secara transparan sesuai kebutuhan di lapangan.\n\nMenurut dia, pemerintah harus menyiapkan jalur distribusi alternatif apabila akses darat belum dapat dilalui. Distribusi melalui udara perlu dipertimbangkan jika diperlukan dan kondisi memungkinkan.\n\nSelain itu, ketersediaan bahan bakar minyak (BBM), kendaraan operasional, dan alat berat harus dipastikan. Ketiga kebutuhan tersebut sangat menentukan kelancaran evakuasi, distribusi bantuan, dan pembukaan akses wilayah terdampak.\n\n“Ketersediaan BBM, kendaraan operasional, serta alat berat juga harus menjadi perhatian karena sangat menentukan kelancaran penanganan di lapangan,” ujarnya.\n\nDini juga meminta pemerintah menjadikan bencana berulang di Bener Meriah sebagai momentum memperkuat mitigasi dan kesiapsiagaan. Ia mendorong BNPB mengevaluasi jadwal pemasangan perangkat peringatan dini dan mempercepat implementasinya, terutama di wilayah berisiko tinggi.\n\nSelama perangkat tersebut belum tersedia, pemerintah daerah harus menyiapkan mekanisme peringatan dini sementara yang efektif dan mudah diakses masyarakat.\n\nMenurut Dini, masyarakat tidak boleh terus berada dalam ancaman bencana tanpa perlindungan dan sistem kesiapsiagaan yang memadai. Pemerintah harus memastikan penanganan darurat berjalan cepat sekaligus memperkuat upaya pencegahan agar dampak bencana serupa dapat diminimalkan. (najib/*)"
-  },
-  {
    "source": "forestinsights",
    "getter": "auto",
    "title": "Pemerhati iklim ingatkan ancaman banjir dan longsor meski El Niño masih sangat kuat",
    "link": "https://forestinsights.id/pemerhati-iklim-ingatkan-ancaman-banjir-dan-longsor-meski-el-nino-masih-sangat-kuat/?utm_source=rss&utm_medium=rss&utm_campaign=pemerhati-iklim-ingatkan-ancaman-banjir-dan-longsor-meski-el-nino-masih-sangat-kuat",
    "pubDate": "Mon, 07 Dec 2026 07:38:01 +0000",
    "description": "<p>Pemerhati lingkungan, iklim, dan geospasial A. Karsidi mengingatkan pentingnya meningkatkan kesiapsiagaan menghadapi bencana hidrometeorologi basah, terutama banjir, tanah longsor, dan cuaca ekstrem, seiring meluasnya musim hujan di Indonesia meskipun fenomena El Niño masih berada pada intensitas sangat kuat. Karsidi mengatakan berdasarkan evaluasi kondisi cuaca dan iklim Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) pada dasarian III [&#8230;]</p>\n<p>The post <a href=\"https://forestin",
-   "fetched_at": "2026-12-09T23:22:35+07:00",
+   "fetched_at": "2026-12-10T11:31:52+07:00",
    "categories": [
     "bencana",
     "kebakaran"
@@ -89,7 +104,7 @@
    "link": "https://forestinsights.id/waspadai-bencana-hidrometeorologi-kemenhut-hentikan-sementara-aktivitas-penebangan-kayu/?utm_source=rss&utm_medium=rss&utm_campaign=waspadai-bencana-hidrometeorologi-kemenhut-hentikan-sementara-aktivitas-penebangan-kayu",
    "pubDate": "Mon, 07 Dec 2026 07:20:26 +0000",
    "description": "<p>Kementerian Kehutanan (Kemenhut) menghentikan sementara kegiatan penebangan kayu pada sejumlah areal di Provinsi Aceh, Sumatera Utara, dan Sumatera Barat hingga 31 Januari 2027. Kebijakan yang menyasar 27 pengguna tersebut merupakan langkah mitigasi untuk mengurangi risiko bencana hidrometeorologi, khususnya banjir dan tanah longsor, menyusul peringatan dini cuaca dari Badan Meteorologi, Klimatologi, dan Geofisika (BMKG). Direktorat Jenderal [&#8230;]</p>\n<p>The post <a href=\"https://forestin",
-   "fetched_at": "2026-12-09T23:22:35+07:00",
+   "fetched_at": "2026-12-10T11:31:52+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -105,7 +120,7 @@
    "link": "https://forestinsights.id/indonesia-perkuat-kesiapsiagaan-banjir-di-sumatra/?utm_source=rss&utm_medium=rss&utm_campaign=indonesia-perkuat-kesiapsiagaan-banjir-di-sumatra",
    "pubDate": "Sun, 06 Dec 2026 00:08:21 +0000",
    "description": "<p>Kementerian Kehutanan mempercepat pemulihan sungai, pembersihan kayu yang terbawa banjir, serta rehabilitasi hutan yang rusak di sejumlah wilayah Sumatra. Langkah tersebut dilakukan untuk meningkatkan kesiapsiagaan menghadapi potensi banjir selama musim hujan pada Desember 2026. Wakil Menteri Kehutanan Rohmat Marzuki meninjau kegiatan pemulihan pascabencana di sepanjang daerah aliran sungai (DAS) Garoga, Kabupaten Tapanuli Selatan, Sumatra Utara, [&#8230;]</p>\n<p>The post <a href=\"https://for",
-   "fetched_at": "2026-12-09T23:22:35+07:00",
+   "fetched_at": "2026-12-10T11:31:52+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
@@ -115,35 +130,34 @@
    "content": "Kementerian Kehutanan mempercepat pemulihan sungai, pembersihan kayu yang terbawa banjir, serta rehabilitasi hutan yang rusak di sejumlah wilayah Sumatra. Langkah tersebut dilakukan untuk meningkatkan kesiapsiagaan menghadapi potensi banjir selama musim hujan pada Desember 2026.\n\nWakil Menteri Kehutanan Rohmat Marzuki meninjau kegiatan pemulihan pascabencana di sepanjang daerah aliran sungai (DAS) Garoga, Kabupaten Tapanuli Selatan, Sumatra Utara, pada 5 Desember 2026. Kunjungan tersebut turut dihadiri perwakilan kementerian, lembaga terkait, dan pemerintah daerah untuk mempercepat normalisasi sungai serta memperkuat kesiapan menghadapi bencana hidrometeorologi.\n\nKementerian Kehutanan telah mengidentifikasi sejumlah DAS di Sumatra Utara yang memerlukan perhatian lebih lanjut, antara lain Batang Toru, Asahan Toba, Natal, Batang Gadis, Deli, dan Wampu.\n\nPekerjaan normalisasi Sungai Garoga telah mencapai 90 persen. Kegiatan tersebut mencakup normalisasi sungai pada dua segmen sepanjang 3.150 meter dan 1.400 meter, serta pemasangan bronjong sepanjang 1.957 meter untuk memperkuat tebing sungai.\n\nRohmat meminta seluruh tim menyelesaikan pekerjaan sebelum puncak musim hujan yang berlangsung pada Desember hingga Februari. Pekerjaan yang masih harus diselesaikan meliputi penguatan tanggul, pemulihan alur sungai, pengerukan sedimentasi, dan penguatan tebing sungai yang rentan.\n\nMenurutnya, pengerukan sedimentasi dan perlindungan tebing sungai menjadi langkah penting untuk memperlancar aliran air sekaligus mengurangi risiko banjir.\n\nKementerian Kehutanan juga melakukan pembersihan kayu yang terbawa arus banjir sebelumnya. Meskipun sejumlah lokasi terdampak kini relatif bersih dari material tersebut, petugas masih memeriksa alur sungai untuk mengidentifikasi batang kayu dan material lain yang berpotensi kembali terbawa arus saat hujan deras.\n\nRohmat mengatakan kementerian berencana melakukan pemantauan udara menggunakan helikopter untuk menemukan timbunan kayu yang masih tersisa. Jika ditemukan material tambahan, tim kehutanan akan diterjunkan untuk melakukan pembersihan. Kementerian juga akan mengerahkan unit penegakan hukum kehutanan guna menyelidiki indikasi pelanggaran.\n\nSecara terpisah, Balai Pengelolaan Daerah Aliran Sungai Wampu Sei Ular melakukan pemeriksaan di sub-DAS Berkail, yang merupakan bagian dari DAS Wampu. Petugas menemukan timbunan kayu di sejumlah lokasi serta beberapa bagian alur sungai yang mengalami penyempitan.\n\nTemuan tersebut telah dilaporkan kepada unit teknis terkait. Koordinasi juga dilakukan bersama Badan Nasional Penanggulangan Bencana (BNPB), Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), pengelola lahan, serta forum DAS.\n\nDi Aceh, Kementerian Kehutanan telah menyelesaikan pembersihan kayu yang terbawa banjir di sekitar jembatan Desa Ie Mirah, Kecamatan Babahrot, Kabupaten Aceh Barat Daya. Kegiatan tersebut dilakukan setelah banjir pada 24 November dan difokuskan pada pembersihan material yang berpotensi menghambat aliran sungai di sepanjang DAS Krueng Seumayam.\n\nSebagai langkah pencegahan tambahan di Aceh, Sumatra Utara, dan Sumatra Barat, kementerian menghentikan sementara kegiatan pemanenan kayu di wilayah yang tercakup dalam Persetujuan Pemanfaatan Kayu Kegiatan Non-Kehutanan (PKKNK) dan Pemegang Hak Atas Tanah (PHAT). Kebijakan tersebut berlaku mulai 3 Desember 2026 hingga 31 Januari 2027 dan dapat diperpanjang sesuai perkembangan kondisi cuaca.\n\nPara pemegang izin dan pemilik lahan diwajibkan mengamankan persediaan kayu agar tidak terbawa arus banjir, memantau perkembangan cuaca secara berkala, serta mengutamakan keselamatan pekerja dan masyarakat di sekitar lokasi.\n\nSelain penanganan darurat, kementerian juga menyiapkan rehabilitasi hutan dan lahan di wilayah terdampak bencana di kawasan Batang Toru. Melalui unit pelaksana teknis, kegiatan pemulihan difokuskan pada kawasan hutan yang mengalami kerusakan akibat tanah longsor serta lokasi terdampak banjir, terutama di sepanjang sempadan sungai.\n\nKementerian Kehutanan menetapkan target rehabilitasi seluas 250 hektare pada 2026 dan tambahan 300 hektare pada 2027. Program tersebut bertujuan memulihkan fungsi ekologis hutan dalam mengatur tata air dan mengurangi risiko bencana di wilayah hilir.\n\nKementerian menyatakan akan terus bekerja sama dengan instansi pemerintah lainnya dan masyarakat setempat untuk mempercepat pemulihan pascabencana serta meningkatkan kesiapsiagaan menghadapi cuaca ekstrem.\n\nThe post Indonesia Perkuat Kesiapsiagaan Banjir di Sumatra appeared first on Forest Insights Indonesia ."
   },
   {
-   "source": "muhammadiyah",
+   "source": "harianjogja",
    "getter": "auto",
-   "title": "Perubahan Iklim Makin Nyata, Muhammadiyah Ajak Umat Kembali Merawat Alam",
-   "link": "https://muhammadiyah.or.id/2026/12/perubahan-iklim-makin-nyata-muhammadiyah-ajak-umat-kembali-merawat-alam/",
-   "pubDate": "Wed, 09 Dec 2026 02:47:45 +0000",
-   "description": "<p>MUHAMMADIYAH.OR.ID, YOGYAKARTA – Perubahan iklim semakin nyata melalui kemarau berkepanjangan, kekeringan, kebakaran hutan, hingga banjir akibat tingginya intensitas hujan. Kondisi ini menjadi pengingat bahwa kerusakan lingkungan berkaitan erat dengan aktivitas manusia yang mengabaikan keseimbangan alam. Pesan tersebut disampaikan Anggota Majelis Lingkungan Hidup Pimpinan Pusat Muhammadiyah Rijal Ramdani dalam khutbah Jumat di Masjid KH Ahmad Dahlan [&#8230;]</p>\n<p>The post <a href=\"https://",
-   "fetched_at": "2026-12-09T23:22:32+07:00",
-   "categories": [
-    "bencana",
-    "kebakaran"
-   ],
-   "content_status": "full",
-   "content_chars": 3849,
-   "content": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Perubahan iklim semakin nyata melalui kemarau berkepanjangan, kekeringan, kebakaran hutan, hingga banjir akibat tingginya intensitas hujan. Kondisi ini menjadi pengingat bahwa kerusakan lingkungan berkaitan erat dengan aktivitas manusia yang mengabaikan keseimbangan alam.\n\nPesan tersebut disampaikan Anggota Majelis Lingkungan Hidup Pimpinan Pusat Muhammadiyah Rijal Ramdani dalam khutbah Jumat di Masjid KH Ahmad Dahlan Universitas Muhammadiyah Yogyakarta (UMY), Jumat (04/12).\n\nRijal menggambarkan dampak perubahan iklim melalui fenomena El Niño yang menyebabkan musim kemarau berlangsung panjang. Di Yogyakarta, misalnya, masyarakat mengalami 161 hari tanpa hujan. Dampaknya meliputi kekeringan, gagal panen, dan kesulitan memperoleh air bersih.\n\nIa juga menyoroti kebakaran hutan dan lahan yang melanda sejumlah wilayah Indonesia. Mengutip data Sipongi Kementerian Kehutanan, Rijal menyebut luas kebakaran tercatat mencapai 202.000 hektare. Ia menilai angka tersebut perlu dibandingkan dengan sumber pemantauan lain yang menunjukkan luasan jauh lebih besar.\n\nDi sisi lain, musim hujan yang berlangsung singkat diperkirakan memiliki intensitas tinggi dan disertai angin kencang. Kondisi tersebut telah dirasakan di Yogyakarta melalui banjir di sejumlah lokasi, 75 pohon tumbang, dan meluapnya aliran sungai.\n\nMenurut Rijal, perubahan iklim berkaitan dengan peningkatan emisi karbon dari aktivitas manusia. Pembakaran bahan bakar fosil, penggunaan kendaraan bermotor, deforestasi, kebakaran hutan, ekspansi perkebunan ke lahan gambut, serta pengelolaan sampah yang buruk menjadi sejumlah faktor penyumbang emisi.\n\nIa mengingatkan pemikiran ilmuwan ekologi Garrett Hardin tentang the tragedy of the commons. Konsep tersebut menjelaskan bagaimana keserakahan manusia dalam mengejar keuntungan pribadi dapat berujung pada kehancuran sumber daya yang seharusnya menjadi kepentingan bersama.\n\nDalam perspektif Islam, Rijal mengutip Surah Ar-Rum ayat 41 yang menjelaskan bahwa kerusakan di darat dan laut terjadi akibat perbuatan manusia. Ia juga mengingatkan Surah Al-A’raf ayat 56 yang melarang manusia membuat kerusakan di bumi setelah Allah memperbaikinya.\n\n“Jangan engkau berbuat kerusakan di muka bumi karena sesungguhnya Allah tidak menyukai orang-orang yang berbuat kerusakan,” pesannya, merujuk pada kandungan ayat tersebut.\n\nRijal menjelaskan bahwa konsep fasad berkaitan dengan keluarnya sesuatu dari keseimbangan. Karena itu, menjaga lingkungan merupakan bagian dari tanggung jawab manusia untuk mempertahankan keseimbangan alam yang telah Allah ciptakan.\n\nIa kemudian menghubungkan kepedulian ekologis dengan cita-cita Muhammadiyah dalam mewujudkan masyarakat Islam yang sebenar-benarnya. Menurutnya, masyarakat Islam yang dicita-citakan harus memiliki lingkungan dengan udara bersih, pepohonan yang rindang, serta ketersediaan air yang layak dikonsumsi.\n\nGambaran tersebut, lanjutnya, dapat ditemukan dalam Surah Saba ayat 15 yang menceritakan negeri Saba dengan kebun-kebun subur di sebelah kanan dan kiri. Al-Qur’an juga menggambarkan keindahan surga melalui sungai-sungai yang mengalir di dalamnya.\n\nRijal mengajak jamaah memulai kepedulian lingkungan dari tindakan sederhana di sekitar tempat tinggal. Masyarakat yang memiliki halaman atau lahan kosong dapat memanfaatkannya untuk menanam pohon.\n\n“Pohon yang kita rawat hari ini dapat memberikan buah bagi keluarga, tetangga, bahkan orang-orang yang mungkin tidak pernah kita temui,” ujarnya dalam khutbah berbahasa Inggris.\n\nMenurutnya, merawat pohon merupakan bentuk syukur atas karunia Allah sekaligus ikhtiar menjaga kehidupan generasi mendatang. Kepedulian terhadap alam perlu diwujudkan melalui tindakan nyata, baik secara individu maupun melalui gerakan bersama. (ilham)\n\nPerubahan Iklim Makin Nyata, Muhammadiyah Ajak Umat Kembali Merawat Alam"
-  },
-  {
-   "source": "katadata",
-   "getter": "auto",
-   "title": "Daftar 70 Kabupaten/Kota Rawan Bencana saat Libur Nataru Menurut BNPB",
-   "link": "https://katadata.co.id/lifestyle/varia/6b19228426eb2/daftar-70-kabupatenkota-rawan-bencana-saat-libur-nataru-menurut-bnpb",
-   "pubDate": "Wed, 09 Dec 2026 19:35:00 +0700",
-   "description": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/12/09/Peta_Peringatan_Dini_Curah_Hujan_Bulanan_Desember_2026-2026_12_09-16_40_34_ab27c8065906a8cda451320d96196769_620x413_thumb.jpg\" alt=\"Peta Peringatan Dini Curah Hujan Bulanan Desember 2026\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>BNPB memetakan 70 kabupaten/kota berstatus Awas bencana pada Nataru 2026/2027, dengan status Awas BMKG berlaku untuk Desember 2026.</p>",
-   "fetched_at": "2026-12-09T23:22:22+07:00",
+   "title": "Angin Kencang Tumbangkan 3 Pohon, Gedung MI di Temanggung Rusak",
+   "link": "https://jateng.harianjogja.com/r-1282084/angin-kencang-tumbangkan-3-pohon-gedung-mi-di-temanggung-rusak",
+   "pubDate": "Thu, 10 Dec 2026 18:07:02 +0700",
+   "description": "Angin kencang tumbangkan tiga pohon dan merusak ruang kelas serta perpustakaan MI Ma’arif Unggulan Sumur Blandung di Temanggung.",
+   "fetched_at": "2026-12-10T11:31:45+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 448,
-   "content": "<img src=\"https://cdn1.katadata.co.id/media/images/thumb/2026/12/09/Peta_Peringatan_Dini_Curah_Hujan_Bulanan_Desember_2026-2026_12_09-16_40_34_ab27c8065906a8cda451320d96196769_620x413_thumb.jpg\" alt=\"Peta Peringatan Dini Curah Hujan Bulanan Desember 2026\" width=\"620\" height=\"413\" class=\"media-object\"/> <br/> <p>BNPB memetakan 70 kabupaten/kota berstatus Awas bencana pada Nataru 2026/2027, dengan status Awas BMKG berlaku untuk Desember 2026.</p>"
+   "content_chars": 128,
+   "content": "Angin kencang tumbangkan tiga pohon dan merusak ruang kelas serta perpustakaan MI Ma’arif Unggulan Sumur Blandung di Temanggung."
+  },
+  {
+   "source": "harianjogja",
+   "getter": "auto",
+   "title": "BPBD Kulon Progo Salurkan Bantuan untuk Korban Puting Beliung di Karangsewu",
+   "link": "https://jogjapolitan.harianjogja.com/r-1282062/bpbd-kulon-progo-salurkan-bantuan-untuk-korban-puting-beliung-di-karangsewu",
+   "pubDate": "Thu, 10 Dec 2026 17:07:02 +0700",
+   "description": "Angin puting beliung merusak 19 bangunan di Karangsewu, Galur, Kulon Progo. BPBD menyalurkan terpal dan bantuan logistik permakanan.",
+   "fetched_at": "2026-12-10T11:31:45+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 132,
+   "content": "Angin puting beliung merusak 19 bangunan di Karangsewu, Galur, Kulon Progo. BPBD menyalurkan terpal dan bantuan logistik permakanan."
   }
  ]
 }
