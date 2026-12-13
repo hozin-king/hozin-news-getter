@@ -1,22 +1,37 @@
 {
- "updated_at": "2026-12-13T10:47:18+07:00",
+ "updated_at": "2026-12-14T01:47:32+07:00",
  "category": "kebakaran",
- "count": 2,
+ "count": 3,
  "articles": [
   {
    "source": "pesisirselatankab",
    "getter": "auto",
-   "title": "Berpacu dengan Waktu saat Subuh, Damkar Tarusan Selamatkan Rumah Warga di Setara Nanggalo",
-   "link": "https://pesisirselatankab.go.id/berita/berpacu-dengan-waktu-saat-subuh-damkar-tarusan-selamatkan-rumah-warga-di-setara-nanggalo",
-   "pubDate": "Sat, 12 Dec 2026 20:43:08 +0700",
-   "description": "Musibah kebakaran tidak pernah memilih waktu, sering kali datang justru saat warga tengah terlelap menjelang subuh. Dalam situasi genting seperti ini, kecepatan respons petugas serta soliditas gotong royong di lapangan menjadi penentu antara menyelamatkan harta benda atau kehilangan segalanya…",
-   "fetched_at": "2026-12-13T03:15:17+07:00",
+   "title": "Lilit Anak Kambing, Piton Dievakuasi Damkar",
+   "link": "https://pesisirselatankab.go.id/berita/lilit-anak-kambing-piton-dievakuasi-damkar",
+   "pubDate": "Sun, 13 Dec 2026 17:48:41 +0700",
+   "description": "Ketenangan warga menjelang waktu subuh mendadak pecah saat seekor ular piton menyusup ke dalam kandang ternak di belakang rumah dan melilit anak kambing. Di tengah kepanikan pemilik rumah menghadapi ancaman satwa liar berbahaya di waktu dini hari, kesigapan personel penyelamat menjadi pelindung…",
+   "fetched_at": "2026-12-13T18:26:19+07:00",
    "categories": [
     "kebakaran"
    ],
    "content_status": "partial",
-   "content_chars": 294,
-   "content": "Musibah kebakaran tidak pernah memilih waktu, sering kali datang justru saat warga tengah terlelap menjelang subuh. Dalam situasi genting seperti ini, kecepatan respons petugas serta soliditas gotong royong di lapangan menjadi penentu antara menyelamatkan harta benda atau kehilangan segalanya…"
+   "content_chars": 296,
+   "content": "Ketenangan warga menjelang waktu subuh mendadak pecah saat seekor ular piton menyusup ke dalam kandang ternak di belakang rumah dan melilit anak kambing. Di tengah kepanikan pemilik rumah menghadapi ancaman satwa liar berbahaya di waktu dini hari, kesigapan personel penyelamat menjadi pelindung…"
+  },
+  {
+   "source": "vidio",
+   "getter": "auto",
+   "title": "Tiga Ambulans Keluar dari Lokasi Jatuhnya Helikopter TNI AD di Bandung",
+   "link": "https://www.vidio.com/watch/9801672-tiga-ambulans-keluar-dari-lokasi-jatuhnya-helikopter-tni-ad-di-bandung",
+   "pubDate": "Mon, 14 Dec 2026 00:54:50 +0700",
+   "description": "BANDUNG  Proses evakuasi kecelakaan helikopter milik TNI Angkatan Darat (TNI AD) di wilayah Rancabali, Kabupaten Bandung, Jawa Barat, masih berlangsung, Minggu (13/12/2026).\n\nSejumlah petugas gabungan terlihat berada di sekitar lokasi kejadian, di antaranya personel Brimob, aparat TNI, Perhutani Bandung, petugas pemadam kebakaran, dan Palang Merah Indonesia (PMI).\n\nJurnalis Kompas TV Naufal Rabani yang melaporkan langsung dari lokasi mengatakan, saat tiba di kawasan tersebut, ia melihat sekitar ",
+   "fetched_at": "2026-12-13T18:26:08+07:00",
+   "categories": [
+    "kebakaran"
+   ],
+   "content_status": "partial",
+   "content_chars": 499,
+   "content": "BANDUNG  Proses evakuasi kecelakaan helikopter milik TNI Angkatan Darat (TNI AD) di wilayah Rancabali, Kabupaten Bandung, Jawa Barat, masih berlangsung, Minggu (13/12/2026).\n\nSejumlah petugas gabungan terlihat berada di sekitar lokasi kejadian, di antaranya personel Brimob, aparat TNI, Perhutani Bandung, petugas pemadam kebakaran, dan Palang Merah Indonesia (PMI).\n\nJurnalis Kompas TV Naufal Rabani yang melaporkan langsung dari lokasi mengatakan, saat tiba di kawasan tersebut, ia melihat sekitar"
   },
   {
    "source": "forestinsights",
@@ -25,7 +40,7 @@
    "link": "https://forestinsights.id/18-unit-aav-m-35-diserahkan-korps-marinir-tni-al-makin-perkasa/?utm_source=rss&utm_medium=rss&utm_campaign=18-unit-aav-m-35-diserahkan-korps-marinir-tni-al-makin-perkasa",
    "pubDate": "Sun, 13 Dec 2026 00:42:04 +0000",
    "description": "<p>Jacksonville, Florida, 10 Desember 2026 – Pemerintah Amerika Serikat menyerahkan tahap kedua, 18 tank amfibi Amphibious Assault Vehicle (AAV) M-35, kepada Pemerintah Indonesia. Upacara berlangsung di Blount Island Command, US Marine Corps, Jacksonville, Florida. Tank tank ampfibi tadi segera diberangkatkan ke Indonesia untuk memperkuat Korps Marinir TNI AL. Acara pemberangkatan tank-tank AAV M-35 ini dihadiri [&#8230;]</p>\n<p>The post <a href=\"https://forestinsights.id/18-unit-aav-m-35-disera",
-   "fetched_at": "2026-12-13T03:14:46+07:00",
+   "fetched_at": "2026-12-13T18:25:51+07:00",
    "categories": [
     "kebakaran",
     "pemerintahan"
