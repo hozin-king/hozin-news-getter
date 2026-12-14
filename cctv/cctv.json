@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T03:58:04+07:00",
+ "updated_at": "2026-12-14T16:24:43+07:00",
  "sumber_gagal": [
   "Lewatmana: kamera offline (endpoint /camvidurl kosong)",
   "Travoy: tidak terjangkau; kamera Jasa Marga tercover via BPJT",
@@ -3150,13 +3150,6 @@
      "lon": null
     },
     {
-     "nama": "ATP GT KOJA BARAT",
-     "lokasi": "Akses Tanjung Priok",
-     "stream": "https://extstream.hk-opt2.com/LiveApp/streams/800925316301503102079844.m3u8",
-     "lat": null,
-     "lon": null
-    },
-    {
      "nama": "GT BSD Barat 1",
      "lokasi": "Serpong - Balaraja Seksi 1",
      "stream": "https://info.serbaraja-tollroad.co.id:20443/LiveApp/streams/10027.m3u8",
@@ -3183,34 +3176,6 @@
      "stream": "https://info.serbaraja-tollroad.co.id:20443/LiveApp/streams/10021.m3u8",
      "lat": null,
      "lon": null
-    }
-   ]
-  },
-  {
-   "nama": "Tol Cawang-Tj Priok-Ancol Timur-Jembatan Tiga/Pluit",
-   "sumber": "BPJT",
-   "logo": "https://raw.githubusercontent.com/hozin-king/hozin-news-getter/main/cctv/logos/bpjt.png",
-   "kamera": [
-    {
-     "nama": "Interchange Cawang KM 00+400",
-     "lokasi": "Interchange Cawang KM 00+400",
-     "stream": "https://cctv.citramarga.com/hls/cam1-interchange-cawang/stream.m3u8",
-     "lat": -6.242413,
-     "lon": 106.87725
-    },
-    {
-     "nama": "Interchange Pluit KM 24+800",
-     "lokasi": "Interchange Pluit KM 24+800",
-     "stream": "https://cctv.citramarga.com/hls/cam3-interchange-pluit/stream.m3u8",
-     "lat": -6.191793,
-     "lon": 106.786906
-    },
-    {
-     "nama": "Interchange Priok KM 13+200",
-     "lokasi": "Interchange Priok KM 13+200",
-     "stream": "https://cctv.citramarga.com/hls/cam2-interchange-priok/stream.m3u8",
-     "lat": -6.131478,
-     "lon": 106.89169
     }
    ]
   },
