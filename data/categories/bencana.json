@@ -1,67 +1,101 @@
 {
- "updated_at": "2026-12-16T20:55:32+07:00",
+ "updated_at": "2026-12-17T05:05:21+07:00",
  "category": "bencana",
- "count": 14,
+ "count": 9,
  "articles": [
   {
-   "source": "tribunnews",
+   "source": "kemenkopmk",
    "getter": "auto",
-   "title": "BMKG Prediksi Puncak Musim Hujan Jawa Januari 2027, Ini Lima Langkah Antisipasi Banjir",
-   "link": "https://www.tribunnews.com/nasional/7925891/bmkg-prediksi-puncak-musim-hujan-jawa-januari-2027-ini-lima-langkah-antisipasi-banjir",
-   "pubDate": "Wed, 16 Dec 2026 18:18:40 +0700",
-   "description": "<img src=\"https://asset.tribunnews.com/kd3-NRURhlMTvjR4e8ecayMU8jI=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/puncak-musim-hujan_20240127_181300.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/>Memasuki musim hujan, masyarakat perlu mulai memperhatikan kondisi lingkungan tempat tinggal untuk mengantisipasi potensi banjir.",
-   "fetched_at": "2026-12-16T11:54:44+07:00",
+   "title": "Kemenko PMK Perkuat Koordinasi Nasional Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Gempa Flores",
+   "link": "https://kemenkopmk.go.id/kemenko-pmk-perkuat-koordinasi-nasional-percepatan-rehabilitasi-dan-rekonstruksi-pascabencana-gempa",
+   "pubDate": "Tue, 15 Dec 2026 07:38:37 +0000",
+   "description": "<span property=\"schema:name\">Kemenko PMK Perkuat Koordinasi Nasional Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Gempa Flores</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-15T07:38:37+00:00\">Tue, 12/15/2026 - 14:38</span>",
+   "fetched_at": "2026-12-16T20:28:33+07:00",
+   "categories": [
+    "bencana",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 2479,
+   "content": "Kemenko PMK Perkuat Koordinasi Nasional Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Gempa Flores\n\nKEMENKO PMK -- Deputi Bidang Koordinasi Penanggulangan Bencana dan Konflik Sosial Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Kemenko PMK) Lilik Kurniawan, mendorong penguatan koordinasi lintas kementerian/lembaga untuk mempercepat rehabilitasi dan rekonstruksi pascabencana gempa bumi di wilayah Flores, Nusa Tenggara Timur (NTT).\n\nDalam arahannya, Deputi Lilik menegaskan bahwa dokumen Rencana Rehabilitasi dan Rekonstruksi Pascabencana (R3P) harus menjadi acuan utama pelaksanaan pemulihan sekaligus dasar pengusulan pendanaan melalui mekanisme Hibah Rehabilitasi dan Rekonstruksi (Hibah RR).\n\n\"Pelaksanaan rehabilitasi dan rekonstruksi dilakukan oleh pemerintah daerah dengan pendampingan kementerian/lembaga, baik dari aspek administrasi maupun teknis,\" ujar Lilik dalam Rapat Pembahasan Tim Koordinasi Nasional Rehabilitasi dan Rekonstruksi Pascabencana di Kantor Kemenko PMK, Selasa (8/12/2026).\n\nRapat tersebut juga dihadiri Plt. Deputi Bidang Rehabilitasi dan Rekonstruksi BNPB, Afrial Rosya, serta perwakilan Kementerian Keuangan, Kementerian Pekerjaan Umum, Kementerian Perumahan dan Kawasan Permukiman, Kementerian Pendidikan Dasar dan Menengah, dan Badan Pengawasan Keuangan dan Pembangunan (BPKP).\n\nPlt. Deputi Bidang Rehabilitasi dan Rekonstruksi BNPB Afrial Rosya menekankan pentingnya kejelasan pembagian peran dan sumber pendanaan antara kementerian/lembaga dan mitra pembangunan lainnya dalam penanganan rumah rusak, termasuk mekanisme bantuan serta verifikasi dan validasi data penerima. Pemulihan infrastruktur strategis dan layanan dasar juga perlu ditetapkan sebagai prioritas dengan tahapan jangka pendek, menengah, dan panjang.\n\nSebagai langkah konkret, seluruh kementerian/lembaga dalam Tim Koordinasi Nasional perlu melengkapi perkembangan pelaksanaan program dan realisasi anggaran dalam kartu kendali di tujuh kabupaten/kota terdampak. Instrumen tersebut diharapkan menjadi sarana pemantauan bersama untuk memperkuat koordinasi, sinkronisasi, dan pengendalian pelaksanaan program pemulihan di tingkat pusat dan daerah.\n\nMelalui penguatan koordinasi dan mekanisme pemantauan tersebut, Kemenko PMK mendorong percepatan rehabilitasi dan rekonstruksi pascabencana di NTT agar dilaksanakan secara terarah, terpadu, dan akuntabel, dengan dukungan komitmen bersama pemerintah pusat, pemerintah daerah, serta mitra pembangunan."
+  },
+  {
+   "source": "kemenkopmk",
+   "getter": "auto",
+   "title": "Pastikan Ibadah Khidmat dan Kelancaran Nataru 2026/2027, Menko PMK Beri Atensi Khusus Pemulihan dan Perdamaian Papua",
+   "link": "https://kemenkopmk.go.id/pastikan-ibadah-khidmat-dan-kelancaran-nataru-20262027-menko-pmk-beri-atensi-khusus-pemulihan-dan",
+   "pubDate": "Mon, 14 Dec 2026 23:31:25 +0000",
+   "description": "<span property=\"schema:name\">Pastikan Ibadah Khidmat dan Kelancaran Nataru 2026/2027, Menko PMK Beri Atensi Khusus Pemulihan dan Perdamaian Papua</span>\n<span rel=\"schema:author\"><a title=\"View user profile.\" href=\"https://kemenkopmk.go.id/user/42\" lang=\"\" about=\"https://kemenkopmk.go.id/user/42\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" class=\"username\" xml:lang=\"\">humas</a></span>\n<span property=\"schema:dateCreated\" content=\"2026-12-14T23:31:25+00:00\">Tue, 12/15/2026 - 06:31</s",
+   "fetched_at": "2026-12-16T20:28:33+07:00",
+   "categories": [
+    "bencana",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 4147,
+   "content": "Pastikan Ibadah Khidmat dan Kelancaran Nataru 2026/2027, Menko PMK Beri Atensi Khusus Pemulihan dan Perdamaian Papua\n\nKEMENKO PMK – Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK) Sugiono memastikan kesiapan pemerintah dalam menjamin kekhidmatan ibadah, kelancaran perjalanan masyarakat, serta pemulihan dan kedamaian di Papua selama periode libur Natal 2026 dan Tahun Baru 2027 (Nataru).\n\nHal tersebut disampaikan dalam Rapat Koordinasi Lintas Sektor Persiapan Pelayanan Perayaan Natal 2026 dan Tahun Baru 2027 di Auditorium Mutiara STIK Lemdiknas Polri, Jakarta Selatan, pada Senin (14/12/2026).\n\nMenghadapi libur akhir tahun yang diperkirakan memicu pergerakan sekitar 127,78 juta warga, pemerintah menyesuaikan pola pelayanan publik dengan dinamika kondisi lapangan saat ini, termasuk potensi curah hujan tinggi serta pemulihan wilayah terdampak bencana. Standar pelayanan yang terbukti berjalan baik selama dua tahun terakhir terus diperkuat agar masyarakat dapat menjalani ibadah dan perjalanan dengan aman serta nyaman.\n\n“Praktik baik yang sudah kita laksanakan selama dua tahun terakhir dalam rangka libur Nataru harus dipertahankan dan ditingkatkan dengan penyesuaian terhadap beberapa tantangan,” ujar Menko PMK Sugiono.\n\nDalam penyelenggaraan Nataru tahun ini, jaminan rasa aman bagi umat Kristiani dalam menjalankan ibadah Natal menjadi prioritas utama di seluruh wilayah, termasuk di daerah yang tengah menghadapi bencana. Menko PMK juga mendorong optimalisasi deteksi dini untuk mencegah aksi intoleransi, provokasi, maupun gangguan keamanan baik di lapangan maupun di ruang digital.\n\nPerhatian khusus juga diberikan bagi masyarakat di Tanah Papua agar perayaan Natal berlangsung damai dan membawa semangat pemulihan. Selain memastikan layanan dasar bagi warga terdampak tetap berjalan normal, Menko PMK mendorong upaya untuk merangkul tokoh gereja, tokoh adat, dan pemuda setempat sebagai perekat sosial untuk menjaga kerukunan serta menangkal hoaks.\n\n“Khusus Papua, Natal tahun ini harus menjadi momentum pemulihan dan perdamaian, layanan dasar bagi masyarakat terdampak harus terus tetap ada dan berjalan,” tegas Sugiono.\n\nBagi masyarakat yang hendak bepergian maupun berwisata, Menko PMK mendorong pengelolaan arus mobilitas berbasis data melalui sosialisasi jadwal libur dan penerapan sistem kerja fleksibel agar kepadatan lalu lintas tidak menumpuk di satu waktu (bottleneck). Kesiapan simpul transportasi juga dipastikan berjalan optimal, dibarengi langkah mitigasi banjir dan genangan di lapangan yang mengacu langsung pada peringatan dini BMKG.\n\nDi sisi lain, kebutuhan pokok masyarakat selama masa libur dijaga tetap aman melalui pengawasan stabilitas harga dan kelancaran distribusi pangan, disertai pembatasan operasional kendaraan angkutan barang sumbu tiga. Masyarakat juga dapat mengakses layanan kesehatan yang disiagakan di berbagai titik, destinasi wisata yang aman, layanan pelindungan perempuan dan anak, serta posko pelayanan terpadu di sepanjang jalur perjalanan.\n\nAgar masyarakat dapat merencanakan aktivitas akhir tahun dengan tenang, pemerintah memastikan seluruh informasi terkait rekayasa lalu lintas, cuaca, dan layanan publik disampaikan secara terbuka dan masif, sembari mengajak warga untuk saling menjaga ketertiban bersama.\n\n“Keberhasilan dari penyelenggaraan Nataru ini tidak mungkin dicapai tanpa komunikasi dan koordinasi yang baik, baik antar kementerian dan lembaga pemerintah, maupun pemerintah dengan masyarakat,” pungkasnya.\n\nMelalui kesiapan terpadu lintas sektor ini, Kemenko PMK memastikan seluruh layanan publik di pusat maupun daerah berjalan optimal sehingga masyarakat dapat merayakan Natal 2026 dan menyambut Tahun Baru 2027 dengan aman, lancar, dan penuh kedamaian.\n\nTurut hadir dalam pertemuan tersebut, Menteri Koordinator Bidang Politik dan Keamanan Dudung Abdurachman, Menteri Agama Nasaruddin Umar, Menteri Perhubungan Dudy Purwagandhi, Menteri Pariwisata Widiyanti Putri Wardhana, Kepala Polisi Republik Indonesia Suyudi Ario Seto, Kepala BMKG Teuku Faisal Fathani, Kepala BNPB Kristomei Sianturi, serta perwakilan kementerian/lembaga terkait lainnya."
+  },
+  {
+   "source": "darilaut",
+   "getter": "auto",
+   "title": "El Niño Terus Menguat Sepanjang Bulan November, Gelombang Panas Laut Lebih Intens",
+   "link": "https://darilaut.id/berita/el-nino-terus-menguat-sepanjang-bulan-november-gelombang-panas-laut-lebih-intens",
+   "pubDate": "Wed, 16 Dec 2026 19:35:54 +0000",
+   "description": "<p>Darilaut &#8211; November 2026 tercatat sebagai bulan November terhangat untuk lautan global (60°LS–60°LU). Suhu permukaan laut rata-rata sebesar 20,96°C, melampaui rekor tahun 2023 sebesar 20,77°C. Cekungan Atlantik Utara juga mencatatkan rekor untuk bulan November sebesar 23,38°C, sementara Laut Mediterania menempati peringkat ke-9 terhangat dengan suhu 21,03°C. Dalam Buletin Temperatur (Suhu) Laut November 2026, yang diterbitkan [&#8230;]</p>\n<p>The post <a href=\"https://darilaut.id/berita",
+   "fetched_at": "2026-12-16T20:28:19+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "full",
-   "content_chars": 3325,
-   "content": "Sejumlah kendaraan menerobos hujan di kawasan Cempaka Putih, Jakarta Pusat, Sabtu (27/1/2024). Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memperkirakan awal tahun 2024 diprediksi akan menjadi puncak musim hujan di Indonesia, sebagian besar wilayah akan mengalami puncak musim hujan pada bulan Januari dan Februari 2024, yaitu sebanyak 385 Zona Musim (ZOM) atau sekitar 55 persen wilayah, jika dibandingkan terhadap normal puncak musim hujan, puncak musim hujan di sebagian besar daerah diprakirakan sama dengan normalnya yaitu sebanyak 351 ZOM. Warta Kota/Yulianto\n\nTRIBUNNEWS.COM - Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memproyeksikan pola hujan Indonesia pada 2027 secara umum berada pada kategori normal hingga di atas normal, dengan puncak musim hujan di Pulau Jawa diperkirakan berlangsung sekitar Januari 2027.\n\nMemasuki musim hujan, masyarakat perlu mulai memperhatikan kondisi lingkungan tempat tinggal untuk mengantisipasi potensi banjir. Kondisi ini membuat masyarakat perlu memahami informasi cuaca dan menyiapkan langkah antisipasi sejak dini.\n\nDeputi Bidang Meteorologi Dr. Andri Ramdhani menjelaskan, musim hujan yang lebih pendek tidak otomatis membuat risiko banjir berkurang.\n\nHal ini karena curah hujan dalam satu musim tetap berpotensi tinggi.\n\n\"Jadi walaupun musimnya pendek, tetapi di dalam satu musim hujan tersebut curah hujannya tetap banyak, sehingga kita tetap perlu waspada akan dampak potensi banjirnya,\" jelasnya dalam konferensi pers Climate Outlook 2027 secara virtual, Rabu (16/12/2026).\n\nBMKG juga memperkirakan puncak musim hujan di Pulau Jawa secara umum terjadi sekitar Januari 2027. Karena itu, masyarakat perlu memperhatikan beberapa langkah berikut:\n\nMasyarakat sebaiknya tidak hanya mengandalkan perkiraan cuaca dari informasi yang beredar di media sosial. BMKG menyediakan informasi cuaca dalam berbagai rentang waktu, mulai dari nowcasting, prakiraan harian, mingguan, dasarian, hingga bulanan.\n\nInformasi tersebut dapat membantu masyarakat mengetahui potensi hujan di wilayah tempat tinggal. BMKG menjelaskan, informasi cuaca yang disediakan dapat menjangkau tingkat kecamatan.\n\nMasyarakat perlu mengetahui apakah lingkungan rumah berada di kawasan yang memiliki riwayat banjir. Informasi ini penting agar warga dapat lebih awal mengantisipasi kemungkinan genangan atau luapan air ketika hujan turun dengan intensitas tinggi.\n\nSaluran air dan drainase di sekitar rumah perlu diperhatikan agar tidak tersumbat sampah atau material lain. Masyarakat juga dapat memastikan jalur aliran air tidak terhalang.\n\nDokumen penting, obat-obatan pribadi, serta perlengkapan darurat sebaiknya disimpan di tempat yang mudah dijangkau dan tidak mudah terkena air. Langkah ini membantu masyarakat jika sewaktu-waktu harus berpindah ke tempat yang lebih aman.\n\nBMKG mengingatkan masyarakat untuk tidak panik, tetapi tetap waspada terhadap potensi cuaca ekstrem. Informasi iklim yang dikeluarkan merupakan hasil pemodelan dinamika atmosfer dan laut.\n\nMasyarakat diimbau merujuk pada kanal resmi BMKG agar memperoleh informasi yang dapat dipertanggungjawabkan\n\nBMKG Prediksi Puncak Musim Hujan Jawa Januari 2027, Ini Lima Langkah Antisipasi Banjir Memasuki musim hujan, masyarakat perlu mulai memperhatikan kondisi lingkungan tempat tinggal untuk mengantisipasi potensi banjir."
+   "content_chars": 1618,
+   "content": "El Niño Terus Menguat Sepanjang Bulan November, Gelombang Panas Laut Lebih Intens\n\nDarilaut – November 2026 tercatat sebagai bulan November terhangat untuk lautan global (60°LS–60°LU). Suhu permukaan laut rata-rata sebesar 20,96°C, melampaui rekor tahun 2023 sebesar 20,77°C.\n\nCekungan Atlantik Utara juga mencatatkan rekor untuk bulan November sebesar 23,38°C, sementara Laut Mediterania menempati peringkat ke-9 terhangat dengan suhu 21,03°C.\n\nDalam Buletin Temperatur (Suhu) Laut November 2026, yang diterbitkan Mercator Ocean International, di wilayah Pasifik Ekuatorial (30°LS–30°LU), fenomena El Niño terus menguat sepanjang bulan November. Suhu permukaan laut mencapai hingga 6°C di atas rata-rata di sepanjang garis khatulistiwa dan pesisir Peru.\n\nGelombang panas laut (marine heatwaves) yang kuat atau lebih intens terus terjadi sepanjang bulan November di 23% wilayah Pasifik Ekuatorial. Angka ini jauh melampaui rekor November sebelumnya sebesar 4% pada tahun 1997.\n\nSecara global, menurut Mercator Ocean International, gelombang panas laut mencakup 41% dari lautan dunia pada tanggal 30 November.\n\nSetelah mengalami peningkatan stabil selama 11 bulan sebelumnya, bulan November tampaknya menandai awal dari stabilisasi atau bahkan penurunan dalam cakupan fenomena tersebut.\n\nGelombang panas laut yang intens melanda 34% dari lautan global setidaknya selama satu hari, jauh di atas rekor November sebelumnya sebesar 26% pada tahun 2023. Di 11% wilayah lautan, kondisi ini berlangsung sepanjang bulan.\n\nMenginformasikan berbagai perihal tentang laut, pesisir, ikan, kapal, berita terkini dan lain sebagainya."
   },
   {
-   "source": "vidio",
+   "source": "darilaut",
    "getter": "auto",
-   "title": "Hujan Deras Picu Longsor, Perjalanan KA Pangrango BogorSukabumi Terhenti | KOMPAS PETANG",
-   "link": "https://www.vidio.com/watch/9805878-hujan-deras-picu-longsor-perjalanan-ka-pangrango-bogorsukabumi-terhenti-kompas-petang",
-   "pubDate": "Wed, 16 Dec 2026 18:14:32 +0700",
-   "description": "SUKABUMI, KOMPAS.TV - Perjalanan Kereta Api Pangrango relasi BogorSukabumi terganggu setelah material longsor dan sebuah tiang listrik milik PLN roboh hingga menghalangi jalur kereta di Kabupaten Sukabumi, Jawa Barat.\n\nLongsor terjadi sekitar pukul 13.50 WIB saat hujan deras. Akibatnya, KA Pangrango terpaksa melakukan Berhenti Luar Biasa (BLB) di KM 33 700.\n\nKAI memastikan seluruh penumpang dan petugas dalam kondisi selamat. Sementara itu, KAI Daop 1 Jakarta menutup sementara penjualan tiket KA ",
-   "fetched_at": "2026-12-16T11:54:00+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 499,
-   "content": "SUKABUMI, KOMPAS.TV - Perjalanan Kereta Api Pangrango relasi BogorSukabumi terganggu setelah material longsor dan sebuah tiang listrik milik PLN roboh hingga menghalangi jalur kereta di Kabupaten Sukabumi, Jawa Barat.\n\nLongsor terjadi sekitar pukul 13.50 WIB saat hujan deras. Akibatnya, KA Pangrango terpaksa melakukan Berhenti Luar Biasa (BLB) di KM 33 700.\n\nKAI memastikan seluruh penumpang dan petugas dalam kondisi selamat. Sementara itu, KAI Daop 1 Jakarta menutup sementara penjualan tiket KA"
-  },
-  {
-   "source": "timesindonesia",
-   "getter": "auto",
-   "title": "Sempat Tertutup Longsor, Akses Jalan Provinsi di Nawangan Pacitan Kembali Lancar",
-   "link": "https://timesindonesia.co.id/peristiwa-daerah/622779/sempat-tertutup-longsor-akses-jalan-provinsi-di-nawangan-pacitan-kembali-lancar",
-   "pubDate": "Wed, 16 Dec 2026 17:32:00 +0000",
-   "description": "Meski sempat melumpuhkan arus lalu lintas di jalur penghubung tersebut, BPBD memastikan tidak ada korban jiwa maupun luka dalam kejadian ini.",
-   "fetched_at": "2026-12-16T11:52:48+07:00",
+   "title": "El Niño Mengancam Lebih Dari 2 Juta Anak di Burundi",
+   "link": "https://darilaut.id/berita/el-nino-mengancam-lebih-dari-2-juta-anak-di-burundi",
+   "pubDate": "Tue, 15 Dec 2026 17:13:30 +0000",
+   "description": "<p>Darilaut &#8211; Fenomena El Niño mengancam lebih dari dua juta anak di Burundi. Ancaman kian meningkat akibat banjir, pengungsian, dan penyakit yang dipicu oleh El Niño. “Kami telah melihat dampak menghancurkan dari hujan deras dan angin kencang terhadap masyarakat di wilayah utara Burundi,” ujar Christine Jaulmes, perwakilan sementara UNICEF di Burundi, seperti dikutip dari UN [&#8230;]</p>\n<p>The post <a href=\"https://darilaut.id/berita/el-nino-mengancam-lebih-dari-2-juta-anak-di-burundi\">",
+   "fetched_at": "2026-12-16T20:28:19+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "full",
-   "content_chars": 1591,
-   "content": "Tanah longsor menerjang ruas jalan provinsi di RT 05 RW 01, Dusun Krajan, Desa Mujing, Kecamatan Nawangan, Kabupaten Pacitan , Rabu (16/12/2026) sekira pukul 12.15 WIB.\n\nMaterial longsoran di titik bawah SDN Mujing 3 tersebut sempat menutup badan jalan dan memutus akses kendaraan roda dua maupun roda empat.\n\nKepala Pelaksana Badan Penanggulangan Bencana Daerah (BPBD) Pacitan, Erwin Andriatmoko menyampaikan peristiwa itu dipicu guyuran hujan berintensitas sedang hingga lebat di wilayah Kecamatan Nawangan sesuai data peringatan dini BMKG.\n\n\"Hujan yang mengguyur wilayah Kecamatan Nawangan mengakibatkan ruas jalan provinsi di RT 05 RW 01 Dusun Krajan, Desa Mujing, mengalami longsor hingga badan jalan tertutup material,\" kata Erwin melalui Pusat Pengendalian Operasi Penanggulangan Bencana (Pusdalops PB).\n\nMeski sempat melumpuhkan arus lalu lintas di jalur penghubung tersebut, BPBD memastikan tidak ada korban jiwa maupun luka dalam kejadian ini.\n\nMerespons laporan dari Pemerintah Kecamatan Nawangan, BPBD Pacitan langsung berkoordinasi dengan pihak kecamatan, pemerintah desa setempat, serta UPT PJJ Pacitan untuk penanganan lanjutan pada infrastruktur jalan provinsi.\n\nDi lokasi kejadian, Camat Nawangan bersama unsur Forum Koordinasi Pimpinan Kecamatan (Forkopimca) dan staf kecamatan bergerak cepat melakukan evakuasi sementara material tanah yang menghalangi badan jalan di bawah SDN Mujing 3.\n\nUpaya pembersihan darurat tersebut membuahkan hasil. Jalur provinsi di Desa Mujing kini kembali terbuka dan sudah dapat dilalui kendaraan roda dua maupun roda empat dengan lancar. (*)"
+   "content_chars": 1375,
+   "content": "Darilaut – Fenomena El Niño mengancam lebih dari dua juta anak di Burundi. Ancaman kian meningkat akibat banjir, pengungsian, dan penyakit yang dipicu oleh El Niño.\n\n“Kami telah melihat dampak menghancurkan dari hujan deras dan angin kencang terhadap masyarakat di wilayah utara Burundi,” ujar Christine Jaulmes, perwakilan sementara UNICEF di Burundi, seperti dikutip dari UN News.\n\n“Kita tidak bisa menunggu sampai lebih banyak anak terdampak. Berinvestasi dalam tindakan kesiapsiagaan, sembari merespons kebutuhan yang muncul, dapat menyelamatkan nyawa dan mencegah penderitaan lebih lanjut.”\n\nBadan tersebut menyatakan bahwa risiko terhadap kelompok masyarakat rentan semakin diperparah oleh masuknya pengungsi dari wilayah timur Republik Demokratik Kongo, yang dipicu oleh wabah kolera serta ancaman berkelanjutan dari penyakit Ebola yang mematikan.\n\nDiperkirakan hampir 4,8 juta orang dapat terdampak oleh banjir dan guncangan terkait lainnya yang dipicu oleh fenomena El Niño tahun ini, yang akan terus berlangsung hingga tahun 2027.\n\nMenurut badan migrasi PBB (IOM), badai dan hujan deras telah berdampak pada lebih dari 61.000 orang hingga akhir November, dengan lebih dari 3.700 rumah mengalami kerusakan atau kehancuran di 33 wilayah administratif (komune).\n\nMenginformasikan berbagai perihal tentang laut, pesisir, ikan, kapal, berita terkini dan lain sebagainya."
   },
   {
    "source": "cnbcindonesia2",
    "getter": "auto",
-   "title": "Jalur KA Bogor-Sukabumi Lumpuh Diterjang Longsor, Penumpang Terdampak",
-   "link": "https://www.cnbcindonesia.com/news/20261216172311-4-794866/jalur-ka-bogor-sukabumi-lumpuh-diterjang-longsor-penumpang-terdampak",
-   "pubDate": "Wed, 16 Dec 2026 17:31:36 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/16/ka-pangrango-bogor-sukabumi-tertahan-akibat-longsor-dok-istimewa-1797414725152_169.jpeg?w=1200&amp;q=90\"/> PT KAI Daop 1 Jakarta memberikan pengumuman kepada penumpang Kereta Api efek jalur Bogor-Sukabumi lumpuh.",
-   "fetched_at": "2026-12-16T11:52:47+07:00",
+   "title": "Menteri PU Siagakan 2.639 Alat Darurat Antisipasi Bencana saat Nataru",
+   "link": "https://www.cnbcindonesia.com/news/20261216192828-4-794908/menteri-pu-siagakan-2639-alat-darurat-antisipasi-bencana-saat-nataru",
+   "pubDate": "Wed, 16 Dec 2026 19:36:44 +0700",
+   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/11/25/menteri-pekerjaan-umum-pu-dody-hanggodo-usai-melakukan-pertemuan-dengan-menteri-pertahanan-menhan-sjafrie-sjamsoeddin-di-jakar-1795582269195_169.jpeg?w=1200&amp;q=90\"/> Menteri PU Dody Hanggodo siapkan 2.639 unit peralatan darurat untuk antisipasi bencana saat Nataru. Ini rinciannya.",
+   "fetched_at": "2026-12-16T20:28:19+07:00",
    "categories": [
-    "bencana"
+    "bencana",
+    "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 1877,
-   "content": "Jalur KA Bogor-Sukabumi Lumpuh Diterjang Longsor, Penumpang Terdampak\n\nJakarta, CNBC Indonesia - PT Kereta Api Indonesia (Persero) atau KAI Daerah Operasional (Daop) 1 Jakarta menghentikan sementara penjualan tiket dan membatalkan perjalanan kereta api (KA) Pangrango relasi Bogor Paledang-Sukabumi pada Rabu (16/12/2026) efek dari adanya kejadian longsor di jalur antara Stasiun Cicurug hingga Stasiun Parungkuda.\n\nManager Humas KAI Daop 1 Jakarta Franoto Wibowo menjelaskan keputusan tersebut diambil sebagai antisipasi dampak dari penanganan longsoran jalur kereta api Cicurug-Parungkuda.\n\n\"Sebagai langkah antisipasi dampak gangguan operasional, KAI Daop 1 Jakarta untuk sementara menutup penjualan tiket KA Pangrango dengan nomor KA 268, 269, 270, 271, dan 272 untuk keberangkatan hari ini, hingga adanya informasi lebih lanjut,\" kata Franoto dalam siaran resminya, dikutip Rabu (16/12/2026).\n\nSelain itu, dua perjalanan KA Pangrango yakni KA 269 relasi Sukabumi-Bogor dan KA 270 relasi Bogor-Sukabumi dibatalkan perjalanannya demi mengutamakan keselamatan perjalanan.\n\n\"Kami memahami gangguan perjalanan ini berdampak terhadap agenda dan kenyamanan pelanggan. KAI bergerak cepat menyiapkan transportasi alternatif serta memberikan service recovery sesuai ketentuan yang berlaku,\" terang Franoto.\n\nKhusus bagi pelanggan yang perjalanannya dibatalkan, pengembalian bea tiket diberikan sebesar 100% dan dapat dilakukan hingga H+7 dari tanggal keberangkatan kereta api.\n\nSecara keseluruhan, sebanyak 1.161 pelanggan terdampak gangguan perjalanan tersebut, dengan 435 pelanggan disiapkan transportasi alternatif dan 726 pelanggan terdampak pembatalan perjalanan.\n\n\"Kami menyampaikan permohonan maaf atas ketidaknyamanan yang dialami pelanggan. KAI terus mengoptimalkan seluruh sumber daya untuk mempercepat penanganan, tanpa mengesampingkan aspek keselamatan,\" tambah Franoto."
+   "content_chars": 1768,
+   "content": "Menteri PU Siagakan 2.639 Alat Darurat Antisipasi Bencana saat Nataru\n\nJakarta, CNBC Indonesia - Menteri Pekerjaan Umum (PU) Dody Hanggodo menyiapkan ribuan unit peralatan darurat, termasuk alat berat guna mempersiapkan potenso dampak bencana pada masa Natal dan Tahun Baru (Nataru) 2026/2027.\n\nDalam paparan pada rapat kerja (raker) bersama Komisi V DPR terkait persiapan Nataru 2026/2027, Dody menyiapkan 2.639 unit peralatan darurat.\n\n\"Kami juga telah menyiagakan kurang lebih 2.639 unit peralatan darurat beserta material penanganan daruratnya dan juga tim pendukungnya untuk mobilitas cepat dalam penanganan kerusakan jalan, kemacetan, kecelakaan, maupun kebencanaan,\" kata Dody dalam raker bersama Komisi V DPR, Rabu (16/12/2026).\n\nDari paparan tersebut, dirincikan sebanyak 739 unit di Sumatra, 917 unit di Jawa dan Bali, 500 unit di Kalimantan, 114 di Nusa Tenggara, 165 unit di Sulawesi, 66 unit di Maluku, dan 138 unit di Papua.\n\nLebih rinci, dari 2.639 unit peralatan darurat yang disiapkan, terdiri atas 53 unit excavator mini, 227 excavator standar, 405 dump truck, 19 truk pembersih aspal, 12 bulldozer, 122 wheel loader, dan lain-lainnya.\n\nDody juga telah memetakan sejumlah titik rawan kemacetan, kecelakaan, dan bencana sebagai bagian dari persiapan infrastruktur jalan nasional.\n\n\"Kami telah memetakan sebanyak 603 titik rawan macet, 381 rawan kecelakaan, 634 titik rawan banjir, 905 titik rawan longsor, dan 8 titik rawan banjir rob. Peta ini menjadi acuan kami dalam menetapkan posko siaga dan peralatan darurat atau disaster relief unit (DRU),\" terang Dody.\n\nUntuk posko siaga, Kementerian PU menempatkan sekitar 396 posko Nataru, terutama di dekat tempat ibadah. Posko tersebut dijadwalkan beroperasi mulai 18 Desember 2026 hingga 6 Januari 2027."
+  },
+  {
+   "source": "forestinsights",
+   "getter": "auto",
+   "title": "Di Tengah Polemik Translokasi, Pemerintah dan DPR Tegaskan Perlindungan Badak Jawa di Ujung Kulon",
+   "link": "https://forestinsights.id/di-tengah-polemik-translokasi-pemerintah-dan-dpr-tegaskan-perlindungan-badak-jawa-di-ujung-kulon/?utm_source=rss&utm_medium=rss&utm_campaign=di-tengah-polemik-translokasi-pemerintah-dan-dpr-tegaskan-perlindungan-badak-jawa-di-ujung-kulon",
+   "pubDate": "Fri, 11 Dec 2026 01:47:02 +0000",
+   "description": "<p>Kementerian Kehutanan (Kemenhut) bersama Komisi IV DPR RI menyepakati penguatan perlindungan dan pelestarian badak Jawa (Rhinoceros sondaicus) di habitat alaminya, Taman Nasional Ujung Kulon (TNUK), Banten. Kesepakatan tersebut menegaskan bahwa pemerintah tetap memprioritaskan konservasi di Ujung Kulon, sementara pengembangan habitat kedua hanya akan dipertimbangkan apabila memperoleh rekomendasi ilmiah yang memadai. Komitmen bersama tersebut tertuang dalam [&#8230;]</p>\n<p>The post <a href=\"",
+   "fetched_at": "2026-12-16T20:28:10+07:00",
+   "categories": [
+    "bencana",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 5642,
+   "content": "Kementerian Kehutanan (Kemenhut) bersama Komisi IV DPR RI menyepakati penguatan perlindungan dan pelestarian badak Jawa ( Rhinoceros sondaicus ) di habitat alaminya, Taman Nasional Ujung Kulon (TNUK), Banten. Kesepakatan tersebut menegaskan bahwa pemerintah tetap memprioritaskan konservasi di Ujung Kulon, sementara pengembangan habitat kedua hanya akan dipertimbangkan apabila memperoleh rekomendasi ilmiah yang memadai.\n\nKomitmen bersama tersebut tertuang dalam kesimpulan resmi rapat kerja antara Kementerian Kehutanan dan Komisi IV DPR RI di Kompleks Parlemen, Jakarta, Selasa (8/12/2026). Kesepakatan itu sekaligus memperjelas arah kebijakan pemerintah setelah wacana translokasi badak Jawa memicu perdebatan publik sejak November 2026.\n\nMenteri Kehutanan Raja Juli Antoni memastikan pemerintah hingga kini belum pernah mengeluarkan rekomendasi pemindahan badak Jawa dari Ujung Kulon. Menurutnya, pembahasan mengenai lokasi habitat alternatif masih terlalu dini karena belum memiliki landasan ilmiah yang memadai.\n\n“Apabila kita jaga habitat badaknya dengan baik, maka pada ujungnya nanti ketika daya tampung dan daya dukungnya berkurang, baru perlu dipikirkan second habitat. Tapi sekali lagi, saya sebagai Menteri menjamin tidak akan pernah mengeluarkan rekomendasi pemindahan itu tanpa ada rekomendasi saintifik dari para ilmuwan,” ujar Raja Juli dalam keterangan resmi Kemenhut, Kamis (10/12/2026).\n\nKemenhut memperkirakan populasi badak Jawa di Ujung Kulon saat ini berkisar antara 75 hingga 100 individu. Untuk menjaga keberlangsungan populasi tersebut, pemerintah menjalankan tiga pendekatan konservasi yang mencakup perlindungan habitat utama, penguatan penelitian dan pengelolaan populasi, serta kajian kemungkinan pengembangan habitat kedua.\n\nDalam pendekatan pertama, pemerintah memprioritaskan pemulihan ekosistem dan peningkatan pengamanan kawasan dari berbagai aktivitas ilegal, terutama pembalakan liar dan perburuan satwa. Kemenhut juga memperkuat patroli lapangan serta pemantauan populasi menggunakan kamera jebak ( camera trap ).\n\n“Artinya perbaikan ekosistem, mencegah supaya tidak ada illegal logging, illegal hunting, perburuan satwa, enggak boleh ada. Itu yang dikedepankan. Jadi patroli, camera trap, itu utama. Jadi, Ujung Kulon sebagai rumah utama,” tegas Raja Juli.\n\nPemerintah juga mengembangkan Javan Rhino Study and Conservation Area (JRSCA) di dalam kawasan Taman Nasional Ujung Kulon untuk mendukung penelitian dan pengelolaan populasi secara lebih terkontrol. Kemenhut mengadopsi pendekatan konservasi yang sebelumnya diterapkan melalui Sumatran Rhino Sanctuary dalam upaya pelestarian badak Sumatera.\n\nPengembangan fasilitas tersebut berjalan seiring dengan pembangunan bank penyimpanan materi genetik atau biobank melalui kerja sama Kemenhut dengan Institut Pertanian Bogor (IPB). Pemerintah menyiapkan fasilitas ini untuk mendukung penelitian genetik sekaligus menyediakan cadangan materi biologis sebagai langkah antisipasi terhadap ancaman serius bagi kelangsungan spesies.\n\n“Sambil kita dirikan di IPB biobank, ya. Biobank ini nanti spermanya diambil, biarpun dipelajari. Kalau naudzubillah terjadi apa-apa terhadap badak jawa itu, kita sudah punya semua kode genetiknya,” jelas Raja Juli.\n\nAdapun pengembangan habitat kedua di alam liar atau second wild habitat tetap menjadi opsi konservasi jangka panjang. Namun, pemerintah belum akan merealisasikan langkah tersebut sebelum memperoleh rekomendasi resmi dari para ilmuwan dan kalangan konservasi.\n\nKomisi IV DPR RI turut mendukung pendekatan tersebut dengan meminta Kemenhut mempertahankan keberadaan badak Jawa di Taman Nasional Ujung Kulon serta mengoptimalkan perlindungan habitat dan pelestarian populasinya.\n\nWakil Ketua Komisi IV DPR RI Alex Indra Lukman menilai setiap kebijakan strategis mengenai konservasi badak Jawa harus mempertimbangkan hasil penelitian yang komprehensif. Ia mengingatkan bahwa pemindahan satwa ke kawasan yang belum terbukti memiliki kesesuaian ekologis berpotensi menimbulkan risiko baru bagi keberlangsungan populasi.\n\n“Daripada memindahkan ke lokasi yang belum tentu sesuai dengan habitatnya. Sebaiknya berdasarkan penelitian. Jangan sampai, perlindungan Badak Jawa justru menjadi alasan yang memicu ketidakpastian atas masa depan habitatnya,” kata Alex.\n\nAnggota Komisi IV DPR RI Riyono juga mendorong pemerintah untuk memastikan badak Jawa tetap memperoleh perlindungan dan ruang berkembang biak di habitat alaminya.\n\n“Badak jawa harus tetap dipertahankan di Banten dan hidup berkembang biak di sana,” ujar Riyono.\n\nSebelumnya, wacana pembentukan habitat kedua badak Jawa mengemuka sebagai salah satu alternatif untuk mengurangi kerentanan populasi terhadap bencana alam. Konsentrasi seluruh populasi liar di satu kawasan membuat spesies tersebut menghadapi risiko gempa bumi, tsunami, serta aktivitas vulkanik Gunung Anak Krakatau di sekitar Selat Sunda.\n\nNamun, gagasan pemindahan satwa tersebut turut memunculkan kekhawatiran dari masyarakat dan pemerhati lingkungan, terutama mengenai kemampuan adaptasi badak Jawa terhadap kondisi ekosistem di luar habitat asalnya.\n\nMelalui kesepakatan bersama Komisi IV DPR RI, Kemenhut kembali menempatkan perlindungan Ujung Kulon sebagai prioritas utama konservasi badak Jawa. Pemerintah akan memperkuat pengamanan kawasan, penelitian populasi, dan penyimpanan materi genetik, sembari melanjutkan kajian ilmiah sebelum mengambil keputusan mengenai kemungkinan pengembangan habitat kedua pada masa mendatang.\n\n***\n\nThe post Di Tengah Polemik Translokasi, Pemerintah dan DPR Tegaskan Perlindungan Badak Jawa di Ujung Kulon appeared first on Forest Insights Indonesia ."
   },
   {
    "source": "bloombergtechnoz",
@@ -70,7 +104,7 @@
    "link": "https://www.bloombergtechnoz.com/detail-news/130912/hujan-seharian-ka-pangrango-terjebak-longsor-di-cicurug-sukabumi",
    "pubDate": "Wed, 16 Dec 2026 18:39:51 +0700",
    "description": "<img src=\"https://images.bloombergtechnoz.com/data/2026/05/image-20260526192342.jpeg\" /> Kereta Api Pangrango rute Bogor-Sukabumi terjebak dalam perjalanan usai peristiwa longsor menerjang wilayah Cicurug, Sukabumi.",
-   "fetched_at": "2026-12-16T11:49:57+07:00",
+   "fetched_at": "2026-12-16T20:28:08+07:00",
    "categories": [
     "bencana"
    ],
@@ -82,139 +116,34 @@
    "content": "Hujan Seharian, KA Pangrango Terjebak Longsor di Cicurug Sukabumi\n\nIlustrasi kereta api. (Bloomberg Technoz/Andrean Kristianto)\n\nBloomberg Technoz, Jakarta - Kereta Api Pangrango rute Bogor-Sukabumi terjebak dalam perjalanan usai peristiwa longsor menerjang wilayah Cicurug, Parungkuda, Kabupaten Sukabumi, Jawa Barat, Rabu (16/12/2026). Longsor terjadi sekitar pukul 13.50 WIB\n\nPerjalanan KA Pangrango mengalami keterlambatan lebih dari 60 menit, dan dua perjalanan lainnya dibatalkan.\n\n\"Telah terjadi longsoran di Kilometer 34+000 Petak jalan Cicurug-Parungkuda, Kabupaten Sukabumi, Jawa Barat pada hari Rabu, 16 Desember 2026, sekitar pukul 13:50 WIB,\" tulis PT KAI dalam keterangannya.\n\n\"Akibat kondisi tersebut, perjalanan KA Pangrango (268) mengalami keterlambatan lebih dari 60 menit serta KA Pangrango (269 dan 270) dibatalkan perjalanannya.\"\n\nSejumlah wilayah di Jawa Barat diguyur hujan sejak Rabu siang. Hujan mengguyur hampir seluruh wilayah Bogor, Sukabumi, Cianjur, hingga Depok."
   },
   {
-   "source": "jpnn",
+   "source": "inews",
    "getter": "auto",
-   "title": "Longsor Tutup Jalur Rel Cicurug-Parungkuda, Lima Perjalanan KA Pangrango Terganggu",
-   "link": "https://jabar.jpnn.com/jabar-terkini/34921/longsor-tutup-jalur-rel-cicurug-parungkuda-lima-perjalanan-ka-pangrango-terganggu",
-   "pubDate": "Wed, 16 Dec 2026 18:30:00 +0700",
-   "description": "<img src=\"https://cloud.jpnn.com/photo/jatim/news/normal/2026/12/16/longsor-menutup-jalur-rel-cicurug-parungkuda-mengakibatkan-7-syz7.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>jabar.jpnn.com</strong>, SUKABUMI - Perjalanan Kereta Api (KA) Pangrango relasi Bogor-Sukabumi mengalami gangguan akibat longsor yang menutupi jalur rel di Km 34+000, petak jalan antara Stasiun Cicurug dan Stasiun Parungkuda, Rabu (16/12/2026) siang.",
-   "fetched_at": "2026-12-16T11:49:52+07:00",
+   "title": "Tebing Longsor Tutup Kali Jantung, 30 Rumah di Vila Pertiwi Depok Kebanjiran",
+   "link": "https://www.inews.id/regional/jabar/tebing-longsor-tutup-kali-jantung-30-rumah-di-vila-pertiwi-depok-kebanjiran",
+   "pubDate": "Wed, 16 Dec 2026 22:13:00 +0700",
+   "description": "Hujan dengan intensitas tinggi yang mengguyur Kota Depok, Jawa Barat, mengakibatkan tebing di sekitar Kali Jantung mengalami longsor, Rabu (16/12/2026).",
+   "fetched_at": "2026-12-16T20:27:54+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 446,
-   "content": "<img src=\"https://cloud.jpnn.com/photo/jatim/news/normal/2026/12/16/longsor-menutup-jalur-rel-cicurug-parungkuda-mengakibatkan-7-syz7.jpg\" align=\"left\" hspace=\"7\" width=\"120\" height=\"90\"/><strong>jabar.jpnn.com</strong>, SUKABUMI - Perjalanan Kereta Api (KA) Pangrango relasi Bogor-Sukabumi mengalami gangguan akibat longsor yang menutupi jalur rel di Km 34+000, petak jalan antara Stasiun Cicurug dan Stasiun Parungkuda, Rabu (16/12/2026) siang."
+   "content_chars": 152,
+   "content": "Hujan dengan intensitas tinggi yang mengguyur Kota Depok, Jawa Barat, mengakibatkan tebing di sekitar Kali Jantung mengalami longsor, Rabu (16/12/2026)."
   },
   {
    "source": "sindonews",
    "getter": "auto",
-   "title": "Imbas Longsor, Perjalanan KA Pangrango 268 Tertahan di Cicurug Bogor",
-   "link": "https://daerah.sindonews.com/read/1784099/174/imbas-longsor-perjalanan-ka-pangrango-268-tertahan-di-cicurug-bogor-1797415932",
-   "pubDate": "Wed, 16 Dec 2026 17:36:50 +0700",
-   "description": "Kereta Api Pangrango Bogor-Sukabumi terdampak adanya longsoran di KM 34+000 petak Jalan Cicurug-Parungkuda pada Rabu sekira pukul 13.50 WIB siang tadi. Akibatnya, perjalanan KA Pangrango 268 dihentikan sementara.",
-   "fetched_at": "2026-12-16T11:49:50+07:00",
+   "title": "Sempat Surut, Banjir Kembali Rendam Permukiman Warga Kebon Pala Jaktim",
+   "link": "https://daerah.sindonews.com/read/1784199/6/sempat-surut-banjir-kembali-rendam-permukiman-warga-kebon-pala-jaktim-1797433969",
+   "pubDate": "Wed, 16 Dec 2026 22:55:44 +0700",
+   "description": "Banjir kembali merendam permukiman warga di Kebon Pala, Kampung Melayu, Jatinegara, Jakarta Timur, Rabu (16/12/2026) malam. Padahal, air sempat surut tadi siang.",
+   "fetched_at": "2026-12-16T20:27:53+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 212,
-   "content": "Kereta Api Pangrango Bogor-Sukabumi terdampak adanya longsoran di KM 34+000 petak Jalan Cicurug-Parungkuda pada Rabu sekira pukul 13.50 WIB siang tadi. Akibatnya, perjalanan KA Pangrango 268 dihentikan sementara."
-  },
-  {
-   "source": "inews",
-   "getter": "auto",
-   "title": "Jalur Rel Longsor di Sukabumi, Perjalanan KA Pangrango Dihentikan Sementara",
-   "link": "https://www.inews.id/regional/jabar/jalur-rel-longsor-di-sukabumi-perjalanan-ka-pangrango-dihentikan-sementara",
-   "pubDate": "Wed, 16 Dec 2026 18:00:00 +0700",
-   "description": "Jalur rel di Km 34000 petak jalan CicurugParungkuda, Kabupaten Sukabumi, Jawa Barat, tertimbun longsor, Rabu (16/12/2026) sekitar pukul 13.50 WIB.",
-   "fetched_at": "2026-12-16T11:49:50+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 146,
-   "content": "Jalur rel di Km 34000 petak jalan CicurugParungkuda, Kabupaten Sukabumi, Jawa Barat, tertimbun longsor, Rabu (16/12/2026) sekitar pukul 13.50 WIB."
-  },
-  {
-   "source": "inews",
-   "getter": "auto",
-   "title": "Perjalanan KA Pangrango Bogor-Sukabumi Dihentikan, Ada Longsor di Jalur Cicurug-Parungkuda",
-   "link": "https://www.inews.id/news/megapolitan/perjalanan-ka-pangrango-bogor-sukabumi-dihentikan-ada-longsor-di-jalur-cicurug-parungkuda",
-   "pubDate": "Wed, 16 Dec 2026 17:52:00 +0700",
-   "description": "Perjalanan KA Pangrango Bogor-Sukabumi dihentikan sementara akibat longsor di petak Jalan Cicurug-Parungkuda, Rabu (16/12/2026). Penjualan tiket ditutup.",
-   "fetched_at": "2026-12-16T11:49:50+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 153,
-   "content": "Perjalanan KA Pangrango Bogor-Sukabumi dihentikan sementara akibat longsor di petak Jalan Cicurug-Parungkuda, Rabu (16/12/2026). Penjualan tiket ditutup."
-  },
-  {
-   "source": "antara",
-   "getter": "getter2",
-   "title": "BPBD Cianjur: Masyarakat waspadai cuaca ekstrem saat libur panjang",
-   "link": "https://www.antaranews.com/berita/5924288/bpbd-cianjur-masyarakat-waspadai-cuaca-ekstrem-saat-libur-panjang",
-   "pubDate": "Wed, 16 Dec 2026 18:46:02 +0700",
-   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/16/bpbd-gil.jpg\" align=\"left\" border=\"0\" />Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Cianjur, Jawa Barat, mengimbau masyarakat, terutama wisatawan, ...",
-   "fetched_at": "2026-12-16T11:49:12+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 221,
-   "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/16/bpbd-gil.jpg\" align=\"left\" border=\"0\" />Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Cianjur, Jawa Barat, mengimbau masyarakat, terutama wisatawan, ..."
-  },
-  {
-   "source": "antara",
-   "getter": "getter2",
-   "title": "Hujan deras picu tanah longsor timbun jalur kereta Cicurug-Parungkuda Sukabumi",
-   "link": "https://www.antaranews.com/foto/5924216/hujan-deras-picu-tanah-longsor-timbun-jalur-kereta-cicurug-parungkuda-sukabumi",
-   "pubDate": "Wed, 16 Dec 2026 18:17:53 +0700",
-   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/16/Longsor-Di-Jalur-Kereta-Cicurug-Parung-Kuda-Sukabumi-161226-ysw-4.jpg\" align=\"left\" border=\"0\" />Petugas PT Kereta Api Indonesia (KAI) menyingkirkan material longsor yang menutupi jalur rel di KM 34+000 petak jalan ...",
-   "fetched_at": "2026-12-16T11:49:12+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 280,
-   "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/16/Longsor-Di-Jalur-Kereta-Cicurug-Parung-Kuda-Sukabumi-161226-ysw-4.jpg\" align=\"left\" border=\"0\" />Petugas PT Kereta Api Indonesia (KAI) menyingkirkan material longsor yang menutupi jalur rel di KM 34+000 petak jalan ..."
-  },
-  {
-   "source": "antara",
-   "getter": "getter2",
-   "title": "BNPB dorong pembangunan rumah warga terdampak konflik di PapuaTengah",
-   "link": "https://www.antaranews.com/berita/5924195/bnpb-dorong-pembangunan-rumah-warga-terdampak-konflik-di-papuatengah",
-   "pubDate": "Wed, 16 Dec 2026 18:05:36 +0700",
-   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/16/BNPB.jpg\" align=\"left\" border=\"0\" />Badan Nasional Penanggulangan Bencana (BNPB) mendorong percepatan pembangunan kembali rumah milik warga yang rusak ...",
-   "fetched_at": "2026-12-16T11:49:12+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 216,
-   "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/16/BNPB.jpg\" align=\"left\" border=\"0\" />Badan Nasional Penanggulangan Bencana (BNPB) mendorong percepatan pembangunan kembali rumah milik warga yang rusak ..."
-  },
-  {
-   "source": "antara",
-   "getter": "getter2",
-   "title": "BPBD Sumsel: Empat daerah tetapkan siaga bencana hidrometeorologi",
-   "link": "https://www.antaranews.com/berita/5924159/bpbd-sumsel-empat-daerah-tetapkan-siaga-bencana-hidrometeorologi",
-   "pubDate": "Wed, 16 Dec 2026 17:54:09 +0700",
-   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/16/WhatsApp-Image-2026-12-16-at-17.48.02.jpeg\" align=\"left\" border=\"0\" />Badan Penanggulangan Bencana Daerah (BPBD) Sumatera Selatan (Sumsel) mencatat empat kabupaten di wilayah itu telah ...",
-   "fetched_at": "2026-12-16T11:49:12+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 250,
-   "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/16/WhatsApp-Image-2026-12-16-at-17.48.02.jpeg\" align=\"left\" border=\"0\" />Badan Penanggulangan Bencana Daerah (BPBD) Sumatera Selatan (Sumsel) mencatat empat kabupaten di wilayah itu telah ..."
-  },
-  {
-   "source": "antara",
-   "getter": "getter2",
-   "title": "Longsor di Bogor Tengah timbun dua mobil dan lima sepeda motor",
-   "link": "https://www.antaranews.com/video/5924111/longsor-di-bogor-tengah-timbun-dua-mobil-dan-lima-sepeda-motor",
-   "pubDate": "Wed, 16 Dec 2026 17:40:30 +0700",
-   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/SANS_LONGSOR-DI-BOGOR-TENGAH-TIMBUN-DUA-MOBIL-DAN-LIMA-SEPEDA-MOTOR.jpg\" align=\"left\" border=\"0\" />ANTARA - Tanah longsor akibat hujan deras menerjang kawasan parkir Wisma Bahagia di Jalan RE Martadinata, Kecamatan ...",
-   "fetched_at": "2026-12-16T11:49:12+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 277,
-   "content": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/SANS_LONGSOR-DI-BOGOR-TENGAH-TIMBUN-DUA-MOBIL-DAN-LIMA-SEPEDA-MOTOR.jpg\" align=\"left\" border=\"0\" />ANTARA - Tanah longsor akibat hujan deras menerjang kawasan parkir Wisma Bahagia di Jalan RE Martadinata, Kecamatan ..."
+   "content_chars": 161,
+   "content": "Banjir kembali merendam permukiman warga di Kebon Pala, Kampung Melayu, Jatinegara, Jakarta Timur, Rabu (16/12/2026) malam. Padahal, air sempat surut tadi siang."
   }
  ]
 }
