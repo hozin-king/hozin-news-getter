@@ -1,59 +1,19 @@
 {
- "updated_at": "2026-12-18T20:39:53+07:00",
- "mode": "argos",
- "translated": [],
- "failed": [
-  {
-   "hash": "4d62d979b88e011d",
-   "link": "https://www.geeky-gadgets.com/gpd-win-mini-ultra-egpu-performance/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "72ec3e59fb7c0f5c",
-   "link": "https://www.geeky-gadgets.com/apple-ios-27-3-essential-settings/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "3a061a1d14064c32",
-   "link": "https://www.geeky-gadgets.com/project-nexus-early-results/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "b16aac5c0d105441",
-   "link": "https://www.geeky-gadgets.com/galaxy-z-fold-9-battery-slimmer-design-leaks/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "52b5e5b6b01d81a9",
-   "link": "https://www.geeky-gadgets.com/claude-code-safety-rules/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "4d62d979b88e011d",
-   "link": "https://www.geeky-gadgets.com/gpd-win-mini-ultra-egpu-performance/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "72ec3e59fb7c0f5c",
-   "link": "https://www.geeky-gadgets.com/apple-ios-27-3-essential-settings/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "3a061a1d14064c32",
-   "link": "https://www.geeky-gadgets.com/project-nexus-early-results/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "b16aac5c0d105441",
-   "link": "https://www.geeky-gadgets.com/galaxy-z-fold-9-battery-slimmer-design-leaks/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "52b5e5b6b01d81a9",
-   "link": "https://www.geeky-gadgets.com/claude-code-safety-rules/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  }
+ "updated_at": "2026-12-19T01:40:48+07:00",
+ "mode": "google",
+ "translated": [
+  "4d62d979b88e011d",
+  "72ec3e59fb7c0f5c",
+  "3a061a1d14064c32",
+  "b16aac5c0d105441",
+  "52b5e5b6b01d81a9",
+  "4d62d979b88e011d",
+  "72ec3e59fb7c0f5c",
+  "3a061a1d14064c32",
+  "b16aac5c0d105441",
+  "52b5e5b6b01d81a9"
  ],
- "held_partial": 4122,
+ "failed": [],
+ "held_partial": 4147,
  "candidates": 21
 }
