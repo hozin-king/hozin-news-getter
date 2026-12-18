@@ -1,59 +1,19 @@
 {
- "updated_at": "2026-12-18T07:12:31+07:00",
- "mode": "argos",
- "translated": [],
- "failed": [
-  {
-   "hash": "a473f7ba5ebc0ecc",
-   "link": "https://www.geeky-gadgets.com/dji-osmo-mobile-9-leaks-2/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "935b79a03497495b",
-   "link": "https://www.geeky-gadgets.com/apple-iphone-19-split-launch/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "c08daba7e9a4561d",
-   "link": "https://www.geeky-gadgets.com/microsoft-excel-xlookup-hash-sign/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "bdacd7f0cd0d9b3b",
-   "link": "https://www.geeky-gadgets.com/apple-tvos-27-3-screen-savers/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "97441a83166207a0",
-   "link": "https://www.geeky-gadgets.com/deepseek-4-1-flash-1214-features/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "0704223461e0c402",
-   "link": "https://www.geeky-gadgets.com/samsung-galaxy-z-flex-rollable/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "469ae550e89a74c1",
-   "link": "https://www.geeky-gadgets.com/macos-golden-gate-27-3-siri-ai-privacy-live-activities/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "b885297dc862b7d7",
-   "link": "https://www.geeky-gadgets.com/snapdragon-865-retro-emulation-performance/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "8bf52dee23589e81",
-   "link": "https://www.geeky-gadgets.com/chatgpt-skydive-google-docs/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  },
-  {
-   "hash": "b9e8e0d54db9ade0",
-   "link": "https://www.geeky-gadgets.com/iphone-air-2-rumours-camera-battery-chip-2027/",
-   "reason": "semua mesin gagal: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``"
-  }
+ "updated_at": "2026-12-18T13:10:33+07:00",
+ "mode": "google",
+ "translated": [
+  "a473f7ba5ebc0ecc",
+  "935b79a03497495b",
+  "c08daba7e9a4561d",
+  "bdacd7f0cd0d9b3b",
+  "97441a83166207a0",
+  "0704223461e0c402",
+  "469ae550e89a74c1",
+  "b885297dc862b7d7",
+  "8bf52dee23589e81",
+  "b9e8e0d54db9ade0"
  ],
+ "failed": [],
  "held_partial": 3996,
- "candidates": 46
+ "candidates": 61
 }
