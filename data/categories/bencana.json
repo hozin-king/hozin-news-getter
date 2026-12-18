@@ -1,144 +1,235 @@
 {
- "updated_at": "2026-12-19T01:40:49+07:00",
+ "updated_at": "2026-12-19T05:37:09+07:00",
  "category": "bencana",
- "count": 9,
+ "count": 15,
  "articles": [
   {
-   "source": "cnbcindonesia2",
-   "getter": "auto",
-   "title": "Bahlil Perintahkan Badan Geologi 24 Jam Siaga 1, Waspada Banjir-Erupsi",
-   "link": "https://www.cnbcindonesia.com/news/20261218194627-4-795540/bahlil-perintahkan-badan-geologi-24-jam-siaga-1-waspada-banjir-erupsi",
-   "pubDate": "Fri, 18 Dec 2026 20:25:00 +0700",
-   "description": "<img src=\"https://awsimages.detik.net.id/visual/2026/12/18/banjir-lahar-terjadi-di-sepanjang-aliran-sungai-yang-berhulu-di-puncak-gunung-api-semeru-jawa-timur-jumat-18122026-1797586070454_169.png?w=1200&amp;q=90\"/> Menteri ESDM Bahlil aktifkan pemantauan kebencanaan geologi 24 jam selama Nataru 2025-2027 untuk antisipasi longsor, gempa, dan erupsi.",
-   "fetched_at": "2026-12-18T15:03:37+07:00",
+   "source": "antara",
+   "getter": "getter2",
+   "title": "PU: Infrastruktur jalan nasional di Jawa Timur siap dukung Nataru",
+   "link": "https://www.antaranews.com/berita/5928335/pu-infrastruktur-jalan-nasional-di-jawa-timur-siap-dukung-nataru",
+   "pubDate": "Sat, 19 Dec 2026 01:06:19 +0700",
+   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1490.jpg\" align=\"left\" border=\"0\" />Kementerian Pekerjaan Umum (PU) melalui Balai Besar Pelaksanaan Jalan Nasional (BBPJN) Jawa Timur - Bali mengungkapkan ...",
+   "fetched_at": "2026-12-18T19:40:36+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
    ],
    "content_status": "full",
-   "content_chars": 3181,
-   "content": "Bahlil Perintahkan Badan Geologi 24 Jam Siaga 1, Waspada Banjir-Erupsi\n\nJakarta, CNBC Indonesia - Menteri Energi dan Sumber Daya Mineral (ESDM) Bahlil Lahadalia mengaktifkan pemantauan kebencanaan geologi selama 24 jam penuh selama periode Natal 2025 dan Tahun Baru 2027 (Nataru). Hal itu untuk mengantisipasi potensi longsor, gempa bumi, dan erupsi gunung api.\n\nPengawasan tersebut menjadi salah satu tugas Posko Nasional Sektor ESDM yang beroperasi sejak 9 Desember 2026 hingga 5 Januari 2027 di bawah koordinasi Badan Pengatur Hilir Minyak dan Gas Bumi (BPH Migas).\n\nMenteri ESDM sekaligus Menteri Koordinator Bidang Hilirisasi dan Energi Bahlil Lahadalia meminta Badan Geologi mengaktifkan jaringan komunikasi dan menyampaikan informasi secara cepat apabila terdeteksi pergerakan tanah maupun aktivitas vulkanik.\n\nMenurutnya, mitigasi bencana alam membutuhkan kesiapsiagaan berbeda dibandingkan pengelolaan stok bahan bakar minyak (BBM) sehingga peringatan dini harus segera sampai ke masyarakat di daerah rawan.\n\n\"Ya karena itu saya minta kepada posko ya betul-betul diaktifkan, dikomunikasikan terutama Ibu Kepala Badan Geologi. Tanah bergerak, gempa bumi, ya ini kan tidak disesuaikan dengan stok BBM ini. Ini dua hal yang berbeda. Kalau stok BBM masih bisa kita melakukan koordinasi untuk memitigasi di awal. Tapi kalau gempa bumi, tanah bergeser, gunung meletus, wah itu kita harus punya hubungan khusus kepada yang di atas itu. Itu kita harus punya jaringan komunikasi khusus,\" ujar Bahlil dalam acara Konferensi Pers Pembukaan Posko Satgas Nataru Sektor ESDM, di Kantor BPH Migas Jakarta, Jumat (18/12/2026).\n\nBahlil meminta Badan Geologi agar langsung menginformasikan potensi bencana kepada warga di wilayah terdampak. Hal itu juga menjadi bentuk kehadiran pemerintah dalam memitigasi risiko serta mencegah timbulnya hal-hal yang tidak diinginkan selama libur akhir tahun.\n\n\"Jadi Ibu Lana (Kepala Badan Geologi) nanti saya minta kepada tim agar betul-betul ketika ada pergerakan apa-apa cepat dikomunikasikan kepada masyarakat, terutama daerah-daerah yang ditengarai akan terjadi bencana untuk disampaikan secara dini. Ini sebagai bentuk kehadiran pemerintah dalam rangka memitigasi dan menjelaskan agar tidak terjadi hal-hal yang tidak diinginkan,\" imbuhnya.\n\nSementara itu, Kepala BPH Migas Wahyudi Anas melaporkan bahwa Badan Geologi melalui Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) telah menyiagakan pemantauan selama 24 jam terhadap 69 gunung api melalui 74 pos pengamatan gunung api setiap hari.\n\nPemantauan tersebut juga mencakup potensi gerakan tanah atau longsor saat curah hujan tinggi, terutama di jalur transportasi dan kawasan wisata.\n\n\"Badan Geologi cq Pusat Vulkanologi dan Mitigasi Bencana Geologi melakukan pemantauan 24 jam pada 69 gunung api melalui 74 pos pengamatan gunung api setiap hari. Potensi gerakan tanah atau longsor sebagai mitigasi dan peringatan dini untuk peningkatan kewaspadaan pada saat curah hujan tinggi terutama di jalur transportasi dan kawasan wisata. Tim tanggap darurat bencana geologi siaga 24 jam untuk merespons kebencanaan dan disampaikan kepada seluruh masyarakat,\" kata Wahyudi dalam kesempatan yang sama."
+   "content_chars": 2673,
+   "content": "PU: Infrastruktur jalan nasional di Jawa Timur siap dukung Nataru\n\nSurabaya (ANTARA) - Kementerian Pekerjaan Umum (PU) melalui Balai Besar Pelaksanaan Jalan Nasional (BBPJN) Jawa Timur - Bali mengungkapkan infrastruktur jalan nasional di Jawa Timur siap untuk mendukung mobilitas masyarakat selama periode Natal 2026 dan Tahun Baru 2027 (Nataru).\n\n\"Terkait dengan jalan nasional, khususnya di Provinsi Jawa Timur, bahwa total panjang jalan nasional kita kurang lebih 2.200 kilometer, di mana secara kemantapan di Provinsi Jawa Timur berdasarkan nilai validasi kami yang terakhir di 90,98 persen artinya ini sama dengan 2.000 kilometer jalan nasional kita dalam kondisi mantap,\" ujar Kepala Bidang Preservasi Wilayah II BBPJN Jawa Timur-Bali Ayu Pertimasari Sekar Handayani di Surabaya, Jawa Timur, pada Jumat.\n\n​Terkait dengan kesiapan Nataru sendiri, lanjutnya, seperti tahun-tahun yang sebelumnya pihaknya menyiapkan 26 posko di titik-titik lokasi sesuai dengan ruas jalan nasional di Jawa Timur, sesuai dengan arahan Menteri PU bahwa kelengkapan posko ini terkait dengan tempat ibadah, kemudian ada layanan snack, kemudian kesehatan berupa kotak P3K maupun petugas piket.\n\nDi masing-masing posko juga disiapkan peralatan serta material yang menjadi bagian dari tim reaksi cepat jika terjadi adanya kerusakan yang berupa lubang, kemudian adanya genangan.\n\n\"Ini kita siapkan di posko kita. Jadi selain posko peralatan dan material, posko kami juga menyiapkan untuk terkait dengan layanan,\" kata Ayu Pertimasari Sekar Handayani.\n\nMenteri PU Dody Hanggodo mengatakan infrastruktur jalan nasional juga disiapkan untuk mendukung kelancaran mobilitas masyarakat selama libur Nataru, melalui koordinasi erat dengan Kementerian Perhubungan (Kemenhub) dan Korlantas Polri.\n\nKementerian PU juga menyiapkan sejumlah tambahan tempat istirahat (rest area) di jalan nasional dengan memanfaatkan fasilitas masjid di sekitar jalur perjalanan.\n\nKementerian Pekerjaan Umum (PU) menyiapkan sejumlah langkah antisipatif di titik-titik rawan bencana menjelang periode libur Natal 2026 dan Tahun Baru 2027 (Nataru).\n\nMenteri PU mengatakan, pihaknya menyiapkan infrastruktur, alat-alat berat dan personel menyusul prediksi puncak musim hujan yang berlangsung pada Desember 2026 hingga awal tahun 2027 yang bisa menimbulkan potensi banjir dan tanah longsor.\n\nDilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA.\n\nsecara kemantapan di Provinsi Jawa Timur berdasarkan nilai validasi kami yang terakhir di 90,98 persen artinya ini sama dengan 2.000 kilometer jalan nasional kita dalam kondisi mantap"
   },
   {
-   "source": "darilaut",
-   "getter": "auto",
-   "title": "Prakiraan Banjir Berbasis Artificial Intelligence Sebagai Pelengkap",
-   "link": "https://darilaut.id/berita/prakiraan-banjir-berbasis-artificial-intelligence-sebagai-pelengkap",
-   "pubDate": "Fri, 18 Dec 2026 08:12:29 +0000",
-   "description": "<p>Darilaut &#8211; Organisasi Meteorologi Dunia atau World Meteorological Organization (WMO) dan Google melakukan eksplorasi dalam sebuah proyek percontohan prakiraan hidrologi. Model prakiraan banjir berbasis Kecerdasan buatan atau Artificial intelligence (AI) dari Google tetap sebagai pendukung dan bukan menggantikan wewenang dari Layanan Meteorologi dan Hidrologi Nasional (NMHS). Melansir wmo.int prakiraan hidrologi berbasis Kecerdasan buatan tersebut menghadirkan [&#8230;]</p>\n<p>The post <",
-   "fetched_at": "2026-12-18T15:03:36+07:00",
+   "source": "antara",
+   "getter": "getter2",
+   "title": "KAI petakan 106 titik rawan di Jawa, 50 persen di Daop 2 Bandung",
+   "link": "https://www.antaranews.com/video/5928296/kai-petakan-106-titik-rawan-di-jawa-50-persen-di-daop-2-bandung",
+   "pubDate": "Fri, 18 Dec 2026 23:19:15 +0700",
+   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/AB_KAI-PETAKAN-106-TITIK-RAWAN-DI-JAWA-50-PERSEN-DI-DAOP-2-BANDUNG_1.jpg\" align=\"left\" border=\"0\" />ANTARA - PT Kereta Api Indonesia (KAI) memetakan sekitar 106 titik rawan gangguan cuaca ekstrem di Pulau Jawa menjelang ...",
+   "fetched_at": "2026-12-18T19:40:36+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "full",
+   "content_chars": 750,
+   "content": "KAI petakan 106 titik rawan di Jawa, 50 persen di Daop 2 Bandung\n\nANTARA - PT Kereta Api Indonesia (KAI) memetakan sekitar 106 titik rawan gangguan cuaca ekstrem di Pulau Jawa menjelang angkutan Natal 2026 dan Tahun Baru 2027, dengan sekitar 50 persen di antaranya berada di Jawa Barat, khususnya wilayah operasional Daop 2 Bandung. ​Lokasi rawan tersebut meliputi daerah berpotensi banjir, tanah longsor, hingga jembatan yang rentan terdampak cuaca ekstrem. (Dian Hardiana/Andi Bagasela/I Gusti Agung Ayu N)\n\nDilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA.\n\nDapatkan Berita Terkini khusus untuk anda dengan mengaktifkan notifikasi Antaranews.com"
+  },
+  {
+   "source": "antara",
+   "getter": "getter2",
+   "title": "Tangki 50 tahun diduga bocor, gas amonia paksa sepuluh KK mengungsi",
+   "link": "https://www.antaranews.com/video/5928278/tangki-50-tahun-diduga-bocor-gas-amonia-paksa-sepuluh-kk-mengungsi",
+   "pubDate": "Fri, 18 Dec 2026 23:12:07 +0700",
+   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/12/SANS_TANGKI-50-TAHUN-DIDUGA-BOCOR-GAS-AMONIA-PAKSA-SEPULUH-KK-MENGUNGSI.jpg\" align=\"left\" border=\"0\" />ANTARA - Kebocoran gas amonia yang diduga akibat tangki berusia sekitar 50 tahun di bekas pabrik es KUD Makaryo Mina, ...",
+   "fetched_at": "2026-12-18T19:40:36+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "full",
+   "content_chars": 729,
+   "content": "Tangki 50 tahun diduga bocor, gas amonia paksa sepuluh KK mengungsi\n\nANTARA - Kebocoran gas amonia yang diduga akibat tangki berusia sekitar 50 tahun di bekas pabrik es KUD Makaryo Mina, Pekalongan Utara, Kota Pekalongan, berdampak pada sekitar 10 kepala keluarga yang harus mengungsi. ​Berdasarkan keterangan KUD, meski operasional pabrik telah berhenti sekitar dua bulan, masih terdapat sisa amonia di dalam tangki penyimpanan tersebut. (Yusup Fatoni/Sandy Arizona/I Gusti Agung Ayu N)\n\nDilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA.\n\nDapatkan Berita Terkini khusus untuk anda dengan mengaktifkan notifikasi Antaranews.com"
+  },
+  {
+   "source": "liputan6",
+   "getter": "getter2",
+   "title": "Banjir Landa Bekasi hingga Surakarta, Ratusan Keluarga Terdampak",
+   "link": "https://www.liputan6.com/news/read/8356306/banjir-landa-bekasi-hingga-surakarta-ratusan-keluarga-terdampak",
+   "pubDate": "Fri, 18 Dec 2026 07:24:25 +0700",
+   "description": "Hujan deras dan kiriman air dari wilayah hulu memicu banjir di sejumlah daerah di Pulau Jawa.",
+   "fetched_at": "2026-12-18T19:40:35+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 479,
-   "content": "Darilaut – Organisasi Meteorologi Dunia atau World Meteorological Organization (WMO) dan Google melakukan eksplorasi dalam sebuah proyek percontohan prakiraan hidrologi. Model prakiraan banjir berbasis Kecerdasan buatan atau Artificial intelligence (AI) dari Google tetap sebagai pendukung dan bukan menggantikan wewenang dari Layanan Meteorologi dan Hidrologi Nasional (NMHS). Melansir wmo.int prakiraan hidrologi berbasis Kecerdasan buatan tersebut menghadirkan […]\n\nThe post <"
+   "content_chars": 93,
+   "content": "Hujan deras dan kiriman air dari wilayah hulu memicu banjir di sejumlah daerah di Pulau Jawa."
   },
   {
-   "source": "darilaut",
-   "getter": "auto",
-   "title": "WMO dan Google Kembangkan Proyek Percontohan Prakiraan Banjir",
-   "link": "https://darilaut.id/berita/wmo-dan-google-kembangkan-proyek-percontohan-prakiraan-banjir",
-   "pubDate": "Fri, 18 Dec 2026 07:26:05 +0000",
-   "description": "<p>Darilaut &#8211; Potensi manfaat yang besar serta keterbatasan terkini dari prakiraan hidrologi berbasis Kecerdasan buatan atau Artificial intelligence (AI) dieksplorasi dalam sebuah proyek percontohan prakiraan banjir oleh Organisasi Meteorologi Dunia atau World Meteorological Organization (WMO) dan Google. Proyek ini mengevaluasi kinerja, nilai, dan kesiapan operasional prakiraan banjir berbasis AI di empat negara: Ceko, Nigeria, Uruguay, [&#8230;]</p>\n<p>The post <a href=\"https://darilaut.",
-   "fetched_at": "2026-12-18T15:03:36+07:00",
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Banjir dan Longsor Terjang Mandailing Natal, Akses 6 Kecamatan Lumpuh",
+   "link": "https://www.cnnindonesia.com/nasional/20261218224955-20-1440717/banjir-dan-longsor-terjang-mandailing-natal-akses-6-kecamatan-lumpuh",
+   "pubDate": "Sat, 19 Dec 2026 01:30:55 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2025/11/26/banjir-dan-longsor-terjang-6-daerah-di-sumut-10-orang-meninggal-dunia-1764112159633_169.jpeg?w=360&amp;q=90\"/> Hujan deras di Mandailing Natal, Sumut, menyebabkan banjir dan longsor, memutus akses jalan di enam kecamatan. Penanganan bencana masih berlangsung.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
    "categories": [
     "bencana"
    ],
-   "content_status": "full",
-   "content_chars": 1670,
-   "content": "WMO dan Google Kembangkan Proyek Percontohan Prakiraan Banjir\n\nDarilaut – Potensi manfaat yang besar serta keterbatasan terkini dari prakiraan hidrologi berbasis Kecerdasan buatan atau Artificial intelligence (AI) dieksplorasi dalam sebuah proyek percontohan prakiraan banjir oleh Organisasi Meteorologi Dunia atau World Meteorological Organization (WMO) dan Google.\n\nProyek ini mengevaluasi kinerja, nilai, dan kesiapan operasional prakiraan banjir berbasis AI di empat negara: Ceko, Nigeria, Uruguay, dan Vietnam.\n\nKecerdasan buatan mengubah batasan kemungkinan dalam prakiraan hidrologi, dengan menghadirkan perangkat baru yang berpotensi mengatasi kesenjangan lama dalam sistem peringatan dini banjir—terutama di wilayah aliran sungai yang selama ini memiliki keterbatasan data observasi.\n\nMelansir wmo.int inisiatif ini berfokus pada penilaian kinerja model prakiraan banjir berbasis pembelajaran mesin (machine learning) milik Google, memahami nilai data hidrologi nasional, serta mengidentifikasi langkah-langkah untuk mengintegrasikan perangkat prakiraan berbasis AI ke dalam sistem peringatan dini operasional.\n\n“WMO telah lama mendukung penguatan layanan hidrologi sebagai landasan pengurangan risiko bencana,” tulis Sekretaris Jenderal WMO, Celeste Saulo, dalam kata pengantar laporan proyek tersebut.\n\n“Munculnya prakiraan berbasis AI menghadirkan peluang besar, sekaligus memunculkan pertanyaan penting mengenai bagaimana perangkat tersebut dapat melengkapi—bukan menggantikan—peran otoritatif dari Layanan Meteorologi dan Hidrologi Nasional (NMHS).”\n\nMenginformasikan berbagai perihal tentang laut, pesisir, ikan, kapal, berita terkini dan lain sebagainya."
+   "content_status": "partial",
+   "content_chars": 314,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2025/11/26/banjir-dan-longsor-terjang-6-daerah-di-sumut-10-orang-meninggal-dunia-1764112159633_169.jpeg?w=360&amp;q=90\"/> Hujan deras di Mandailing Natal, Sumut, menyebabkan banjir dan longsor, memutus akses jalan di enam kecamatan. Penanganan bencana masih berlangsung."
   },
   {
-   "source": "darilaut",
-   "getter": "auto",
-   "title": "41% Laut Global Terdampak Gelombang Panas",
-   "link": "https://darilaut.id/berita/41-laut-global-terdampak-gelombang-panas",
-   "pubDate": "Thu, 17 Dec 2026 18:15:08 +0000",
-   "description": "<p>Darilaut &#8211; Gelombang Panas Laut (Marine Heatwaves/MHW) sedang berlangsung. Pada tanggal 30 November 2026, 41% wilayah laut global (antara 60°LS dan 60°LU) terdampak oleh gelombang panas laut. Buletin Temperatur (Suhu) Laut November 2026, yang diterbitkan Mercator Ocean International menyebutkan lebih dari sepertiga MHW baru terbentuk belakangan ini. Lebih dari 16% wilayah laut global (antara 60°LS [&#8230;]</p>\n<p>The post <a href=\"https://darilaut.id/berita/41-laut-global-terdampak-gel",
-   "fetched_at": "2026-12-18T15:03:36+07:00",
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Tol Tangerang Merak Siagakan 16 Pompa Air Siaga Banjir Saat Nataru",
+   "link": "https://www.cnnindonesia.com/nasional/20261218184346-12-1440640/tol-tangerang-merak-siagakan-16-pompa-air-siaga-banjir-saat-nataru",
+   "pubDate": "Fri, 18 Dec 2026 20:12:10 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/01/23/banjir-di-tol-tangerang-merak-km-50-1769172307249_169.jpeg?w=360&amp;q=90\"/> Astra Tol Tamer siapkan 16 pompa air dan layanan tambahan untuk antisipasi banjir dan lonjakan kendaraan selama libur Natal dan Tahun Baru 2027.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
    "categories": [
     "bencana"
    ],
-   "content_status": "full",
-   "content_chars": 1408,
-   "content": "Darilaut – Gelombang Panas Laut (Marine Heatwaves/MHW) sedang berlangsung. Pada tanggal 30 November 2026, 41% wilayah laut global (antara 60°LS dan 60°LU) terdampak oleh gelombang panas laut.\n\nBuletin Temperatur (Suhu) Laut November 2026, yang diterbitkan Mercator Ocean International menyebutkan lebih dari sepertiga MHW baru terbentuk belakangan ini.\n\nLebih dari 16% wilayah laut global (antara 60°LS dan 60°LU) terdampak oleh MHW yang berusia kurang dari 1 bulan, dan lebih dari 12% terdampak oleh peristiwa yang telah berlangsung antara 1 hingga 3 bulan.\n\nSebanyak 12% wilayah laut global terdampak oleh peristiwa yang telah berlangsung lebih dari 3 bulan.\n\nPeristiwa yang bertahan lama ini terutama ditemukan di wilayah Pasifik Ekuatorial, yang berkaitan dengan fenomena El Niño yang sedang berlangsung.\n\nMHW yang paling lama berlangsung telah terbentuk sejak Desember atau Januari di sebelah selatan California.\n\nDi wilayah subtropis Atlantik Utara, MHW telah terjadi secara lokal selama 5 hingga 8 bulan.\n\nPada bulan November 2026, total luas permukaan MHW (garis hitam) berada di kisaran 41% dari samudra global (antara 60°LS dan 60°LU).\n\nSebagian besar kejadian MHW termasuk dalam kategori moderat (mencakup 21–22% dari samudra global) dan kategori kuat (mencakup 11–13% dari samudra global).\n\nMenginformasikan berbagai perihal tentang laut, pesisir, ikan, kapal, berita terkini dan lain sebagainya."
+   "content_status": "partial",
+   "content_chars": 276,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/01/23/banjir-di-tol-tangerang-merak-km-50-1769172307249_169.jpeg?w=360&amp;q=90\"/> Astra Tol Tamer siapkan 16 pompa air dan layanan tambahan untuk antisipasi banjir dan lonjakan kendaraan selama libur Natal dan Tahun Baru 2027."
   },
   {
-   "source": "darilaut",
-   "getter": "auto",
-   "title": "El Niño Terus Menguat Sepanjang Bulan November, Gelombang Panas Laut Lebih Intens",
-   "link": "https://darilaut.id/berita/el-nino-terus-menguat-sepanjang-bulan-november-gelombang-panas-laut-lebih-intens",
-   "pubDate": "Wed, 16 Dec 2026 19:35:54 +0000",
-   "description": "<p>Darilaut &#8211; November 2026 tercatat sebagai bulan November terhangat untuk lautan global (60°LS–60°LU). Suhu permukaan laut rata-rata sebesar 20,96°C, melampaui rekor tahun 2023 sebesar 20,77°C. Cekungan Atlantik Utara juga mencatatkan rekor untuk bulan November sebesar 23,38°C, sementara Laut Mediterania menempati peringkat ke-9 terhangat dengan suhu 21,03°C. Dalam Buletin Temperatur (Suhu) Laut November 2026, yang diterbitkan [&#8230;]</p>\n<p>The post <a href=\"https://darilaut.id/berita",
-   "fetched_at": "2026-12-18T15:03:36+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "full",
-   "content_chars": 1618,
-   "content": "El Niño Terus Menguat Sepanjang Bulan November, Gelombang Panas Laut Lebih Intens\n\nDarilaut – November 2026 tercatat sebagai bulan November terhangat untuk lautan global (60°LS–60°LU). Suhu permukaan laut rata-rata sebesar 20,96°C, melampaui rekor tahun 2023 sebesar 20,77°C.\n\nCekungan Atlantik Utara juga mencatatkan rekor untuk bulan November sebesar 23,38°C, sementara Laut Mediterania menempati peringkat ke-9 terhangat dengan suhu 21,03°C.\n\nDalam Buletin Temperatur (Suhu) Laut November 2026, yang diterbitkan Mercator Ocean International, di wilayah Pasifik Ekuatorial (30°LS–30°LU), fenomena El Niño terus menguat sepanjang bulan November. Suhu permukaan laut mencapai hingga 6°C di atas rata-rata di sepanjang garis khatulistiwa dan pesisir Peru.\n\nGelombang panas laut (marine heatwaves) yang kuat atau lebih intens terus terjadi sepanjang bulan November di 23% wilayah Pasifik Ekuatorial. Angka ini jauh melampaui rekor November sebelumnya sebesar 4% pada tahun 1997.\n\nSecara global, menurut Mercator Ocean International, gelombang panas laut mencakup 41% dari lautan dunia pada tanggal 30 November.\n\nSetelah mengalami peningkatan stabil selama 11 bulan sebelumnya, bulan November tampaknya menandai awal dari stabilisasi atau bahkan penurunan dalam cakupan fenomena tersebut.\n\nGelombang panas laut yang intens melanda 34% dari lautan global setidaknya selama satu hari, jauh di atas rekor November sebelumnya sebesar 26% pada tahun 2023. Di 11% wilayah lautan, kondisi ini berlangsung sepanjang bulan.\n\nMenginformasikan berbagai perihal tentang laut, pesisir, ikan, kapal, berita terkini dan lain sebagainya."
-  },
-  {
-   "source": "partainasdem",
-   "getter": "auto",
-   "title": "Potensi Bencana Jelang Nataru Harus Jadi Perhatian Serius",
-   "link": "https://partainasdem.id/2026/12/18/potensi-bencana-jelang-nataru-harus-jadi-perhatian-serius/",
-   "pubDate": "Fri, 18 Dec 2026 02:11:00 +0000",
-   "description": "JAKARTA (18 Desember): Anggota Komisi VIII DPR RI dari Fraksi Partai NasDem Dini Rahmania mengingatkan kemunculan bencana hidrometeorologi di sejumlah daerah menjelang Natal dan Tahun Baru (Nataru) 2027 harus menjadi perhatian serius semua pihak. Legislator NasDem dari Dapil Jawa Timur II itu juga mengatakan bahwa pada momen Nataru mobilitas masyarakat bakal meningkat. Di sisi lain, [&#8230;]",
-   "fetched_at": "2026-12-18T15:03:30+07:00",
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Kementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi",
+   "link": "https://www.cnnindonesia.com/nasional/20261218172156-25-1440606/kementerian-pu-tangani-longsor-jalan-dan-lereng-rel-di-sukabumi",
+   "pubDate": "Fri, 18 Dec 2026 17:52:51 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/18/kementerian-pu-1797589691344_169.jpeg?w=360&amp;q=90\"/> Menteri Dody menyatakan Kementerian PU bersiap siaga menangani banjir dan longsor pada musim hujan akhir tahun ini.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
    "categories": [
     "bencana",
     "pemerintahan"
    ],
-   "content_status": "full",
-   "content_chars": 2469,
-   "content": "JAKARTA (18 Desember): Anggota Komisi VIII DPR RI dari Fraksi Partai NasDem Dini Rahmania mengingatkan kemunculan bencana hidrometeorologi di sejumlah daerah menjelang Natal dan Tahun Baru (Nataru) 2027 harus menjadi perhatian serius semua pihak.\n\nLegislator NasDem dari Dapil Jawa Timur II itu juga mengatakan bahwa pada momen Nataru mobilitas masyarakat bakal meningkat. Di sisi lain, peringatan BMKG mengenai 16 provinsi dengan kategori Siaga pada periode 17–23 Desember 2026 harus segera ditindaklanjuti dengan langkah konkret.\n\n“Jangan sampai pemerintah baru bergerak setelah bencana terjadi dan menimbulkan korban jiwa,” ungkap Dini dalam keterangannya di Jakarta, Jumat (18/12/2026).\n\nLebih jauh Dini menerangkan, berdasarkan laporan BNPB per 15 Desember 2026, ada sejumlah daerah telah mengalami bencana hidrometeorologi, di antaranya Kabupaten Tangerang, Banten, dengan 1.140 jiwa terdampak, Kabupaten Bandung, Jawa Barat sebanyak 799 jiwa, dan Kabupaten Landak, Kalimantan Barat sebanyak 411 jiwa.\n\nDini menyampaikan belasungkawa kepada keluarga korban banjir bandang di Kabupaten Bangli, Bali, serta keprihatinan kepada seluruh masyarakat yang terdampak banjir dan tanah longsor di berbagai wilayah Indonesia.\n\nMenurutnya, Komisi VIII DPR pun telah mendesak penguatan sistem peringatan dini dan kesiapsiagaan pemerintah daerah. Pemetaan 70 kabupaten/kota rawan bencana oleh BNPB menjelang Nataru, kata dia, harus diikuti dengan kesiapan personel, peralatan evakuasi, cadangan logistik.\n\nDia pun meminta agar dibangun posko siaga 24 jam, khususnya di kawasan wisata, jalur transportasi, dan permukiman rawan bencana.\n\nSelain itu, dia juga menekankan agar percepatan realisasi anggaran Badan Nasional Penanggulangan Bencana (BNPB) memberikan manfaat nyata bagi masyarakat. Penggunaan Dana Siap Pakai (DSP) harus dikelola secara transparan dan akuntabel.\n\n“Jangan sampai penanganan masyarakat terdampak bencana terhambat oleh persoalan administrasi maupun koordinasi,” tukasnya.\n\nDia juga mengimbau masyarakat yang akan melakukan perjalanan selama Nataru untuk selalu memantau informasi resmi BMKG dan BPBD/BNPB serta mematuhi arahan petugas di lapangan.\n\nKomisi VIII DPR RI, kata dia, akan terus mengawal kesiapan BNPB dalam menghadapi potensi bencana menjelang Nataru.\n\n“Kita ingin masyarakat dapat merayakan Natal dan menyambut Tahun Baru dengan aman, nyaman, dan penuh sukacita. Keselamatan masyarakat harus menjadi prioritas utama,” pungkas Dini. (najib/*)"
+   "content_status": "partial",
+   "content_chars": 226,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/18/kementerian-pu-1797589691344_169.jpeg?w=360&amp;q=90\"/> Menteri Dody menyatakan Kementerian PU bersiap siaga menangani banjir dan longsor pada musim hujan akhir tahun ini."
   },
   {
-   "source": "beritajatim",
-   "getter": "auto",
-   "title": "Banjir Putus Jalan Nasional di Sidorejo Madiun, Bus Terjebak Hampir Dua Jam",
-   "link": "https://beritajatim.com/banjir-putus-jalan-nasional-di-sidorejo-madiun-bus-terjebak-hampir-dua-jam",
-   "pubDate": "Fri, 18 Dec 2026 14:42:12 +0000",
-   "description": "<a href=\"https://beritajatim.com/banjir-putus-jalan-nasional-di-sidorejo-madiun-bus-terjebak-hampir-dua-jam\" title=\"Banjir Putus Jalan Nasional di Sidorejo Madiun, Bus Terjebak Hampir Dua Jam\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261218103.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async",
-   "fetched_at": "2026-12-18T15:00:36+07:00",
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "FOTO: Banjir Melanda Kota Padang dan Padang Pariaman",
+   "link": "https://www.cnnindonesia.com/nasional/20261218133224-22-1440458/foto-banjir-melanda-kota-padang-dan-padang-pariaman",
+   "pubDate": "Fri, 18 Dec 2026 17:05:42 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/18/banjir-melanda-padang-pariaman-1797575132327_169.jpeg?w=360&amp;q=90\"/> Pemkab Padang Pariaman mencatat banjir yang terjadi sejak Kamis (17/12) tersebut melanda 17 nagari di delapan kecamatan.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 500,
-   "content": "<a href=\"https://beritajatim.com/banjir-putus-jalan-nasional-di-sidorejo-madiun-bus-terjebak-hampir-dua-jam\" title=\"Banjir Putus Jalan Nasional di Sidorejo Madiun, Bus Terjebak Hampir Dua Jam\" rel=\"nofollow\"><img width=\"900\" height=\"600\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261218103.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async"
+   "content_chars": 247,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/18/banjir-melanda-padang-pariaman-1797575132327_169.jpeg?w=360&amp;q=90\"/> Pemkab Padang Pariaman mencatat banjir yang terjadi sejak Kamis (17/12) tersebut melanda 17 nagari di delapan kecamatan."
   },
   {
-   "source": "beritajatim",
-   "getter": "auto",
-   "title": "Dihantam Rumpun Bambu saat Banjir, Jembatan Garuda di Ponorogo Hanyut",
-   "link": "https://beritajatim.com/dihantam-rumpun-bambu-saat-banjir-jembatan-garuda-di-ponorogo-hanyut",
-   "pubDate": "Fri, 18 Dec 2026 14:09:47 +0000",
-   "description": "<a href=\"https://beritajatim.com/dihantam-rumpun-bambu-saat-banjir-jembatan-garuda-di-ponorogo-hanyut\" title=\"Dihantam Rumpun Bambu saat Banjir, Jembatan Garuda di Ponorogo Hanyut\" rel=\"nofollow\"><img width=\"900\" height=\"593\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261218102.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"ht",
-   "fetched_at": "2026-12-18T15:00:36+07:00",
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Gempa Magnitudo 6.8 Guncang Sabu Raijua NTT, Tak Berpotensi Tsunami",
+   "link": "https://www.cnnindonesia.com/nasional/20261218145015-20-1440506/gempa-magnitudo-68-guncang-sabu-raijua-ntt-tak-berpotensi-tsunami",
+   "pubDate": "Fri, 18 Dec 2026 14:55:11 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2019/09/26/a7bc2fac-ba19-4a7b-b150-ed6164a2abd5_169.jpeg?w=360&amp;q=90\"/> Gempa magnitudo 6.8 mengguncang Sabu Raijua, NTT. Pusat gempa berada 102 km Barat Laut dengan kedalaman 98 km. Tidak berpotensi tsunami.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
+   "categories": [
+    "bencana",
+    "hukum-kriminal"
+   ],
+   "content_status": "partial",
+   "content_chars": 255,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2019/09/26/a7bc2fac-ba19-4a7b-b150-ed6164a2abd5_169.jpeg?w=360&amp;q=90\"/> Gempa magnitudo 6.8 mengguncang Sabu Raijua, NTT. Pusat gempa berada 102 km Barat Laut dengan kedalaman 98 km. Tidak berpotensi tsunami."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Banjir Menerjang Sumbar: 579 Dievakuasi, 1 Orang Meninggal",
+   "link": "https://www.cnnindonesia.com/nasional/20261218083220-20-1440291/banjir-menerjang-sumbar-579-dievakuasi-1-orang-meninggal",
+   "pubDate": "Fri, 18 Dec 2026 08:55:19 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/08/simulasi-kebencanaan-di-jakarta-selatan-1796705324330_169.jpeg?w=360&amp;q=90\"/> Hujan yang terjadi pada 17 Desember menyebabkan banjir di sejumlah kota dan kabupaten di Provinsi Sumatera Barat. Banjir ini membuat ratusan orang dievakuasi.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 500,
-   "content": "<a href=\"https://beritajatim.com/dihantam-rumpun-bambu-saat-banjir-jembatan-garuda-di-ponorogo-hanyut\" title=\"Dihantam Rumpun Bambu saat Banjir, Jembatan Garuda di Ponorogo Hanyut\" rel=\"nofollow\"><img width=\"900\" height=\"593\" src=\"https://beritajatim.com/wp-content/uploads/2026/12/foto-media20261218102.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Foto BeritaJatim.com\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"ht"
+   "content_chars": 294,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/08/simulasi-kebencanaan-di-jakarta-selatan-1796705324330_169.jpeg?w=360&amp;q=90\"/> Hujan yang terjadi pada 17 Desember menyebabkan banjir di sejumlah kota dan kabupaten di Provinsi Sumatera Barat. Banjir ini membuat ratusan orang dievakuasi."
   },
   {
-   "source": "republika",
-   "getter": "auto",
-   "title": "Banjir Kepung Permukiman di Padang dan Padang Pariaman, Ribuan Warga Mengungsi",
-   "link": "https://visual.republika.co.id/berita/tq8ueq375/banjir-kepung-permukiman-di-padang-dan-padang-pariaman-ribuan-warga-mengungsi",
-   "pubDate": "Fri, 18 Dec 2026 20:49:38 +0700",
-   "description": "PADANG --&nbsp;Banjir merendam sejumlah permukiman di Kota Padang dan Kabupaten Padang Pariaman, Sumatera Barat, sejak Kamis (17/12/2026). Di Kota Padang, BPBD mencatat sebanyak 455 warga telah dievakuasi dan 169...",
-   "fetched_at": "2026-12-18T15:00:07+07:00",
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "FOTO: Jalan Longsor Dipicu Hujan Lebat di Cilangkap Depok",
+   "link": "https://www.cnnindonesia.com/nasional/20261217180304-22-1440152/foto-jalan-longsor-dipicu-hujan-lebat-di-cilangkap-depok",
+   "pubDate": "Thu, 17 Dec 2026 21:40:07 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/17/jalan-longsor-di-cilangkap-depok-1797502955233_169.jpeg?w=360&amp;q=90\"/> Longsor terjadi di Jalan Kampung Nyencle di Cilangkap, Tapos, Depok. Akses terputus total dan menyisakan tebing curam di bantaran Kali Baru.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
    "categories": [
     "bencana"
    ],
    "content_status": "partial",
-   "content_chars": 215,
-   "content": "PADANG --&nbsp;Banjir merendam sejumlah permukiman di Kota Padang dan Kabupaten Padang Pariaman, Sumatera Barat, sejak Kamis (17/12/2026). Di Kota Padang, BPBD mencatat sebanyak 455 warga telah dievakuasi dan 169..."
+   "content_chars": 269,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/17/jalan-longsor-di-cilangkap-depok-1797502955233_169.jpeg?w=360&amp;q=90\"/> Longsor terjadi di Jalan Kampung Nyencle di Cilangkap, Tapos, Depok. Akses terputus total dan menyisakan tebing curam di bantaran Kali Baru."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Tebing Kali Nyencle Depok Longsor, Puluhan Rumah Terdampak",
+   "link": "https://www.cnnindonesia.com/nasional/20261217195008-20-1440197/tebing-kali-nyencle-depok-longsor-puluhan-rumah-terdampak",
+   "pubDate": "Thu, 17 Dec 2026 20:58:06 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/17/jalan-longsor-di-cilangkap-depok-1797502955356_169.jpeg?w=360&amp;q=90\"/> Longsor tebing bantaran Kali Nyencle di Depok akibat hujan deras, puluhan rumah terdampak. Tidak ada korban jiwa. Penanganan darurat sedang dilakukan.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 279,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/17/jalan-longsor-di-cilangkap-depok-1797502955356_169.jpeg?w=360&amp;q=90\"/> Longsor tebing bantaran Kali Nyencle di Depok akibat hujan deras, puluhan rumah terdampak. Tidak ada korban jiwa. Penanganan darurat sedang dilakukan."
+  },
+  {
+   "source": "detik",
+   "getter": "getter1",
+   "title": "Gempa M 7,2 Guncang Hokkaido, Jepang Keluarkan Peringatan Megaquake",
+   "link": "https://news.detik.com/internasional/d-8804610/gempa-m-7-2-guncang-hokkaido-jepang-keluarkan-peringatan-megaquake",
+   "pubDate": "Sat, 19 Dec 2026 02:23:05 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/06/08/ilustrasi-gempa-1780909642348_169.jpeg?w=360&q=90\"/> Gempa magnitudo 7,2 mengguncang lepas pantai Hokkaido, Jepang. Badan Meteorologi Jepang mengeluarkan peringatan potensi megaquake.",
+   "fetched_at": "2026-12-18T19:40:33+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 254,
+   "content": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/06/08/ilustrasi-gempa-1780909642348_169.jpeg?w=360&q=90\"/> Gempa magnitudo 7,2 mengguncang lepas pantai Hokkaido, Jepang. Badan Meteorologi Jepang mengeluarkan peringatan potensi megaquake."
+  },
+  {
+   "source": "detik",
+   "getter": "getter1",
+   "title": "Mendagri: 21 Sabo Dam Dibangun di Tanah Datar, Lindungi Warga dari Banjir Bandang",
+   "link": "https://news.detik.com/berita/d-8804598/mendagri-21-sabo-dam-dibangun-di-tanah-datar-lindungi-warga-dari-banjir-bandang",
+   "pubDate": "Sat, 19 Dec 2026 00:26:42 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/19/mendagri-tito-karnavian-saat-meninjau-sabo-dam-batang-malana-di-nagari-sungai-jambu-kecamatan-pariangan-kabupaten-tanah-datar--1797614782677_169.jpeg?w=360&q=90\"/> Mendagri Tito Karnavian mengungkapkan tiga sabo dam di Sungai Batang Malana beroperasi untuk mengurangi risiko banjir. Target 21 sabo dam rampung 2027.",
+   "fetched_at": "2026-12-18T19:40:33+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 386,
+   "content": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/19/mendagri-tito-karnavian-saat-meninjau-sabo-dam-batang-malana-di-nagari-sungai-jambu-kecamatan-pariangan-kabupaten-tanah-datar--1797614782677_169.jpeg?w=360&q=90\"/> Mendagri Tito Karnavian mengungkapkan tiga sabo dam di Sungai Batang Malana beroperasi untuk mengurangi risiko banjir. Target 21 sabo dam rampung 2027."
+  },
+  {
+   "source": "detik",
+   "getter": "getter1",
+   "title": "18 Orang Tewas Akibat Badai di Gaza, 500 Ribu Pengungsi Terdampak",
+   "link": "https://news.detik.com/internasional/d-8803995/18-orang-tewas-akibat-badai-di-gaza-500-ribu-pengungsi-terdampak",
+   "pubDate": "Fri, 18 Dec 2026 16:05:08 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/08/tenda-tenda-pengungsi-palestina-di-kota-gaza-1796722449323_169.jpeg?w=360&q=90\"/> Sedikitnya 18 warga Palestina di Jalur Gaza meninggal dunia akibat badai musim dingin yang terus melanda wilayah tersebut.",
+   "fetched_at": "2026-12-18T19:40:33+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 275,
+   "content": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/08/tenda-tenda-pengungsi-palestina-di-kota-gaza-1796722449323_169.jpeg?w=360&q=90\"/> Sedikitnya 18 warga Palestina di Jalur Gaza meninggal dunia akibat badai musim dingin yang terus melanda wilayah tersebut."
   }
  ]
 }

@@ -1,23 +1,114 @@
 {
- "updated_at": "2026-12-19T01:40:49+07:00",
+ "updated_at": "2026-12-19T05:37:09+07:00",
  "category": "kebakaran",
- "count": 1,
+ "count": 7,
  "articles": [
   {
-   "source": "kemhan",
-   "getter": "auto",
-   "title": "Tinjau Yonif TP 830/Isen Mulang di Palangka Raya, Menhan Tegaskan Peran Ganda Satuan sebagai Garda Kedaulatan dan Penggerak Pembangunan Wilayah",
-   "link": "https://www.kemhan.go.id/2026/12/15/tinjau-yonif-tp-830-isen-mulang-di-palangka-raya-menhan-tegaskan-peran-ganda-satuan-sebagai-garda-kedaulatan-dan-penggerak-pembangunan-wilayah.html",
-   "pubDate": "Tue, 15 Dec 2026 14:21:57 +0000",
-   "description": "Palangka Raya, Kalteng — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin melanjutkan rangkaian kunjungan kerjanya di Provinsi Kalimantan Tengah...",
-   "fetched_at": "2026-12-18T15:03:49+07:00",
+   "source": "antara",
+   "getter": "getter2",
+   "title": "Gulkarmat Jaktim dibantu TNI padamkan 10 rumah terbakar di Kramat Jati",
+   "link": "https://www.antaranews.com/berita/5928353/gulkarmat-jaktim-dibantu-tni-padamkan-10-rumah-terbakar-di-kramat-jati",
+   "pubDate": "Sat, 19 Dec 2026 01:39:02 +0700",
+   "description": "<img src=\"https://img.antaranews.com/cache/800x533/2026/11/16/InShot_20261116_142416606_1.jpg\" align=\"left\" border=\"0\" />Suku Dinas Penanggulangan Kebakaran dan Penyelamatan (Gulkarmat) Jakarta Timur dengan bantuan TNI Angkatan Darat (AD) ...",
+   "fetched_at": "2026-12-18T19:40:36+07:00",
    "categories": [
+    "kebakaran"
+   ],
+   "content_status": "full",
+   "content_chars": 1875,
+   "content": "Gulkarmat Jaktim dibantu TNI padamkan 10 rumah terbakar di Kramat Jati\n\nJakarta (ANTARA) - Suku Dinas Penanggulangan Kebakaran dan Penyelamatan (Gulkarmat) Jakarta Timur dengan bantuan TNI Angkatan Darat (AD) berhasil memadamkan kebakaran yang melanda 10 rumah di Kelurahan Kramat Jati, Kecamatan Kramat Jati, Jumat (18/12) malam.\n\nSudin Gulkarmat Jakarta Timur mengerahkan 17 unit armada dan 85 personel dengan dukungan armada tangki air TNI AD hingga operasi pemadaman dinyatakan selesai pada pukul 23.11 WIB.\n\n“Sebanyak 30 jiwa terselamatkan dari kejadian ini. Penyebab dan kerugian masih diselidiki oleh pihak berwenang,” demikian keterangan Sudin Gulkarmat Jakarta Timur melalui akun Instagram resminya, Jumat.\n\nBerdasarkan kronologi kejadian, kebakaran bermula dari sebuah rumah kosong ketika warga mencium bau kabel terbakar.\n\nWarga kemudian menghubungi pemilik rumah untuk membuka paksa pintu bangunan tersebut. Namun, api telanjur membesar dari bagian belakang rumah hingga merambat ke bangunan di sekitarnya.\n\nSudin Gulkarmat Jakarta Timur menerima laporan kebakaran pada pukul 20.16 WIB dan langsung mengerahkan petugas ke lokasi kejadian.\n\nSetelah lebih dari satu jam melakukan pemadaman, petugas berhasil melokalisasi api sebelum melanjutkan proses pendinginan.\n\nSudin Gulkarmat Jakarta Timur mengimbau masyarakat segera menghubungi layanan Jakarta Siaga 112 atau pusat panggilan pemadam kebakaran apabila menghadapi kondisi darurat agar mendapat penanganan secara cepat, tepat dan aman oleh petugas terlatih.\n\nDilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA.\n\nSebanyak 30 jiwa terselamatkan dari kejadian ini. Penyebab dan kerugian masih diselidiki oleh pihak berwenang\n\nDapatkan Berita Terkini khusus untuk anda dengan mengaktifkan notifikasi Antaranews.com"
+  },
+  {
+   "source": "liputan6",
+   "getter": "getter2",
+   "title": "Detik-Detik Balon Udara Terbakar di Cengkareng, 1 Orang jadi Korban",
+   "link": "https://www.liputan6.com/news/read/8356635/detik-detik-balon-udara-terbakar-di-cengkareng-1-orang-jadi-korban",
+   "pubDate": "Fri, 18 Dec 2026 15:37:52 +0700",
+   "description": "Ternyata ini pemicu kebakaran.",
+   "fetched_at": "2026-12-18T19:40:35+07:00",
+   "categories": [
+    "kebakaran"
+   ],
+   "content_status": "partial",
+   "content_chars": 30,
+   "content": "Ternyata ini pemicu kebakaran."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Kapolri Perkuat Pencegahan Karhutla, Target Zero Kebakaran pada 2027",
+   "link": "https://www.cnnindonesia.com/nasional/20261218214838-12-1440709/kapolri-perkuat-pencegahan-karhutla-target-zero-kebakaran-pada-2027",
+   "pubDate": "Sat, 19 Dec 2026 00:30:14 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/10/19/karhutla-masih-landa-empat-gunung-jatim-1792396157764_169.jpeg?w=360&amp;q=90\"/> Kapolri Jenderal Suyudi Ario Seto memperkuat pencegahan karhutla menjelang 2027. Kerja sama lintas sektor diharapkan capai target zero karhutla.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
+   "categories": [
+    "kebakaran"
+   ],
+   "content_status": "partial",
+   "content_chars": 280,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/10/19/karhutla-masih-landa-empat-gunung-jatim-1792396157764_169.jpeg?w=360&amp;q=90\"/> Kapolri Jenderal Suyudi Ario Seto memperkuat pencegahan karhutla menjelang 2027. Kerja sama lintas sektor diharapkan capai target zero karhutla."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "FOTO: Kebakaran Pasar Porong Sidoarjo",
+   "link": "https://www.cnnindonesia.com/nasional/20261218132547-22-1440448/foto-kebakaran-pasar-porong-sidoarjo",
+   "pubDate": "Fri, 18 Dec 2026 16:20:51 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/18/kebakaran-pasar-porong-sidoarjo-1797574195717_169.jpeg?w=360&amp;q=90\"/> Kebakaran Pasar Porong, Sidoarjo, terjadi pada Kamis malam kemarin, menghanguskan 100 lapak milik 30 pedagang.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
+   "categories": [
+    "kebakaran"
+   ],
+   "content_status": "partial",
+   "content_chars": 238,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/18/kebakaran-pasar-porong-sidoarjo-1797574195717_169.jpeg?w=360&amp;q=90\"/> Kebakaran Pasar Porong, Sidoarjo, terjadi pada Kamis malam kemarin, menghanguskan 100 lapak milik 30 pedagang."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Pasar Porong Sidioarjo Kebakaran, Api Diduga dari Sampah Terbakar",
+   "link": "https://www.cnnindonesia.com/nasional/20261218062329-20-1440263/pasar-porong-sidioarjo-kebakaran-api-diduga-dari-sampah-terbakar",
+   "pubDate": "Fri, 18 Dec 2026 06:55:02 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-kebakaran_169.jpeg?w=360&amp;q=90\"/> Kebakaran melanda Pasar Porong, Sidoarjo, akibat api yang diduga berasal dari tempat pembuangan sampah. Enam unit pemadam dikerahkan untuk memadamkan api.",
+   "fetched_at": "2026-12-18T19:40:34+07:00",
+   "categories": [
+    "kebakaran"
+   ],
+   "content_status": "partial",
+   "content_chars": 256,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-kebakaran_169.jpeg?w=360&amp;q=90\"/> Kebakaran melanda Pasar Porong, Sidoarjo, akibat api yang diduga berasal dari tempat pembuangan sampah. Enam unit pemadam dikerahkan untuk memadamkan api."
+  },
+  {
+   "source": "detik",
+   "getter": "getter1",
+   "title": "Menteri LH Apresiasi Mitigasi Polri dan Semangat Gotong Royong Cegah Karhutla",
+   "link": "https://news.detik.com/berita/d-8804350/menteri-lh-apresiasi-mitigasi-polri-dan-semangat-gotong-royong-cegah-karhutla",
+   "pubDate": "Fri, 18 Dec 2026 19:50:45 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/18/menteri-lingkungan-hidup-jumhur-hidayat-1797598093568_169.jpeg?w=360&q=90\"/> Menteri LH Jumhur Hidayat apresiasi Polri dalam penanganan karhutla 2026. Ia menekankan pentingnya gotong royong dan langkah preventif untuk melindungi gambut.",
+   "fetched_at": "2026-12-18T19:40:33+07:00",
+   "categories": [
+    "hukum-kriminal",
     "kebakaran",
     "pemerintahan"
    ],
-   "content_status": "full",
-   "content_chars": 3098,
-   "content": "Palangka Raya, Kalteng — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin melanjutkan rangkaian kunjungan kerjanya di Provinsi Kalimantan Tengah dengan meninjau pangkalan Batalyon Infanteri Teritorial Pembangunan (Yonif TP) 830/Isen Mulang (IM) di Kota Palangka Raya, Selasa (15/12/2026).\n\nPeninjauan tersebut dilakukan untuk melihat secara langsung kondisi pangkalan serta memastikan kesiapan operasional satuan dalam menjalankan tugas dan tanggung jawabnya. Kunjungan ini sekaligus menjadi bagian dari upaya memperkuat koordinasi dan sinergi antara TNI dan pemerintah daerah dalam mendukung stabilitas keamanan serta percepatan pembangunan di wilayah Kalimantan Tengah.\n\nDi awal pertemuan, Menhan melakukan pertemuan dengan Wakil Wali Kota Palangka Raya M. Zaini. Dalam pertemuan tersebut, Menhan menjelaskan bahwa pembentukan dan kehadiran Yonif TP di seluruh wilayah Indonesia merupakan amanat konstitusi sebagai bagian integral dari pembangunan wilayah dan penguatan ketahanan nasional bersama rakyat.\n\nPada kesempatan yang sama, Wakil Wali Kota Palangka Raya M. Zaini menyampaikan apresiasi tinggi atas dukungan dan kontribusi nyata Yonif TP 830/IM di tengah masyarakat, khususnya dalam membantu penanganan kebakaran hutan dan lahan (karhutla) serta mendukung berbagai program sosial kemasyarakatan di bidang pendidikan, peternakan, dan pertanian.\n\nSejalan dengan hal tersebut, Menhan Sjafrie juga menekankan pentingnya peran satuan dalam membangun kedekatan dengan masyarakat. Hal itu disampaikannya setelah menerima paparan Komandan Yonif TP 830/IM mengenai kondisi satuan, yang dilanjutkan dengan pengarahan kepada seluruh prajurit. Menhan mengapresiasi semangat yang ditunjukkan para prajurit dan mendorong agar semangat tersebut terus dipelihara melalui peningkatan prestasi yang unggul, serta penguatan sinergi dengan pemerintah daerah, Polri, dan seluruh elemen masyarakat.\n\n“Rakyat Indonesia adalah sumber dari segala sesuatu yang membuat kalian bisa berdiri di sini sebagai prajurit TNI. Oleh karena itu, buktikan pengabdian kalian dengan membalas jasa rakyat, tidak menyakiti hati rakyat, serta menjaga kehormatan satuan melalui pengamalan Sapta Marga, Sumpah Prajurit, dan Delapan Wajib TNI,” tegas Menhan di hadapan prajurit Yonif TP 830/IM.\n\nMenhan juga mengingatkan bahwa prajurit Yonif TP 830/IM mengemban peran strategis sebagai prajurit infanteri tempur yang siap menjaga kedaulatan NKRI, sekaligus sebagai prajurit pembangunan yang berada di jalur ekonomi padat untuk membantu mengatasi kesulitan warga serta mengantisipasi ancaman bencana alam maupun gangguan keamanan di wilayah Palangka Raya.\n\nDalam rangkaian kunjungan tersebut, Menhan Sjafrie juga menyempatkan diri untuk bertemu dan menyapa anak-anak Sekolah Rakyat di Kota Palangka Raya. Kehadiran Menhan tersebut disambut hangat oleh para siswa.\n\nTurut mendampingi Menhan dalam kunjungan kerja ini Wakil Menteri Pertahanan Bidang Logistik, Industri Pertahanan, dan Teknologi, Plt. Sekretaris Jenderal Kemhan, Pangdam XXII/Tambun Bungai, serta Asisten Logistik Kasad. (Biro Infohan Setjen Kemhan)"
+   "content_status": "partial",
+   "content_chars": 307,
+   "content": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/18/menteri-lingkungan-hidup-jumhur-hidayat-1797598093568_169.jpeg?w=360&q=90\"/> Menteri LH Jumhur Hidayat apresiasi Polri dalam penanganan karhutla 2026. Ia menekankan pentingnya gotong royong dan langkah preventif untuk melindungi gambut."
+  },
+  {
+   "source": "detik",
+   "getter": "getter1",
+   "title": "Menhut Apresiasi Langkah Kapolri Perkuat Pencegahan Karhutla 2027",
+   "link": "https://news.detik.com/berita/d-8803942/menhut-apresiasi-langkah-kapolri-perkuat-pencegahan-karhutla-2027",
+   "pubDate": "Fri, 18 Dec 2026 15:44:59 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/18/menhut-raja-juli-antoni-mengapresiasi-kapolri-jenderal-suyudi-ario-seto-dalam-pencegahan-kebakaran-hutan-dan-lahan-karhutla-vi-1797583470603.jpeg?w=360&q=90\"/> Menhut Raja Juli Antoni mengapresiasi Kapolri Jenderal Suyudi Ario Seto dalam pencegahan kebakaran hutan dan lahan (karhutla) via pendekatan spatio-temporal.",
+   "fetched_at": "2026-12-18T19:40:33+07:00",
+   "categories": [
+    "kebakaran"
+   ],
+   "content_status": "partial",
+   "content_chars": 388,
+   "content": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/18/menhut-raja-juli-antoni-mengapresiasi-kapolri-jenderal-suyudi-ario-seto-dalam-pencegahan-kebakaran-hutan-dan-lahan-karhutla-vi-1797583470603.jpeg?w=360&q=90\"/> Menhut Raja Juli Antoni mengapresiasi Kapolri Jenderal Suyudi Ario Seto dalam pencegahan kebakaran hutan dan lahan (karhutla) via pendekatan spatio-temporal."
   }
  ]
 }
