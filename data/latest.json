@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T05:37:09+07:00",
+ "updated_at": "2026-12-19T08:51:22+07:00",
  "count": 100,
  "articles": [
   {
@@ -1061,9 +1061,11 @@
    "pubDate": "Fri, 18 Dec 2026 16:33:19 +0700",
    "description": "Ditemukan bekas jelaga atau residu tembakan di tangan kanan korban.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 67
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "full",
+   "content_chars": 1834
   },
   {
    "source": "liputan6",
@@ -1076,8 +1078,8 @@
    "categories": [
     "kebakaran"
    ],
-   "content_status": "partial",
-   "content_chars": 30
+   "content_status": "full",
+   "content_chars": 2364
   },
   {
    "source": "liputan6",
@@ -1088,8 +1090,8 @@
    "description": "Korban S diketahui pemilik showroom mobil sport.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 48
+   "content_status": "full",
+   "content_chars": 1714
   },
   {
    "source": "liputan6",
@@ -1099,9 +1101,11 @@
    "pubDate": "Fri, 18 Dec 2026 14:57:27 +0700",
    "description": "Dukungan dari orang-orang di sekitar juga dapat menentukan keberanian korban untuk mencari pertolongan.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 103
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 4950
   },
   {
    "source": "liputan6",
@@ -1111,9 +1115,13 @@
    "pubDate": "Fri, 18 Dec 2026 14:37:41 +0700",
    "description": "Karea putusan pengadilan bersifat final dan mengikat, mau tidak mau harus dianggap benar dan dihormati.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 103
+   "categories": [
+    "hukum-kriminal",
+    "korupsi",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3496
   },
   {
    "source": "liputan6",
@@ -1123,9 +1131,12 @@
    "pubDate": "Fri, 18 Dec 2026 14:09:26 +0700",
    "description": "Sudah 6 jenderal dan 3 perwira menengah jadi tersangka makar.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 61
+   "categories": [
+    "hukum-kriminal",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3000
   },
   {
    "source": "liputan6",
@@ -1136,8 +1147,8 @@
    "description": "Kampung Nelayan Merah Putih masih menghadapi pekerjaan besar, mulai dari akses BBM subsidi hingga pembenahan tata niaga perikanan.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 130
+   "content_status": "full",
+   "content_chars": 4612
   },
   {
    "source": "liputan6",
@@ -1150,8 +1161,8 @@
    "categories": [
     "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 82
+   "content_status": "full",
+   "content_chars": 3229
   },
   {
    "source": "liputan6",
@@ -1162,8 +1173,8 @@
    "description": "Sempat batal masuk pesantren karena biaya, Raihan kini belajar coding dan membuat gim setelah menjalani pendidikan gratis di Sekolah Rakyat.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 140
+   "content_status": "full",
+   "content_chars": 4070
   },
   {
    "source": "liputan6",
@@ -1173,9 +1184,11 @@
    "pubDate": "Fri, 18 Dec 2026 13:51:45 +0700",
    "description": "Densus 88 sangat berharap kejadian tersebut tidak terjadi kembali dan menjadi perhatian semua pihak.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 100
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "full",
+   "content_chars": 3740
   },
   {
    "source": "liputan6",
@@ -1185,9 +1198,11 @@
    "pubDate": "Fri, 18 Dec 2026 13:12:34 +0700",
    "description": "Wapres Amran memastikan bantuan pangan dan alat dan mesin pertanian telah tiba di Papua.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 88
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3432
   },
   {
    "source": "liputan6",
@@ -1197,9 +1212,11 @@
    "pubDate": "Fri, 18 Dec 2026 12:59:09 +0700",
    "description": "Amran juga menyampaikan sejumlah program pembangunan di Papua tetap berjalan.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 77
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3416
   },
   {
    "source": "liputan6",
@@ -1209,9 +1226,11 @@
    "pubDate": "Fri, 18 Dec 2026 11:22:41 +0700",
    "description": "Mendagri juga menyebutkan jadwal libur Nataru agar kepala daerah siaga selama periode tersebut.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 95
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 2978
   },
   {
    "source": "liputan6",
@@ -1221,9 +1240,11 @@
    "pubDate": "Fri, 18 Dec 2026 10:18:16 +0700",
    "description": "Amran menegaskan pemerintah perlu mendengarkan aspirasi masyarakat Papua dan mengutamakan kebutuhan.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 100
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3458
   },
   {
    "source": "liputan6",
@@ -1236,8 +1257,8 @@
    "categories": [
     "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 500
+   "content_status": "full",
+   "content_chars": 8045
   },
   {
    "source": "liputan6",
@@ -1248,8 +1269,8 @@
    "description": "BMKG meminta masyarakat mewaspadai cuaca ekstrem dan gelombang tinggi.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 70
+   "content_status": "full",
+   "content_chars": 1822
   },
   {
    "source": "liputan6",
@@ -1259,9 +1280,11 @@
    "pubDate": "Fri, 18 Dec 2026 08:31:21 +0700",
    "description": "Amran tiba sekitar pukul 06.30 WIB bersama Menteri Dalam Negeri Tito Karnavian.",
    "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 79
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 2580
   },
   {
    "source": "liputan6",
@@ -1274,8 +1297,8 @@
    "categories": [
     "bencana"
    ],
-   "content_status": "partial",
-   "content_chars": 93
+   "content_status": "full",
+   "content_chars": 3431
   },
   {
    "source": "jawapos",
@@ -1286,8 +1309,8 @@
    "description": "Netflix mengumumkan Men of the Harem yang dibintangi Suzy dan Ji Chang-wook. Drama fantasi romantis ini mengangkat kisah kaisar perempuan dan lima pria di istana.",
    "fetched_at": "2026-12-18T19:40:34+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 162
+   "content_status": "full",
+   "content_chars": 2049
   },
   {
    "source": "cnnindonesia",
@@ -1300,8 +1323,8 @@
    "categories": [
     "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 264
+   "content_status": "full",
+   "content_chars": 4274
   }
  ]
 }
