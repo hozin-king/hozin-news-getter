@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-19T21:22:07+07:00",
+ "updated_at": "2026-12-20T01:02:42+07:00",
  "mode": "google",
  "translated": [
-  "c1b328af99dcab61",
-  "e473dc3dd6df60b1",
-  "a3019a1a438e4958",
-  "821fa97e2ee3cea3",
-  "2bc66e36cf3d7d02",
-  "9678d1ee0437689b",
-  "8aa41acfdda09599",
-  "f6536470d43b842f",
-  "45c333c69e31e7ec",
-  "fe882d8b42fdf76f"
+  "7fed71a89160809d",
+  "ca1a55d3abcf7508",
+  "e80bb4714903ffe4",
+  "d818ff3e998e653e",
+  "23fba1b2f9eefa3c",
+  "9b639820ffd0632e",
+  "a8a1ac2f097c192c",
+  "6ca8cf96659283bd",
+  "df6725d4d3b7d96f",
+  "0000e2cdc545baa9"
  ],
  "failed": [],
  "held_partial": 4133,
- "candidates": 27
+ "candidates": 17
 }
