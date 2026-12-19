@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-19T14:22:28+07:00",
+ "updated_at": "2026-12-19T21:22:07+07:00",
  "category": "bencana",
- "count": 17,
+ "count": 18,
  "articles": [
   {
    "source": "antara",
@@ -253,17 +253,34 @@
   {
    "source": "detik",
    "getter": "getter1",
+   "title": "Jalan Lembah Anai Kembali Bisa Dilalui, Aktivitas Warga Tanah Datar Pulih",
+   "link": "https://news.detik.com/berita/d-8804045/jalan-lembah-anai-kembali-bisa-dilalui-aktivitas-warga-tanah-datar-pulih",
+   "pubDate": "Fri, 18 Dec 2026 16:33:55 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/18/kemendagri-1797585937878_169.jpeg?w=360&q=90\"/> Pemulihan Lembah Anai di Tanah Datar, Sumatera Barat, berhasil. Jalan dan sungai kembali berfungsi, mendukung mobilitas dan aktivitas sosial ekonomi warga.",
+   "fetched_at": "2026-12-18T19:40:33+07:00",
+   "categories": [
+    "bencana",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3463,
+   "content": "Jalan Lembah Anai Kembali Bisa Dilalui, Aktivitas Warga Tanah Datar Pulih\n\nJalan di kawasan Lembah Anai, Kabupaten Tanah Datar, Sumatera Barat, yang sempat terputus akibat bencana hidrometeorologi pada November 2025, kini kembali bisa dilalui kendaraan. Pemulihan akses tersebut diharapkan mendukung mobilitas dan aktivitas sosial ekonomi masyarakat.\n\nKetua Satuan Tugas (Kasatgas) Percepatan Rehabilitasi dan Rekonstruksi (PRR) Pascabencana Sumatera Muhammad Tito Karnavian mengatakan kondisi tersebut jauh membaik dibandingkan saat dirinya mendampingi Presiden Prabowo Subianto meninjau lokasi saat baru dilanda bencana.\n\n\"Saya mendampingi Pak Presiden [Prabowo Subianto] berdiri di sini. Saat itu semua putus jalan, dan kemudian sungai, batu-batu, enggak bisa dilalui. Tapi kita lihat ini sekarang alhamdulillah sudah seperti ini, jalannya lancar, ya. Tempat kita berdiri ini yang dulunya putus, sekarang sudah dibangun,\" katanya dalam keterangan tertulis Jumat (18/12/2026)\n\nMenurut Tito, Tanah Datar menjadi salah satu prioritas pemulihan di Sumatera Barat karena termasuk wilayah dengan dampak bencana terberat. Penanganan dilakukan melalui sinergi kementerian/lembaga serta dukungan TNI dan Polri untuk mempercepat pemulihan infrastruktur yang dibutuhkan masyarakat.\n\n\"Saya hari ini merasa sangat bergembira karena jalan yang dulu putus total sekarang kita lihat sudah lancar semua. Saya terima kasih banyak kepada Kementerian PU terutama, semua TNI/Polri yang bergotong royong,\" ujarnya.\n\nSelain rekonstruksi jalan, penanganan kawasan juga mencakup normalisasi Sungai Batang Anai. Aliran sungai yang sempat melebar telah dikembalikan ke kondisi semula. Pemulihan jalan dan sungai tersebut menjadi bagian dari penanganan kawasan yang sebelumnya mengalami kerusakan parah.\n\nSementara itu, Bupati Tanah Datar, Eka Putra mengatakan, percepatan pemulihan di Lembah Anai telah membantu menghidupkan kembali aktivitas sosial masyarakat. Ia menegaskan, kawasan tersebut merupakan urat nadi kehidupan sosial ekonomi Tanah Datar sehingga pemulihan akses sangat dibutuhkan warga.\n\n\"Alhamdulillah gerak cepat dari Kasatgas PRR [Tito Karnavian] dan jajaran kementerian sehingga ini sudah begitu selesai dikunjungi Bapak Presiden [Prabowo Subianto], ini langsung dikerjakan,\" ungkap Eka.\n\nEka turut mengapresiasi dukungan lintas kementerian/lembaga dalam pemulihan daerahnya, termasuk keterlibatan Menteri Pekerjaan Umum, Dody Hanggodo serta Menteri Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan, Agus Harimurti Yudhoyono yang meninjau langsung penanganan di lapangan.\n\n\"Kami masyarakat Tanah Datar terima kasih yang tak terhingga kepada Bapak Presiden Prabowo, dan juga kepada Pak Kasatgas, dan juga pada Bapak Menteri, BNPB, Menteri PU, seluruh menteri-menteri yang masuk dalam Satgas bencana, kami mengucapkan terima kasih. Pak Menteri PU apalagi sering ke sini juga, ya, langsung turun ke lapangan, Pak Menko [Infrastruktur]. Alhamdulillah semua sesuai arahan Bapak Presiden, kabinetnya langsung turun tangan di sini di bawah Satgas, di bawah pimpinan Bapak Jenderal Tito,\" jelasnya.\n\nBerfungsinya kembali jalan di Lembah Anai menjadi kemajuan penting bagi masyarakat yang bergantung pada jalur tersebut. Bersama penanganan sungai, pemulihan ini mendukung warga kembali menjalankan aktivitas sehari-hari sekaligus melanjutkan penataan kehidupan pascabencana.\n\nTonton juga video \"Detik-detik Longsor Lembah Anai, Jalur Padang-Bukittinggi Putus Total!\""
+  },
+  {
+   "source": "detik",
+   "getter": "getter1",
    "title": "18 Orang Tewas Akibat Badai di Gaza, 500 Ribu Pengungsi Terdampak",
    "link": "https://news.detik.com/internasional/d-8803995/18-orang-tewas-akibat-badai-di-gaza-500-ribu-pengungsi-terdampak",
    "pubDate": "Fri, 18 Dec 2026 16:05:08 +0700",
    "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/08/tenda-tenda-pengungsi-palestina-di-kota-gaza-1796722449323_169.jpeg?w=360&q=90\"/> Sedikitnya 18 warga Palestina di Jalur Gaza meninggal dunia akibat badai musim dingin yang terus melanda wilayah tersebut.",
    "fetched_at": "2026-12-18T19:40:33+07:00",
    "categories": [
-    "bencana"
+    "bencana",
+    "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 275,
-   "content": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/08/tenda-tenda-pengungsi-palestina-di-kota-gaza-1796722449323_169.jpeg?w=360&q=90\"/> Sedikitnya 18 warga Palestina di Jalur Gaza meninggal dunia akibat badai musim dingin yang terus melanda wilayah tersebut."
+   "content_status": "full",
+   "content_chars": 3225,
+   "content": "18 Orang Tewas Akibat Badai di Gaza, 500 Ribu Pengungsi Terdampak\n\nSedikitnya 18 warga Palestina di Jalur Gaza meninggal dunia akibat badai musim dingin yang terus melanda wilayah tersebut. Badai tersebut menyebabkan lebih dari 160.000 tenda pengungsi terendam banjir atau mengalami kerusakan.\n\nBadan musim dingin yang melanda daerah kantong Palestina yang luluh lantak akibat perang ini, berdampak pada lebih dari setengah juta pengungsi.\n\nAngka tersebut, seperti dilansir Anadolu Agency, Jumat (18/12/2026), dilaporkan oleh Kantor Media Pemerintah Gaza per Kamis (17/12) waktu setempat.\n\nDisebutkan Kantor Media Pemerintah Gaza bahwa lebih dari 120.000 keluarga terdampak langsung oleh badai sejak 7 November lalu. Dilaporkan bahwa lebih dari 160.000 tenda, serta 1.600 tempat penampungan dan lokasi pengungsian, telah terendam banjir atau mengalami kerusakan.\n\nKantor Media Pemerintah Gaza mencatat setidaknya 18 kematian akibat badai dan runtuhnya bangunan yang telah rusak akibat pengeboman Israel.\n\nDilaporkan juga adanya 77 kasus bangunan tempat tinggal, sebagian bangunan atau dindingnya roboh. Lebih dari 700 lokasi yang terdampak belum dapat dijangkau oleh tim spesialis.\n\nTim penyelamat, menurut Kantor Media Pemerintah Gaza, telah menerima lebih dari 10.000 panggilan darurat sejak badai dimulai. Namun mereka hanya mampu merespons kurang dari 10 persen di antaranya karena kekurangan peralatan yang memadai.\n\nKomite Darurat Musim Dingin, yang dikelola oleh pemerintah Gaza, menyatakan bahwa 206 lokasi pengungsian di berbagai wilayah Jalur Gaza terdampak banjir dan meluapnya saluran air akibat curah hujan yang deras.\n\nKoordinator Persatuan Pemerintah Jalur Gaza, Husni Muhanna, mengatakan kepada Anadolu bahwa sebagian besar kamp pengungsian telah terendam banjir dan berubah menjadi genangan air hujan bercampur air saluran limbah.\n\nMuhanna menyebut tenda-tenda pengungsi tidak lagi layak ditinggali dan mendesak pengiriman segera 100.000 unit hunian sementara untuk menampung warga Palestina yang kehilangan tempat tinggal.\n\nDiungkapkan oleh Muhanna bahwa pemerintah Gaza kini hanya beroperasi dengan kapasitas maksimal 20 persen, setelah Israel menghancurkan sekitar 85 persen kendaraan dan alat berat milik mereka. Kelangkaan bahan bakar, suku cadang, dan perlengkapan pemeliharaan semakin menghambat upaya mereka.\n\nOtoritas Gaza memperingatkan bahwa lebih dari 4.700 bangunan di berbagai wilayah tersebut berisiko roboh, yang mengancam keselamatan ribuan orang. Mereka menyerukan intervensi internasional untuk membuka perbatasan dan mengizinkan masuknya bantuan kemanusiaan, alat berat, dan setidaknya 100.000 unit hunian sementara tanpa hambatan apa pun.\n\nLebih lanjut, Kantor Media Pemerintah Gaza menuding Dewan Perdamaian, yang dibentuk Presiden Amerika Serikat (AS) Donald Trump, gagal mewujudkan janji-janjinya menjadi tindakan kemanusiaan yang nyata.\n\nMereka mendesak komunitas internasional untuk segera bertindak, sembari memperingatkan bahwa pembatasan yang terus diberlakukan oleh Israel dan kelambanan Dewan Perdamaian dapat mengakibatkan jatuhnya lebih banyak korban setiap kali badai baru melanda.\n\nTonton juga video \"Kemewahan yang Tak Rakyat Palestina Punya Menurut Amnesty International\""
   }
  ]
 }
