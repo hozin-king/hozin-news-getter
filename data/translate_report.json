@@ -1,16 +1,8 @@
 {
- "updated_at": "2026-12-20T04:52:39+07:00",
+ "updated_at": "2026-12-20T07:23:34+07:00",
  "mode": "google",
- "translated": [
-  "f8b2898918d85367",
-  "5d4830e59dd8ca3a",
-  "f016d52e16be0e82",
-  "999c8cafdbc8569a",
-  "456e9e970a3f9e78",
-  "999c8cafdbc8569a",
-  "456e9e970a3f9e78"
- ],
+ "translated": [],
  "failed": [],
  "held_partial": 4135,
- "candidates": 7
+ "candidates": 0
 }
