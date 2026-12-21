@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T06:06:00+07:00",
+ "updated_at": "2026-12-21T11:02:40+07:00",
  "sumber_gagal": [
   "Lewatmana: kamera offline (endpoint /camvidurl kosong)",
   "Travoy: tidak terjangkau; kamera Jasa Marga tercover via BPJT",
@@ -14,20 +14,6 @@
    "logo": "https://raw.githubusercontent.com/hozin-king/hozin-news-getter/main/cctv/logos/pelindung.png",
    "kamera": [
     {
-     "nama": "CCTV  Pasteur JL DR DJUNJUNAN BTC 01",
-     "lokasi": "Kota Bandung",
-     "stream": "https://pelindung.bandung.go.id:3443/video/HIKSVISION/DrDjunjunanBTC.m3u8",
-     "lat": -6.892825,
-     "lon": 107.585245
-    },
-    {
-     "nama": "CCTV  Pasteur JL DR DJUNJUNAN BTC 02",
-     "lokasi": "Kota Bandung",
-     "stream": "https://pelindung.bandung.go.id:3443/video/HIKSVISION/DrDjunjunanBTCdua.m3u8",
-     "lat": -6.892825,
-     "lon": 107.585345
-    },
-    {
      "nama": "CCTV ALUN-ALUN 01 - BANCEUY",
      "lokasi": "Kota Bandung",
      "stream": "https://pelindung.bandung.go.id:3443/video/DAHUA/DepanTo.m3u8",
@@ -40,6 +26,20 @@
      "stream": "https://pelindung.bandung.go.id:3443/video/DAHUA/DepanTop.m3u8",
      "lat": -6.92109329535628,
      "lon": 107.60658220109161
+    },
+    {
+     "nama": "CCTV ANTAPANI-DEPAN BORMA 01",
+     "lokasi": "Kota Bandung",
+     "stream": "https://pelindung.bandung.go.id:3443/video/HIKSVISION/Ant.m3u8",
+     "lat": -6.912960492,
+     "lon": 107.6495927
+    },
+    {
+     "nama": "CCTV ANTAPANI-DEPAN BORMA 02",
+     "lokasi": "Kota Bandung",
+     "stream": "https://pelindung.bandung.go.id:3443/video/HIKSVISION/Antt.m3u8",
+     "lat": -6.912960492,
+     "lon": 107.6495927
     },
     {
      "nama": "CCTV BATAS KOTA 01",
