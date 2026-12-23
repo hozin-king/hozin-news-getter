@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:29:18Z",
+  "generated_at": "2026-12-23T21:53:53Z",
   "source": "SANS Internet Storm Center (DShield)",
   "source_url": "https://isc.sans.edu/",
   "window": "100 sumber penyerang teratas + 10 IP teratas 24 jam (SANS DShield)",
@@ -8,8 +8,8 @@
   "countries": [
     {
       "c": "US",
-      "n": 700981,
-      "ips": 33
+      "n": 881434,
+      "ips": 91
     },
     {
       "c": "ES",
@@ -18,72 +18,32 @@
     },
     {
       "c": "HK",
-      "n": 166559,
-      "ips": 7
+      "n": 165277,
+      "ips": 4
     },
     {
       "c": "SC",
-      "n": 109706,
-      "ips": 5
+      "n": 121285,
+      "ips": 6
     },
     {
       "c": "BG",
-      "n": 10649,
-      "ips": 26
-    },
-    {
-      "c": "GB",
-      "n": 3215,
-      "ips": 7
+      "n": 8153,
+      "ips": 1
     },
     {
       "c": "SG",
-      "n": 2387,
+      "n": 8037,
       "ips": 5
     },
     {
-      "c": "TR",
-      "n": 1750,
-      "ips": 4
-    },
-    {
-      "c": "NL",
-      "n": 1729,
-      "ips": 4
-    },
-    {
-      "c": "IR",
-      "n": 820,
-      "ips": 2
-    },
-    {
-      "c": "FR",
-      "n": 505,
+      "c": "RU",
+      "n": 7310,
       "ips": 1
     },
     {
-      "c": "PA",
-      "n": 450,
-      "ips": 1
-    },
-    {
-      "c": "KN",
-      "n": 443,
-      "ips": 1
-    },
-    {
-      "c": "NO",
-      "n": 439,
-      "ips": 1
-    },
-    {
-      "c": "UA",
-      "n": 430,
-      "ips": 1
-    },
-    {
-      "c": "RO",
-      "n": 396,
+      "c": "CN",
+      "n": 1482,
       "ips": 1
     }
   ]
