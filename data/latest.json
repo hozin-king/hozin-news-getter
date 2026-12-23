@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:59:11+07:00",
+ "updated_at": "2026-12-23T13:55:43+07:00",
  "count": 100,
  "articles": [
   {
@@ -1097,8 +1097,8 @@
    "description": "Kisah seorang ibu hamil asal Bengkulu Dwi yang merupakan salah satu kelompok prioritas penerima asupan Makan Bergizi Gratis (MBG).",
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 130
+   "content_status": "full",
+   "content_chars": 4288
   },
   {
    "source": "liputan6",
@@ -1108,9 +1108,11 @@
    "pubDate": "Tue, 22 Dec 2026 17:35:16 +0700",
    "description": "Kejagung menyerahkan uang Rp23,97 triliun ke kas negara dan lahan kawasan hutan seluas 445.416,80 hektare.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 106
+   "categories": [
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 2604
   },
   {
    "source": "liputan6",
@@ -1121,8 +1123,8 @@
    "description": "Kisah seorang lansia Parida yang selalu memastikan cucu nya tetap menerima asupan gizi melalui program Makan Bergizi Gratis (MBG).",
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 130
+   "content_status": "full",
+   "content_chars": 4492
   },
   {
    "source": "liputan6",
@@ -1135,8 +1137,8 @@
    "categories": [
     "hukum-kriminal"
    ],
-   "content_status": "partial",
-   "content_chars": 108
+   "content_status": "full",
+   "content_chars": 2608
   },
   {
    "source": "liputan6",
@@ -1147,8 +1149,8 @@
    "description": "Ibu hamil dan balita di OKI lebih sehat serta rutin ke posyandu sejak menerima program Makan Bergizi Gratis.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 108
+   "content_status": "full",
+   "content_chars": 3341
   },
   {
    "source": "liputan6",
@@ -1161,8 +1163,8 @@
    "categories": [
     "hukum-kriminal"
    ],
-   "content_status": "partial",
-   "content_chars": 80
+   "content_status": "full",
+   "content_chars": 2866
   },
   {
    "source": "liputan6",
@@ -1175,8 +1177,8 @@
    "categories": [
     "bencana"
    ],
-   "content_status": "partial",
-   "content_chars": 97
+   "content_status": "full",
+   "content_chars": 1303
   },
   {
    "source": "liputan6",
@@ -1187,8 +1189,8 @@
    "description": "Sudaryono sidak SPPG Pematang Sulur 1 di Jambi. Ia menegaskan dapur MBG tanpa Sertifikat Laik Higiene Sanitasi (SLHS) tidak boleh beroperasi.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 141
+   "content_status": "full",
+   "content_chars": 3946
   },
   {
    "source": "liputan6",
@@ -1198,9 +1200,11 @@
    "pubDate": "Tue, 22 Dec 2026 16:43:14 +0700",
    "description": "Hotman menyinggung janji Jampidum untuk mengawasi penyusunan dakwaan dalam rapat bersama Komisi III DPR RI.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 107
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "full",
+   "content_chars": 3885
   },
   {
    "source": "liputan6",
@@ -1211,10 +1215,12 @@
    "description": "Majelis hakim terlebih dahulu membeberkan empat hal yang meringankan hukuman Yaqut.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [
-    "hukum-kriminal"
+    "hukum-kriminal",
+    "korupsi",
+    "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 83
+   "content_status": "full",
+   "content_chars": 3983
   },
   {
    "source": "liputan6",
@@ -1224,9 +1230,11 @@
    "pubDate": "Tue, 22 Dec 2026 16:02:23 +0700",
    "description": "Pelaporan tersebut merupakan inisiatif para advokat muda dan bukan atas permintaan keluarga mendiang Steven.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 108
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "full",
+   "content_chars": 3584
   },
   {
    "source": "liputan6",
@@ -1238,10 +1246,11 @@
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [
     "hukum-kriminal",
-    "korupsi"
+    "korupsi",
+    "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 142
+   "content_status": "full",
+   "content_chars": 2794
   },
   {
    "source": "liputan6",
@@ -1253,10 +1262,11 @@
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [
     "hukum-kriminal",
-    "korupsi"
+    "korupsi",
+    "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 500
+   "content_status": "full",
+   "content_chars": 8228
   },
   {
    "source": "liputan6",
@@ -1266,9 +1276,11 @@
    "pubDate": "Tue, 22 Dec 2026 15:58:51 +0700",
    "description": "Menurut Hotman, keterangan enam korban tersebut penting untuk mengungkap rangkaian dugaan kekerasan para terdakwa.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 114
+   "categories": [
+    "hukum-kriminal"
+   ],
+   "content_status": "full",
+   "content_chars": 3087
   },
   {
    "source": "liputan6",
@@ -1279,10 +1291,12 @@
    "description": "Yaqut dinyatakan bersalah secara sah dan meyakinkankan telah melakukan tindak pidana korupsi.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [
-    "hukum-kriminal"
+    "hukum-kriminal",
+    "korupsi",
+    "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 93
+   "content_status": "full",
+   "content_chars": 3256
   },
   {
    "source": "liputan6",
@@ -1292,9 +1306,13 @@
    "pubDate": "Tue, 22 Dec 2026 15:20:08 +0700",
    "description": "Wacana pembagian kuota 50:50 muncul di lingkaran Gus Yaqut dan staf khususnya.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
-   "categories": [],
-   "content_status": "partial",
-   "content_chars": 78
+   "categories": [
+    "hukum-kriminal",
+    "korupsi",
+    "pemerintahan"
+   ],
+   "content_status": "full",
+   "content_chars": 3395
   },
   {
    "source": "liputan6",
@@ -1307,8 +1325,8 @@
    "categories": [
     "pemerintahan"
    ],
-   "content_status": "partial",
-   "content_chars": 136
+   "content_status": "full",
+   "content_chars": 2893
   },
   {
    "source": "liputan6",
@@ -1319,8 +1337,8 @@
    "description": "BNN melarang seluruh pegawainya menggunakan vape, baik di dalam maupun di luar lingkungan kerja.",
    "fetched_at": "2026-12-22T20:49:18+07:00",
    "categories": [],
-   "content_status": "partial",
-   "content_chars": 96
+   "content_status": "full",
+   "content_chars": 2858
   },
   {
    "source": "liputan6",
@@ -1333,8 +1351,8 @@
    "categories": [
     "hukum-kriminal"
    ],
-   "content_status": "partial",
-   "content_chars": 111
+   "content_status": "full",
+   "content_chars": 2443
   },
   {
    "source": "liputan6",
@@ -1347,8 +1365,8 @@
    "categories": [
     "hukum-kriminal"
    ],
-   "content_status": "partial",
-   "content_chars": 40
+   "content_status": "full",
+   "content_chars": 2230
   }
  ]
 }
