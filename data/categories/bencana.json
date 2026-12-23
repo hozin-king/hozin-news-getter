@@ -1,8 +1,115 @@
 {
- "updated_at": "2026-12-23T03:11:36+07:00",
+ "updated_at": "2026-12-23T07:59:11+07:00",
  "category": "bencana",
- "count": 18,
+ "count": 10,
  "articles": [
+  {
+   "source": "liputan6",
+   "getter": "getter2",
+   "title": "Gempa Magnitudo 5,1 Guncang 87 km Barat Daya Tanggamus Lampung",
+   "link": "https://www.liputan6.com/news/read/8358653/gempa-magnitudo-51-guncang-87-km-barat-daya-tanggamus-lampung",
+   "pubDate": "Tue, 22 Dec 2026 16:42:43 +0700",
+   "description": "Gempa bumi magnitudo 5,1 terjadi di 87 km barat daya Tanggamus Lampung, tidak berpotensi tsunami.",
+   "fetched_at": "2026-12-22T20:49:18+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 97,
+   "content": "Gempa bumi magnitudo 5,1 terjadi di 87 km barat daya Tanggamus Lampung, tidak berpotensi tsunami."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Kasatgas PRR Dorong Percepatan Huntap Usai BNPB Salurkan Rp350 ke BPBD",
+   "link": "https://www.cnnindonesia.com/nasional/20261222212518-25-1442051/kasatgas-prr-dorong-percepatan-huntap-usai-bnpb-salurkan-rp350-ke-bpbd",
+   "pubDate": "Tue, 22 Dec 2026 21:57:19 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/mendagri-tito-karnavian-1797949505872_169.jpeg?w=360&amp;q=90\"/> BNPB salurkan Rp350 miliar untuk bangun 5.000 rumah rusak berat di Aceh, Sumut, dan Sumbar, Kasatgas PRR minta pemda awasi penggunaan dana.",
+   "fetched_at": "2026-12-22T20:49:17+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 259,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/mendagri-tito-karnavian-1797949505872_169.jpeg?w=360&amp;q=90\"/> BNPB salurkan Rp350 miliar untuk bangun 5.000 rumah rusak berat di Aceh, Sumut, dan Sumbar, Kasatgas PRR minta pemda awasi penggunaan dana."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Kementerian PU Percepat Penanganan Longsor di Jalan Nasional Sumatra",
+   "link": "https://www.cnnindonesia.com/nasional/20261222170843-25-1441953/kementerian-pu-percepat-penanganan-longsor-di-jalan-nasional-sumatra",
+   "pubDate": "Tue, 22 Dec 2026 17:42:30 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/kementerian-pu-1797934387292_169.jpeg?w=360&amp;q=90\"/> Kementerian PU percepat penanganan longsor dan banjir di Sumatra jelang Nataru, personel dan alat berat disiagakan untuk jaga akses jalan nasional.",
+   "fetched_at": "2026-12-22T20:49:17+07:00",
+   "categories": [
+    "bencana",
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 258,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/kementerian-pu-1797934387292_169.jpeg?w=360&amp;q=90\"/> Kementerian PU percepat penanganan longsor dan banjir di Sumatra jelang Nataru, personel dan alat berat disiagakan untuk jaga akses jalan nasional."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Nataru, KemenPU Mitigasi Banjir di KM 38 dan KM 50 Tol Tangerang-Merak",
+   "link": "https://www.cnnindonesia.com/nasional/20261222171848-25-1441957/nataru-kemenpu-mitigasi-banjir-di-km-38-dan-km-50-tol-tangerang-merak",
+   "pubDate": "Tue, 22 Dec 2026 17:24:58 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/kementerian-pu-1797934883977_169.jpeg?w=360&amp;q=90\"/> Kementerian PU memastikan kelancaran perjalanan masyarakat selama libur Nataru 2026 lewat upaya pengendalian banjir di sejumlah titik Jalan Tol Tangerang-Merak.",
+   "fetched_at": "2026-12-22T20:49:17+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 271,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/kementerian-pu-1797934883977_169.jpeg?w=360&amp;q=90\"/> Kementerian PU memastikan kelancaran perjalanan masyarakat selama libur Nataru 2026 lewat upaya pengendalian banjir di sejumlah titik Jalan Tol Tangerang-Merak."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "6 Desa Masih Terisolir, Aceh Tengah Perpanjang Status Tanggap Darurat",
+   "link": "https://www.cnnindonesia.com/nasional/20261222153646-20-1441885/6-desa-masih-terisolir-aceh-tengah-perpanjang-status-tanggap-darurat",
+   "pubDate": "Tue, 22 Dec 2026 15:44:39 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2025/12/06/terjebak-longsor-warga-3-hari-jalan-kaki-keluar-daerah-terisolir-di-aceh-tengah-1764990334834_169.jpeg?w=360&amp;q=90\"/> Pemerintah Aceh Tengah perpanjang status tanggap darurat bencana banjir dan longsor selama 14 hari. Enam desa masih terisolasi, penanganan intensif diperlukan.",
+   "fetched_at": "2026-12-22T20:49:17+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 335,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2025/12/06/terjebak-longsor-warga-3-hari-jalan-kaki-keluar-daerah-terisolir-di-aceh-tengah-1764990334834_169.jpeg?w=360&amp;q=90\"/> Pemerintah Aceh Tengah perpanjang status tanggap darurat bencana banjir dan longsor selama 14 hari. Enam desa masih terisolasi, penanganan intensif diperlukan."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "Bupati Serang Pastikan Penanganan Maksimal Puting Beliung Pontang",
+   "link": "https://www.cnnindonesia.com/nasional/20261222085503-20-1441676/bupati-serang-pastikan-penanganan-maksimal-puting-beliung-pontang",
+   "pubDate": "Tue, 22 Dec 2026 09:13:18 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/bupati-serang-ratu-rachmatuzakiyah-meninjau-tiga-desa-terdampak-bencana-angin-puting-beliung-di-kecamatan-pontang-pada-minggu--1797904460655_169.jpeg?w=360&amp;q=90\"/> Bupati Serang Ratu Rachmatuzakiyah menyalurkan bantuan saat meninjau tiga desa terdampak bencana angin puting beliung di Kecamatan Pontang.",
+   "fetched_at": "2026-12-22T20:49:17+07:00",
+   "categories": [
+    "bencana",
+    "pemerintahan"
+   ],
+   "content_status": "partial",
+   "content_chars": 362,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/bupati-serang-ratu-rachmatuzakiyah-meninjau-tiga-desa-terdampak-bencana-angin-puting-beliung-di-kecamatan-pontang-pada-minggu--1797904460655_169.jpeg?w=360&amp;q=90\"/> Bupati Serang Ratu Rachmatuzakiyah menyalurkan bantuan saat meninjau tiga desa terdampak bencana angin puting beliung di Kecamatan Pontang."
+  },
+  {
+   "source": "cnnindonesia",
+   "getter": "getter1",
+   "title": "FOTO: Hujan Deras Picu Banjir di Enam Kecamatan Pandeglang Banten",
+   "link": "https://www.cnnindonesia.com/nasional/20261222080332-22-1441661/foto-hujan-deras-picu-banjir-di-enam-kecamatan-pandeglang-banten",
+   "pubDate": "Tue, 22 Dec 2026 08:35:41 +0700",
+   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/banjir-di-kabupaten-pandeglang-1797900496101_169.jpeg?w=360&amp;q=90\"/> Hujan deras yang mengguyur Kabupaten Pandeglang, Banten, memicu banjir di enam kecamatan.",
+   "fetched_at": "2026-12-22T20:49:17+07:00",
+   "categories": [
+    "bencana"
+   ],
+   "content_status": "partial",
+   "content_chars": 216,
+   "content": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/22/banjir-di-kabupaten-pandeglang-1797900496101_169.jpeg?w=360&amp;q=90\"/> Hujan deras yang mengguyur Kabupaten Pandeglang, Banten, memicu banjir di enam kecamatan."
+  },
   {
    "source": "antara",
    "getter": "getter2",
@@ -48,239 +155,6 @@
    "content_status": "full",
    "content_chars": 729,
    "content": "Tangki 50 tahun diduga bocor, gas amonia paksa sepuluh KK mengungsi\n\nANTARA - Kebocoran gas amonia yang diduga akibat tangki berusia sekitar 50 tahun di bekas pabrik es KUD Makaryo Mina, Pekalongan Utara, Kota Pekalongan, berdampak pada sekitar 10 kepala keluarga yang harus mengungsi. ​Berdasarkan keterangan KUD, meski operasional pabrik telah berhenti sekitar dua bulan, masih terdapat sisa amonia di dalam tangki penyimpanan tersebut. (Yusup Fatoni/Sandy Arizona/I Gusti Agung Ayu N)\n\nDilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA.\n\nDapatkan Berita Terkini khusus untuk anda dengan mengaktifkan notifikasi Antaranews.com"
-  },
-  {
-   "source": "liputan6",
-   "getter": "getter2",
-   "title": "Banjir Landa Bekasi hingga Surakarta, Ratusan Keluarga Terdampak",
-   "link": "https://www.liputan6.com/news/read/8356306/banjir-landa-bekasi-hingga-surakarta-ratusan-keluarga-terdampak",
-   "pubDate": "Fri, 18 Dec 2026 07:24:25 +0700",
-   "description": "Hujan deras dan kiriman air dari wilayah hulu memicu banjir di sejumlah daerah di Pulau Jawa.",
-   "fetched_at": "2026-12-18T19:40:35+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "full",
-   "content_chars": 3431,
-   "content": "BNPB melaporkan bencana hidrometeorologi basah melanda Bekasi, Sukabumi, dan Surakarta.Banjir Bekasi akibat kiriman air sungai, merendam lima kelurahan dengan ketinggian 20-100 cm.Sukabumi dan Surakarta terdampak banjir, ratusan KK, penanganan cepat selesai.\n\nLiputan6.com, Jakarta - Badan Nasional Penanggulangan Bencana (BNPB) melaporkan sejumlah bencana hidrometeorologi basah melanda beberapa wilayah di Pulau Jawa, mulai dari Kota Bekasi dan Kabupaten Sukabumi, Jawa Barat, hingga Kota Surakarta, Jawa Tengah.\n\nData tersebut dihimpun Direktorat Koordinasi Pengendalian Operasi Darurat (Koordalops) BNPB hingga Kamis (17/12/2026) pukul 07.00 WIB.\n\nPlt. Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB Berton SP Panjaitan mengatakan, banjir melanda Kota Bekasi, Jawa Barat, pada Rabu (16/12/2026) pukul 21.50 WIB. Banjir terjadi akibat kiriman air dari wilayah hulu Sungai Cileungsi dan Sungai Cikeas.\n\nDia memaparkan, genangan merendam lima kelurahan di empat kecamatan, yakni Kelurahan Teluk Pucung (Kecamatan Bekasi Utara), Bekasi Jaya (Bekasi Timur), Jatirasa (Jatiasih), serta Marga Jaya dan Jakasetia (Bekasi Selatan). Ketinggian air berkisar 20 hingga 100 sentimeter.\n\n\"BPBD Kota Bekasi melakukan pemantauan intensif terhadap perkembangan tinggi muka air di Pos Pantau P2C dan sejumlah titik rawan banjir, serta menyiagakan personel untuk mendukung penanganan dan evakuasi warga terdampak,\" ujar Berton dalam keterangannya, dikutip Jumat (18/12/2026).\n\nDia mengatakan, petugas gabungan dari BPBD, TNI, Polri, pemerintah setempat, dan masyarakat juga memeriksa kondisi Kali Bekasi serta kesiapan sirene sistem peringatan dini atau Early Warning System (EWS).\n\nBerton mengatakan, hujan dengan intensitas tinggi juga memicu luapan sungai di Kabupaten Sukabumi, Jawa Barat, pada Selasa (15/12/2026).\n\n\"Di Provinsi Jawa Barat lainnya, Banjir juga melanda Kabupaten Sukabumi, pada Selasa 15 Desember 2026 sekitar pukul 14.00 WIB. Hujan dengan intensitas tinggi menyebabkan peningkatan debit air sungai hingga meluap dan menggenangi rumah warga serta fasilitas umum,\" kata dia.\n\nMenurut Berton, banjir merendam lima desa di lima kecamatan, yaitu Desa Sundawenang (Kecamatan Parungkuda), Parakansalak (Parakansalak), Ciemas (Ciemas), Mekarjaya (Cidolog), dan Cidahu (Cidahu).\n\n\"Berdasarkan pendataan, banjir berdampak pada 29 KK atau 86 jiwa. Selain itu, sebanyak 29 unit rumah dan empat fasilitas umum turut terdampak,\" terang dia.\n\n\"Merespons kejadian tersebut, BPBD Kabupaten Sukabumi melakukan asesmen ke lokasi kejadian dan berkoordinasi dengan aparat desa setempat, sementara BPBD Provinsi Jawa Barat turut berkoordinasi dalam mendukung penanganan bencana. Hingga Rabu (16/12), penanganan banjir dilaporkan telah selesai dilakukan,\" sambung Berton.\n\nSementara itu, banjir juga merendam Kota Surakarta, Jawa Tengah, pada Selasa (15/12/2026) pukul 17.13 WIB.\n\n\"Sedikitnya lima kelurahan di dua kecamatan terdampak, yaitu Kelurahan Sondakan, Pajang, Bumi, dan Panaluran di Kecamatan Laweyan, serta Kelurahan Tipes, Kecamatan Serengan,\" ucap dia.\n\nMenurut Berton, sedikitnya 305 kepala keluarga terdampak akibat rumah mereka terendam banjir.\n\n\"Guna merespons bencana tersebut BPBD Kota Surakarta melakukan asesmen dan evakuasi warga terdampak. Banjir dilaporkan surut pada Rabu 16 Desember 2026,\" jelas Berton.\n\nBanjir adalah peristiwa bencana alam yang terjadi ketika aliran air yang berlebihan merendam daratan."
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "Banjir dan Longsor Terjang Mandailing Natal, Akses 6 Kecamatan Lumpuh",
-   "link": "https://www.cnnindonesia.com/nasional/20261218224955-20-1440717/banjir-dan-longsor-terjang-mandailing-natal-akses-6-kecamatan-lumpuh",
-   "pubDate": "Sat, 19 Dec 2026 01:30:55 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2025/11/26/banjir-dan-longsor-terjang-6-daerah-di-sumut-10-orang-meninggal-dunia-1764112159633_169.jpeg?w=360&amp;q=90\"/> Hujan deras di Mandailing Natal, Sumut, menyebabkan banjir dan longsor, memutus akses jalan di enam kecamatan. Penanganan bencana masih berlangsung.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "full",
-   "content_chars": 2968,
-   "content": "Hujan deras mengakibatkan wilayah Kabupaten Mandailing Natal, Sumatera Utara (Sumut) diterjang banjir dan longsor. Akibatnya akses jalan di enam kecamatan terputus dan tak bisa dilintasi kendaraan.\n\nKabid Penanganan Darurat Peralatan dan Logistik Badan Penanggulan Bencana Daerah (BPBD) Sumut, Sri Wahyuni Pancasilawati mengatakan terdapat enam kecamatan yang terdampak banjir yakni Kecamatan Ranto Baek, Kecamatan Lingga Bayu, Ulu Pungkut, Panyabungan, Kecamatan Sinunukan, dan Kecamatan Natal\n\n\"Banjir terjadi akibat turunnya hujan dengan intensitas sedang dan lebat disertai dengan petir pada Kamis, 17 Desember 2026. Sehingga debit air Sungai Sinakakok, Sungai Batang Natal dan Sungai Batang Gadis meluap ke pemukiman warga dengan ketinggian berkisar 50 cm,\" ujarnya, Jumat (18/12).\n\nSri Wahyuni menyebutkan banjir menyebabkan di Kecamatan Ulu Pungkut, jalan provinsi simpang banyak terputus total sepanjang 10 meter dan ketinggian 30 meter. Lalu jalan provinsi Duhu lombang atau Alahan Kae badan jalan terputus total sepanjang 60 meter.\n\n\"Air merendam irigasi persawahan sekitar 100 rusak dan 1 rambin rusak, persawahan Desa Huta Padang mengalami kerusakan dan gagal panen akibat banjir Aek Batang Pungkut sekitar 10 hektare,\" urainya.\n\nSri menambahkan di Kecamatan Natal jalan tidak bisa dilalui oleh kendaraan roda dua dan roda empat dari Lingga Bayu menuju Natal lantaran ketinggian air di jalan raya mencapai 150 cm. Kemudian di Kecamatan Siabu, jalan juga tidak bisa dilalui oleh kendaraan roda dua dan roda empat.\n\n\"Belum ada laporan korban meninggal dunia maupun korban luka-luka, baik akibat banjir maupun tanah longsor. Namun sebanyak 36 KK mengungsi ke tempat yang lebih aman,\" paparnya.\n\nSelain banjir, hujan deras yang berlangsung sejak Kamis sore hingga sekitar pukul 21.00 WIB juga memicu tanah longsor di tiga kecamatan, yakni Kecamatan Batang Natal tepatnya di Desa Batu Madinding, Kecamatan Panyabungan tepatnya Desa Desa Sopo Batu dan Desa Simpang Banyak Jae di Kecamatan Ulu Pungkut.\n\nSaat ini jalan menuju Kecamatan Natal tidak bisa dilewati akibat timbunan material tanah di bahu jalan. Selain itu longsor 3 titik menutupi badan jalan menuju Desa Sopo Batu, 2 titik jalan daerah Huta Padang - Simpang Banyak Longsor.\n\n\"Pemerintah Kabupaten Mandailing Natal bersama BPBD setempat telah melakukan koordinasi dengan pemerintah kecamatan dan instansi terkait, serta melakukan asesmen di sejumlah lokasi terdampak,\" urainya.\n\nPetugas juga berupaya mempercepat pembukaan akses jalan yang tertutup material longsor dengan berkoordinasi bersama UPT Dinas Pekerjaan Umum (PU) Provinsi Sumatera Utara untuk mendatangkan alat berat.\n\n\"Hingga Jumat (18/12), penanganan bencana masih berlangsung. Sejumlah akses jalan masih terputus dan belum dapat dilalui kendaraan, sehingga masyarakat diimbau untuk menghindari jalur terdampak serta mengikuti arahan petugas di lapangan,\" tutupnya.\n\nBanjir dan Longsor Terjang Mandailing Natal, Akses 6 Kecamatan Lumpuh"
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "Tol Tangerang Merak Siagakan 16 Pompa Air Siaga Banjir Saat Nataru",
-   "link": "https://www.cnnindonesia.com/nasional/20261218184346-12-1440640/tol-tangerang-merak-siagakan-16-pompa-air-siaga-banjir-saat-nataru",
-   "pubDate": "Fri, 18 Dec 2026 20:12:10 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/01/23/banjir-di-tol-tangerang-merak-km-50-1769172307249_169.jpeg?w=360&amp;q=90\"/> Astra Tol Tamer siapkan 16 pompa air dan layanan tambahan untuk antisipasi banjir dan lonjakan kendaraan selama libur Natal dan Tahun Baru 2027.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "full",
-   "content_chars": 2684,
-   "content": "Astra Infra Toll Road Tangerang-Merak (Astra Tol Tamer) menyiapkan 16 unit pompa air untuk mengantisipasi potensi banjir dan genangan di sepanjang ruas Tol Tangerang-Merak selama libur Natal 2026 dan Tahun Baru 2027 (Nataru).\n\nGroup Chief Executive Officer Astra Infra, Firman Yosafat Siregar mengatakan, kesiapan tersebut merupakan bagian dari upaya perusahaan menghadapi potensi cuaca ekstrem selama periode libur akhir tahun.\n\n\"Selain itu, untuk mendukung kenyamanan perjalanan liburan, kami melakukan pemeliharaan infrastruktur secara berkala dan penyiapan stok coldmix,\" ujar Firman dalam keterangannya, Jumat (18/12).\n\nIa menyebutkan, 16 pompa air yang disiapkan itu terdiri dari lima pompa air permanen dan 11 unit pompa air mobile. Pompa tersebut disiagakan di sejumlah titik yang rawan mengalami genangan.\n\n\"Karena selama periode ini sebanyak tiga juta kendaraan diproyeksikan melintasi ruas Tol Tangerang-Merak selama masa libur akhir tahun ini,\" ujarnya.\n\nAstra Infra memproyeksikan sekitar tiga juta kendaraan akan melintasi ruas Tol Tangerang-Merak selama periode libur Natal dan Tahun Baru.\n\nUntuk mengantisipasi lonjakan volume kendaraan, perusahaan juga memperkuat layanan transaksi di Gerbang Tol Cikupa, Cilegon Timur, dan Merak. Upaya tersebut dilakukan melalui penambahan personel serta perangkat mobile reader untuk memperlancar transaksi.\n\nSelain itu, kata Firman, pengguna jalan dapat memanfaatkan empat tempat istirahat atau rest area yang tersedia di ruas Tol Tangerang-Merak, yakni KM 43A, KM 45B, KM 68A, dan KM 68B.\n\n\"Bagi pengguna jalan yang membutuhkan tempat beristirahat dapat memanfaatkan empat fasilitas rest area yang tersedia di ruas tersebut,\" paparnya.\n\nJika kapasitas rest area penuh, pengendara diperbolehkan keluar dari jalan tol untuk beristirahat. Pengguna jalan dapat kembali masuk ke tol dan melanjutkan perjalanan tanpa dikenakan tambahan total tarif tol.\n\nBagi pengguna jalan yang hendak menyeberang ke Pulau Sumatra melalui Pelabuhan Merak, Firman mengimbau agar merencanakan waktu keberangkatan dan membeli tiket feri sebelum tiba di pelabuhan.\n\n\"Dan untuk pembelian tiket hanya dapat dilakukan melalui aplikasi atau situs web Ferizy dengan radius maksimal lima kilometer sebelum tiba di pelabuhan,\" tambahnya.\n\nFirman juga mengingatkan pengendara untuk memastikan kondisi fisik dan kendaraan dalam keadaan prima sebelum bepergian. Terlebih, perjalanan selama periode Nataru berlangsung di tengah musim penghujan.\n\n\"Saat hujan, pengemudi diimbau menyesuaikan kecepatan dengan kondisi jalan dan membatasi laju kendaraan hingga maksimal 70 kilometer per jam,\" kata dia.\n\nTol Tangerang Merak Siagakan 16 Pompa Air Siaga Banjir Saat Nataru"
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "Kementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi",
-   "link": "https://www.cnnindonesia.com/nasional/20261218172156-25-1440606/kementerian-pu-tangani-longsor-jalan-dan-lereng-rel-di-sukabumi",
-   "pubDate": "Fri, 18 Dec 2026 17:52:51 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/18/kementerian-pu-1797589691344_169.jpeg?w=360&amp;q=90\"/> Menteri Dody menyatakan Kementerian PU bersiap siaga menangani banjir dan longsor pada musim hujan akhir tahun ini.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 4713,
-   "content": "Kementerian Pekerjaan Umum (PU) melakukan penanganan darurat tanah longsor di ruas jalan nasional Desa Bojongkokosan, Kecamatan Parungkuda, Kabupaten Sukabumi, Jawa Barat.\n\nKegiatan itu membersihkan material longsoran yang menutupi sebagian badan jalan untuk menjaga kelancaran lalu lintas, serta mengantisipasi potensi longsor susulan akibat hujan berintensitas tinggi.\n\nSelain itu, Kementerian PU menyiapkan penanganan rehabilitasi dan rekonstruksi untuk memperkuat stabilitas lereng di dekat jalur rel kereta api Cicurug-Parungkuda yang terdampak longsor.\n\nMenteri PU, Dody Hanggodo mengatakan, kesiapsiagaan infrastruktur dan sumber daya Kementerian PU menjadi bagian penting dalam mendukung penanganan bencana di berbagai daerah, khususnya saat memasuki musim hujan.\n\n\"Begitu terjadi bencana, kita harus segera bergerak di lapangan. Kesiapsiagaan bencana di seluruh titik, terutama saat memasuki musim hujan, fokus kesiapsiagaan diarahkan pada penanganan banjir dan longsor,\" kata Dody.\n\nLongsor di ruas jalan nasional terjadi pada Rabu (16/12/) sekitar pukul 17.00 WIB setelah hujan berintensitas tinggi menyebabkan penurunan stabilitas lereng tebing setinggi sekitar 25 meter dengan panjang area terdampak sekitar 10 meter.\n\nMaterial tanah dan rumpun bambu yang tumbang menutupi sebagian badan jalan sehingga mengurangi lebar efektif lajur. Meski demikian, arus lalu lintas masih dapat dilayani melalui pengaturan di lokasi kejadian.\n\nMelalui Balai Besar Pelaksanaan Jalan Nasional (BBPJN) DKI Jakarta-Jawa Barat, Kementerian PU melakukan pengamanan lokasi dan berkoordinasi dengan kepolisian untuk pengaturan lalu lintas. Penanganan darurat didukung mobilisasi satu unit excavator, dua unit dump truck, dan satu unit pickup.\n\nPekerjaan di lapangan meliputi pemotongan rumpun bambu, evakuasi akar bambu, serta pembersihan dan pengangkutan material longsoran yang menutupi badan jalan dan saluran drainase.\n\nLangkah tersebut bertujuan memulihkan kondisi jalan, serta memastikan drainase tetap berfungsi guna mengurangi risiko genangan dan erosi di sekitar lereng.\n\nSebagai langkah antisipasi, Kementerian PU merencanakan pemasangan cerucuk dan terpal pada lereng terdampak untuk mengurangi potensi longsoran susulan.\n\nPemantauan berkala juga dilanjutkan terhadap kondisi lereng dan efektivitas penanganan sementara. Sementara itu, penanganan rehabilitasi dan rekonstruksi akan diusulkan untuk mendukung penanganan lebih lanjut sesuai kebutuhan teknis di lapangan.\n\nSelain di ruas jalan nasional, longsor terjadi di wilayah Desa Parungkuda, Kecamatan Parungkuda, Kabupaten Sukabumi, pada Rabu (16/12) sekitar pukul 13.50 WIB.\n\nMaterial longsoran dari tebing perkebunan di sisi jalur rel kereta api pada petak jalan Cicurug-Parungkuda, kilometer 34+000, hampir menutupi jalur rel sehingga sempat mengganggu perjalanan kereta api.\n\nBerdasarkan koordinasi dengan Dinas Sumber Daya Air (DSDA) Jawa Barat, longsor dipicu oleh rekahan tanah pada tebing perkebunan di sisi rel yang kemudian terbelah akibat curah hujan tinggi.\n\nLokasi kejadian berada dalam Wilayah Sungai (WS) Cisadea-Cibareno yang pengelolaannya berada di bawah kewenangan Pemerintah Provinsi Jawa Barat melalui DSDA Provinsi Jawa Barat.\n\nPlt. Kepala Balai Besar Wilayah Sungai (BBWS) Citarum, Mochammad Dian Alma'ruf, menyampaikan bahwa penanganan rehabilitasi dan rekonstruksi akan diawali dengan investigasi geoteknik untuk mengetahui karakteristik dan tingkat kestabilan tanah di lokasi longsor.\n\nInvestigasi tersebut menjadi dasar untuk melakukan kajian teknis stabilitas lereng serta pengaruhnya terhadap kondisi pondasi Tower Phicon 12 milik PLN ULTG Sukabumi yang berjarak sekitar 10 meter dari titik longsoran.\n\nBerdasarkan hasil kajian teknis, penanganan permanen direncanakan melalui pembangunan Dinding Penahan Tanah (DPT) atau metode perkuatan lereng yang sesuai dengan kondisi lapangan.\n\nSelain itu, akan disiapkan sistem drainase permanen untuk mengendalikan aliran air permukaan guna mengurangi potensi erosi dan longsoran susulan.\n\nEvaluasi dan pemantauan terhadap kondisi pondasi serta struktur tower juga akan dilakukan setelah penanganan untuk memastikan stabilitas dan keamanan konstruksi tetap terjaga.\n\nPT KAI Daop 1 Jakarta melaporkan, penanganan material longsor di jalur rel telah rampung pada Rabu malam pukul 19.49 WIB. Dua rangkaian kereta yang sempat tertahan telah dievakuasi ke Stasiun Parungkuda.\n\nKementerian PU terus berkoordinasi dengan instansi terkait dalam penanganan dampak longsor dan penguatan infrastruktur di wilayah Sukabumi, terutama pada periode musim hujan, guna menjaga keselamatan masyarakat dan keberlanjutan layanan infrastruktur.\n\nKementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi"
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "FOTO: Banjir Melanda Kota Padang dan Padang Pariaman",
-   "link": "https://www.cnnindonesia.com/nasional/20261218133224-22-1440458/foto-banjir-melanda-kota-padang-dan-padang-pariaman",
-   "pubDate": "Fri, 18 Dec 2026 17:05:42 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/18/banjir-melanda-padang-pariaman-1797575132327_169.jpeg?w=360&amp;q=90\"/> Pemkab Padang Pariaman mencatat banjir yang terjadi sejak Kamis (17/12) tersebut melanda 17 nagari di delapan kecamatan.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 146,
-   "content": "Jakarta, CNN Indonesia -- Pemkab Padang Pariaman mencatat banjir yang terjadi sejak Kamis (17/12) tersebut melanda 17 nagari di delapan kecamatan."
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "Gempa Magnitudo 6.8 Guncang Sabu Raijua NTT, Tak Berpotensi Tsunami",
-   "link": "https://www.cnnindonesia.com/nasional/20261218145015-20-1440506/gempa-magnitudo-68-guncang-sabu-raijua-ntt-tak-berpotensi-tsunami",
-   "pubDate": "Fri, 18 Dec 2026 14:55:11 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2019/09/26/a7bc2fac-ba19-4a7b-b150-ed6164a2abd5_169.jpeg?w=360&amp;q=90\"/> Gempa magnitudo 6.8 mengguncang Sabu Raijua, NTT. Pusat gempa berada 102 km Barat Laut dengan kedalaman 98 km. Tidak berpotensi tsunami.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana",
-    "hukum-kriminal"
-   ],
-   "content_status": "full",
-   "content_chars": 937,
-   "content": "Gempa berkekuatan magnitudo 6.8 mengguncang Sabu Raijua, Nusa Tenggara Timur (NTT), Jumat (18/12) sekitar pukul 14.06 WIB.\n\nEpisenter gempa terletak pada koordinat 9.74 LS dan 121,39 BT, atau tepatnya di 102 km Barat Laut Sabu Raijua.\n\nGempa dirasakan di sejumlah wilayah yakni Kabupaten Sabu Raijua dengan skala IV-V MMI, Kabupaten Sumba Timur IV MMI, Kabupaten Bima, Kota Bima, Kabupaten Sumbawa, Kabupaten Sumbawa Barat, Kabupaten Lombok Barat, Kabupaten Lombok Timur, Kabupaten Lombok Utara, Kota Mataram,.\n\nKemudian Kabupaten Lombok Tengah, Kabupaten Ende III- IV MMI, Kabupaten Manggarai Barat, Kabupaten Manggarai, Kabupaten Sikka , Kabupaten RoteI, Kabupaten Lembata, Kabupaten Kupang, Kota Kupang dengan skala III MMI, Kabupaten Sumba Barat Daya, Denpasar II-III MMI, Kabupaten TTS II MMI\n\nBelum diketahui informasi lebih lanjut mengenai korban dan kerusakan.\n\nGempa Magnitudo 6.8 Guncang Sabu Raijua NTT, Tak Berpotensi Tsunami"
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "Banjir Menerjang Sumbar: 579 Dievakuasi, 1 Orang Meninggal",
-   "link": "https://www.cnnindonesia.com/nasional/20261218083220-20-1440291/banjir-menerjang-sumbar-579-dievakuasi-1-orang-meninggal",
-   "pubDate": "Fri, 18 Dec 2026 08:55:19 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/08/simulasi-kebencanaan-di-jakarta-selatan-1796705324330_169.jpeg?w=360&amp;q=90\"/> Hujan yang terjadi pada 17 Desember menyebabkan banjir di sejumlah kota dan kabupaten di Provinsi Sumatera Barat. Banjir ini membuat ratusan orang dievakuasi.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "full",
-   "content_chars": 2006,
-   "content": "Banjir melanda sejumlah kota dan kabupaten di Sumatera Barat akibat hujan deras yang melanda pada Kamis, 17 Desember 2026. Ratusan orang dievakuasi dan ada korban jiwa.\n\n\"Banjir di Provinsi Sumatera Barat terjadi di beberapa kabupaten dan kota, yaitu Kota Padang, Kabupaten Agam, Kabupaten Padang Pariaman, Kabupaten 50 Kota, Kabupaten Tanah Datar, Pesisir Selatan, serta Agam,\" kata Kepala Kantor SAR Padang, Abdul Malik, kepada wartawan, Jumat (18/12).\n\nMalik menyatakan pihaknya telah menerjunkan personel ke sejumlah wilayah untuk mengevakuasi warga terdampak banjir.\n\nHingga Jumat pagi ini, tercatat sudah ada 580 orang yang berhasil dievakuasi. Dari jumlah itu, satu di antaranya dievakuasi dalam kondisi meninggal dunia.\n\n\"Terdata dengan kami terevakuasi sampai pukul 04.50 WIB pada hari Jumat tanggal 18 Desember tahun 2026, yaitu berjumlah 579 orang dalam kondisi selamat dan satu orang meninggal dunia. Total 580 orang,\" tutur Malik.\n\n\"Yang meninggal dunia itu terjadi di Kabupaten Pesisir Selatan,\" sambungnya.\n\nDalam penanganan bencana tersebut, sebanyak 377 personel potensi SAR dikerahkan. Mereka terdiri dari 94 personel Basarnas serta unsur TNI, Polri, BPBD, PMI, Rumah Zakat, dan relawan.\n\nMalik menyebut hingga saat ini hujan masih turun di sejumlah wilayah. Ia pun memastikan personel tetap disiagakan untuk mengantisipasi kemungkinan adanya warga yang membutuhkan evakuasi.\n\n\"Cuaca masih hujan di beberapa kabupaten kota dan saat ini juga relawan dan potensi SAR serta personel Basarnas masih berada di beberapa titik di lokasi untuk mengantisipasi dan memonitor apabila ada warga yang minta evakuasi kembali,\" imbuhnya.\n\nUntuk mendukung proses evakuasi, kata Malik, pihaknya juga mengerahkan sejumlah peralatan. Di antaranya 18 unit peralatan air berupa LCR dan mopel, delapan unit mobil penyelamat atau rescue car, enam unit rescue truck, serta dua unit rafting.\n\nSelain itu, personel juga turut dibekali 30 unit alat komunikasi handy talky (HT) dan enam set peralatan mountaineering."
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "Waspada Cuaca Ekstrem Nataru, Jatim Tetapkan Siaga Darurat Bencana",
-   "link": "https://www.cnnindonesia.com/nasional/20261217194228-20-1440195/waspada-cuaca-ekstrem-nataru-jatim-tetapkan-siaga-darurat-bencana",
-   "pubDate": "Fri, 18 Dec 2026 02:00:58 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2017/02/04/f8e89c04-2343-4cbe-9638-57dad5f24437_169.jpg?w=360&amp;q=90\"/> Jawa Timur siaga darurat bencana jelang libur Nataru 2026-2027. OMC dan alat berat disiapkan untuk mitigasi risiko hujan ekstrem dan longsor.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 2498,
-   "content": "Jawa Timur resmi menetapkan status siaga darurat bencana menghadapi libur Natal 2026 dan Tahun Baru 2027 (Nataru). Operasi modifikasi cuaca (OMC) dan sejumlah alat berat pun disebar ke penjuru Jatim.\n\nKebijakan ini merespons peringatan dini Badan Meteorologi, Klimatologi, dan Geofisika (BMKG). Puncak musim hujan diperkirakan terjadi pada rentang Desember 2026 sampai Maret 2027.\n\n\"Untuk kesiapan Nataru, kami BPBD sesuai arahan Ibu Gubernur untuk menyiagakan peralatan, baik sarana dan prasarana maupun langkah-langkah mitigasi penanganan darurat bencana saat terjadi,\" kata Kepala Pelaksana BPBD Jatim Gatot Soebroto, Kamis (18/12).\n\nSalah satu fokus utama saat ini adalah OMC. Program yang berjalan sejak 10 Desember itu ditargetkan berlangsung sampai 31 Desember 2026 untuk menekan risiko hujan ekstrem.\n\nGatot memastikan misi tersebut belum berhenti di penghujung tahun. Operasi tetap berlanjut pada Januari sampai Maret 2027 mengikuti kondisi terkini di lapangan.\n\nPada lini darat, BPBD Jatim merangkul TNI, Polri, Organisasi Perangkat Daerah (OPD) terkait, Badan Nasional Penanggulangan Bencana (BNPB), serta Balai Besar Wilayah Sungai (BBWS).\n\nKelancaran akses jalan selama arus libur Nataru juga menjadi prioritas utama. Penempatan alat berat di ruas rawan disiapkan sejak dini untuk menanggulangi potensi longsor, pohon tumbang, dan banjir rob.\n\n\"Kesiapan alat berat di lapangan kami komunikasikan dengan teman-teman di PU Bina Marga, lalu juga PU Pengairan, lalu juga ada BBWS maupun BNPB,\" ujarnya.\n\n\"Ini untuk mengantisipasi jalur-jalur Nataru yang sekiranya ada longsor, ada pohon tumbang, ada banjir rob. Ini kita lakukan kolaborasi penanganan di lapangan dan juga kesiapan angkutan alat beratnya,\" tambah Gatot.\n\nBersamaan dengan kesiapan alat berat, personel gabungan juga berjaga penuh di berbagai pos pemantauan. Penjagaan mencakup kantor BPBD provinsi, BPBD kabupaten/kota, hingga posko terpadu di sepanjang jalur utama.\n\nBPBD Jatim juga sudah mengirim logistik ke kabupaten dan kota berisiko tinggi banjir serta longsor. Barang yang didistribusikan meliputi karung pasir, sesek bambu, cangkul, dan sekop supaya bisa langsung dipakai saat keadaan darurat muncul.\n\nGubernur Jatim Khofifah Indar Parawansa pun telah mengirim surat edaran kepada seluruh pemerintah kabupaten dan kota. Kepala daerah diminta menyiagakan sarana pendukung sekaligus memperkuat penanganan darurat bersama selama musim hujan memuncak.\n\nWaspada Cuaca Ekstrem Nataru, Jatim Tetapkan Siaga Darurat Bencana"
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "Polda Metro Siapkan 101 Pos Pengamanan saat Nataru",
-   "link": "https://www.cnnindonesia.com/nasional/20261217172944-12-1440138/polda-metro-siapkan-101-pos-pengamanan-saat-nataru",
-   "pubDate": "Thu, 17 Dec 2026 22:45:35 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2024/12/24/sterilisasi-gereja-di-bandar-lampung_169.jpeg?w=360&amp;q=90\"/> Polda Metro Jaya siapkan 101 pos pengamanan untuk Nataru 2026/2027. Pengamanan berlangsung 12 hari, fokus pada kegiatan masyarakat dan potensi bencana.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana",
-    "hukum-kriminal",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 2271,
-   "content": "Polda Metro Jaya menyiapkan 101 pos pengamanan untuk mengawal perayaan Natal dan Tahun Baru (Nataru) 2026/2027 di wilayah Jakarta dan sekitarnya.\n\nKapolda Metro Jaya Komjen Dadang Hartanto mengatakan pengamanan Nataru akan berlangsung selama 12 hari, mulai 23 Desember 2026 hingga 3 Januari 2027. Pengamanan dilakukan bersama TNI, pemerintah daerah, dan sejumlah pemangku kepentingan lainnya.\n\n\"Kita mendirikan 101 pos, bentuknya pos pengamanan, pos pelayanan, pos terpadu, ya, dengan didukung dengan IT, termasuk CCTV untuk memonitor situasi yang ada,\" kata Dadang seperti dikutip Kamis (17/12).\n\nIa menjelaskan pengamanan Nataru akan difokuskan pada sejumlah aktivitas masyarakat yang diperkirakan meningkat selama masa libur. Di antaranya mobilitas orang dan barang, kegiatan ibadah Natal, perayaan Tahun Baru hingga kunjungan ke tempat wisata.\n\nSejumlah lokasi juga menjadi prioritas pengamanan, mulai dari gereja, tempat wisata, lokasi hiburan, hingga kegiatan masyarakat seperti konser dan Car Free Night yang direncanakan akan digelar oleh Pemprov DKI Jakarta.\n\nSelain pengamanan aktivitas masyarakat, Polda Metro turut mengantisipasi potensi gangguan keamanan dan ketertiban masyarakat (kamtibmas), termasuk kejahatan dan bencana alam.\n\nDadang menyebut banjir menjadi salah satu kerawanan yang mendapat perhatian khusus di wilayah DKI Jakarta. Kata dia, jajarannya telah menyiapkan sarana prasarana dan personel untuk mengantisipasi kemungkinan bencana tersebut.\n\n\"Bencana sendiri kita sudah siap ya untuk mengantisipasinya, terutama kerawanan tertinggi di DKI Jakarta ini adalah banjir,\" ucap dia.\n\nSebelumnya, Polda Metro Jaya mengerahkan 3.267 personel gabungan untuk mengamankan perayaan Natal 2026 dan Tahun Baru 2027 (Nataru) di wilayah Jakarta dan sekitarnya.\n\nDadang menyebut ribuan personel gabungan tersebut akan bertugas mengamankan berbagai aktivitas masyarakat selama libur Nataru, mulai dari kegiatan ibadah, mobilitas masyarakat, hingga perayaan malam pergantian tahun.\n\n\"Jadi saya mencatat ada beberapa jumlah personil yang kita libatkan, yaitu, ya, untuk personil gabungan, ya, untuk yang melakukan kegiatan pengamanan itu sebanyak 3.267. Ini yang bekerja pada aktivitas inti,\" kata Dadang dalam konferensi pers di Polda Metro Jaya, Rabu (16/12)."
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "FOTO: Jalan Longsor Dipicu Hujan Lebat di Cilangkap Depok",
-   "link": "https://www.cnnindonesia.com/nasional/20261217180304-22-1440152/foto-jalan-longsor-dipicu-hujan-lebat-di-cilangkap-depok",
-   "pubDate": "Thu, 17 Dec 2026 21:40:07 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/17/jalan-longsor-di-cilangkap-depok-1797502955233_169.jpeg?w=360&amp;q=90\"/> Longsor terjadi di Jalan Kampung Nyencle di Cilangkap, Tapos, Depok. Akses terputus total dan menyisakan tebing curam di bantaran Kali Baru.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "partial",
-   "content_chars": 166,
-   "content": "Jakarta, CNN Indonesia -- Longsor terjadi di Jalan Kampung Nyencle di Cilangkap, Tapos, Depok. Akses terputus total dan menyisakan tebing curam di bantaran Kali Baru."
-  },
-  {
-   "source": "cnnindonesia",
-   "getter": "getter1",
-   "title": "Tebing Kali Nyencle Depok Longsor, Puluhan Rumah Terdampak",
-   "link": "https://www.cnnindonesia.com/nasional/20261217195008-20-1440197/tebing-kali-nyencle-depok-longsor-puluhan-rumah-terdampak",
-   "pubDate": "Thu, 17 Dec 2026 20:58:06 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/visual/2026/12/17/jalan-longsor-di-cilangkap-depok-1797502955356_169.jpeg?w=360&amp;q=90\"/> Longsor tebing bantaran Kali Nyencle di Depok akibat hujan deras, puluhan rumah terdampak. Tidak ada korban jiwa. Penanganan darurat sedang dilakukan.",
-   "fetched_at": "2026-12-18T19:40:34+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "full",
-   "content_chars": 1408,
-   "content": "Tebing bantaran Kali Nyencle di Kampung Nyencle, Cilangkap, Depok, Jawa Barat longsor setelah diguyur hujan deras pada Rabu (16/12). Puluhan rumah dilaporkan terdampak akibat peristiwa tersebut.\n\n\"(Longsor) dikarenakan hujan dengan intensitas tinggi yang cukup lama disertai meluapnya Kali Ciyencle, mengakibatkan longsoran tebingan bantaran Kali Ciyencle panjang 50 meter, tinggi 7 meter, lebar 3 meter,\" kata Kabid Penanggulangan Bencana Damkar Depok Deny Romulo dalam keterangannya, Kamis (17/12).\n\nBerdasarkan hasil kaji cepat di lapangan, tujuh rumah mengalami dampak langsung akibat longsor. Namun, ada sejumlah rumah lainnya di sekitar lokasi kejadian juga turut terdampak insiden longsoran tersebut.\n\n\"Diperkirakan hasil kaji cepat di lapangan 7 unit rumah terdampak langsung, jarak rumah dengan longsoran 3 meter. 20 unit rumah terdampak sekitar area longsor,\" ujarnya.\n\nDeny turut memastikan tidak ada warga sekitar yang menjadi korban jiwa maupun luka dari dalam insiden longsornya tebing bantaran kali tersebut.\n\nDisampaikan Deny, saat ini area tebing yang longsor telah ditutup menggunakan terpal. Petugas Penanganan Sumber Daya Air (SDA) Kota Depok juga melakukan pembersihan material sisa longsoran.\n\n\"Dibutuhkan penanganan lebih lanjut oleh pihak terkait, dikhawatirkan apabila hujan deras turun kembali dan debit aliran kali Ciyencle kembali meluap, akan terjadi longsor susulan,\" tutur dia."
-  },
-  {
-   "source": "detik",
-   "getter": "getter1",
-   "title": "Gempa M 7,2 Guncang Hokkaido, Jepang Keluarkan Peringatan Megaquake",
-   "link": "https://news.detik.com/internasional/d-8804610/gempa-m-7-2-guncang-hokkaido-jepang-keluarkan-peringatan-megaquake",
-   "pubDate": "Sat, 19 Dec 2026 02:23:05 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/06/08/ilustrasi-gempa-1780909642348_169.jpeg?w=360&q=90\"/> Gempa magnitudo 7,2 mengguncang lepas pantai Hokkaido, Jepang. Badan Meteorologi Jepang mengeluarkan peringatan potensi megaquake.",
-   "fetched_at": "2026-12-18T19:40:33+07:00",
-   "categories": [
-    "bencana"
-   ],
-   "content_status": "full",
-   "content_chars": 2132,
-   "content": "Gempa M 7,2 Guncang Hokkaido, Jepang Keluarkan Peringatan Megaquake\n\nGempa berkekuatan magnitudo (M) 7,2 mengguncang wilayah lepas pantai timur Hokkaido, pulau utama di bagian utara Jepang. Badan Meteorologi Jepang menyatakan gempa tersebut tidak berpotensi menimbulkan tsunami.\n\nDilansir AP, SAbtu (19/12/2026) gempa terjadi pada Jumat (18/12) malam waktu setempat. Meski demikian, Badan Meteorologi Jepang mengeluarkan peringatan potensi gempa besar (megaquake) untuk Hokkaido dan enam prefektur lainnya di pesisir timur laut Jepang. Warga diminta meningkatkan kewaspadaan selama sekitar satu pekan ke depan.\n\nBerdasarkan keterangan badan tersebut, gempa terjadi pada kedalaman 40 kilometer di lepas pantai timur Hokkaido, tepatnya di ujung utara Palung Chishima atau Palung Kuril. Peringatan tersebut mencakup 182 wilayah administratif di sepanjang pesisir timur laut Jepang.\n\nPejabat setempat menyebut kemungkinan terjadinya gempa bermagnitudo 8 dalam kurun waktu satu pekan meningkat dari 0,1 persen menjadi 1 persen.\n\nBadan Meteorologi Jepang menegaskan peringatan tersebut bukan berarti gempa susulan dipastikan terjadi. Peringatan itu juga bukan merupakan instruksi untuk melakukan evakuasi.\n\nWarga hanya diminta memeriksa kesiapan menghadapi gempa, termasuk memastikan ketersediaan air minum kemasan dan persediaan makanan darurat. Selain itu, masyarakat diimbau memastikan perabotan rumah tangga terpasang dengan kokoh agar tidak mudah jatuh saat terjadi gempa.\n\nMeski demikian, pihak berwenang menyatakan masyarakat tidak perlu mengubah aktivitas sehari-hari.\n\nJepang sebelumnya pernah mengeluarkan peringatan serupa pada April lalu, setelah gempa bermagnitudo 7,7 mengguncang lepas pantai timur Prefektur Iwate. Peringatan tersebut dicabut setelah satu pekan tanpa terjadi insiden berarti.\n\nHingga kini, belum ada laporan kerusakan maupun korban luka akibat gempa yang mengguncang Hokkaido pada Jumat malam.\n\nSementara itu, Otoritas Pengawas Nuklir Jepang menyatakan tidak menemukan kelainan pada pembangkit listrik tenaga nuklir maupun fasilitas terkait lainnya di Hokkaido dan Prefektur Aomori yang berada di dekatnya."
-  },
-  {
-   "source": "detik",
-   "getter": "getter1",
-   "title": "Mendagri: 21 Sabo Dam Dibangun di Tanah Datar, Lindungi Warga dari Banjir Bandang",
-   "link": "https://news.detik.com/berita/d-8804598/mendagri-21-sabo-dam-dibangun-di-tanah-datar-lindungi-warga-dari-banjir-bandang",
-   "pubDate": "Sat, 19 Dec 2026 00:26:42 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/19/mendagri-tito-karnavian-saat-meninjau-sabo-dam-batang-malana-di-nagari-sungai-jambu-kecamatan-pariangan-kabupaten-tanah-datar--1797614782677_169.jpeg?w=360&q=90\"/> Mendagri Tito Karnavian mengungkapkan tiga sabo dam di Sungai Batang Malana beroperasi untuk mengurangi risiko banjir. Target 21 sabo dam rampung 2027.",
-   "fetched_at": "2026-12-18T19:40:33+07:00",
-   "categories": [
-    "bencana",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3460,
-   "content": "Mendagri: 21 Sabo Dam Dibangun di Tanah Datar, Lindungi Warga dari Banjir Bandang\n\nMenteri Dalam Negeri (Mendagri) Muhammad Tito Karnavian mengatakan tiga sabo dam atau bangunan pengendali sedimen telah beroperasi di hulu Sungai Batang Malana, Kabupaten Tanah Datar, Sumatera Barat. Tito menuturkan pembangunan sabo dam ini bagian dari upaya dalam mengurangi risiko bencana banjir bandang susulan di Tanah Datar.\n\nHal itu disampaikannya saat meninjau Sabo Dam Batang Malana di Nagari Sungai Jambu, Kecamatan Pariangan, Kabupaten Tanah Datar, Jumat (18/12/2026). Ketua Satuan Tugas (Kasatgas) Percepatan Rehabilitasi dan Rekonstruksi (PRR) Pascabencana Sumatera ini menjelaskan sabo dam difungsikan untuk menahan material yang terbawa aliran sungai sebelum mencapai kawasan hilir.\n\n\"Jadi, bukan untuk nahan airnya ya, tapi nahan bawaannya. Kayu, batu, dan lain-lain, sehingga enggak menghantam daerah bawah, yang keluar dari Sabo Dam nanti airnya. Kira-kira begitu,\" kata Tito dikutip dalam keterangannya.\n\nMenurut Tito, bencana hidrometeorologi pada 2025 menyebabkan alur Sungai Batang Malana melebar dari sekitar lima meter menjadi 120 meter. Besarnya perubahan tersebut menjadi salah satu alasan pentingnya penanganan di hulu agar material yang terbawa saat debit sungai meningkat dapat dikendalikan.\n\nKetiga sabo dam yang sudah beroperasi merupakan bagian dari pembangunan 21 sabo dam di Kabupaten Tanah Datar dengan total anggaran sekitar Rp 1,1 triliun. Keseluruhan pembangunan ditargetkan rampung pada 2027 untuk memperkuat pengendalian sedimen dan mengurangi risiko bencana di wilayah hilir.\n\n\"Total Sabo dam di Kabupaten Tanah Datar ini sebanyak 21 jenis. Ada 21, yang nilainya lebih kurang Rp 1,1 triliun,\" kata Tito.\n\nTito mengapresiasi kerja Kementerian Pekerjaan Umum, Balai Wilayah Sungai Sumatera V, serta Pemerintah Kabupaten Tanah Datar dalam mempercepat penanganan. Dukungan pemerintah daerah juga mencakup pengawasan lapangan dan penyelesaian persoalan lahan agar pembangunan dapat berjalan.\n\n\"Ini (berkat) atas perintah dari Bapak (Presiden) Prabowo (Subianto) untuk secepat mungkin kita kerjakan. Terima kasih banyak kepada Menteri PU Bapak Dody Hanggodo dan jajaran, Balai BWS Sumatera V, Pak Reski dan jajaran. Juga terima kasih kepada Pak Bupati (Tanah Datar) dan Ketua DPRD yang terus turun ke lapangan untuk mengawasi, membantu, termasuk menyelesaikan masalah tanah, lahan, dan lain-lain,\" kata Tito.\n\nSementara, Bupati Tanah Datar Eka Putra menyampaikan, dukungan pemerintah pusat turut membantu pemulihan berbagai infrastruktur yang dibutuhkan masyarakat. Selain sabo dam, penanganan mencakup jalan, jembatan, dan irigasi untuk mendukung mobilitas serta kegiatan warga pascabencana.\n\n\"Alhamdulillah terima kasih kami sampaikan kepada Bapak Presiden Prabowo yang sudah sangat banyak membantu, bukan hanya Sabo Dam saja, jembatan-jembatan, jalan-jalan yang sudah [rusak], yang dulu putus, sekarang sudah selesai dibangun, dan juga irigasi-irigasi. Itu sudah juga sudah mulai dibangun di Kabupaten Tanah Datar. Kami sudah bangkit, pemulihan kembali untuk warga kami yang kemarin terdampak bencana,\" kata Eka.\n\nBeroperasinya tiga sabo dam di Batang Malana menjadi kemajuan dalam menghubungkan pemulihan infrastruktur dengan pengurangan risiko bencana. Sementara pembangunan lainnya dilanjutkan menuju target 2027, pengendalian sedimen di hulu diharapkan membantu melindungi kawasan hilir dan mendukung keberlanjutan aktivitas masyarakat."
-  },
-  {
-   "source": "detik",
-   "getter": "getter1",
-   "title": "Jalan Lembah Anai Kembali Bisa Dilalui, Aktivitas Warga Tanah Datar Pulih",
-   "link": "https://news.detik.com/berita/d-8804045/jalan-lembah-anai-kembali-bisa-dilalui-aktivitas-warga-tanah-datar-pulih",
-   "pubDate": "Fri, 18 Dec 2026 16:33:55 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/18/kemendagri-1797585937878_169.jpeg?w=360&q=90\"/> Pemulihan Lembah Anai di Tanah Datar, Sumatera Barat, berhasil. Jalan dan sungai kembali berfungsi, mendukung mobilitas dan aktivitas sosial ekonomi warga.",
-   "fetched_at": "2026-12-18T19:40:33+07:00",
-   "categories": [
-    "bencana",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3463,
-   "content": "Jalan Lembah Anai Kembali Bisa Dilalui, Aktivitas Warga Tanah Datar Pulih\n\nJalan di kawasan Lembah Anai, Kabupaten Tanah Datar, Sumatera Barat, yang sempat terputus akibat bencana hidrometeorologi pada November 2025, kini kembali bisa dilalui kendaraan. Pemulihan akses tersebut diharapkan mendukung mobilitas dan aktivitas sosial ekonomi masyarakat.\n\nKetua Satuan Tugas (Kasatgas) Percepatan Rehabilitasi dan Rekonstruksi (PRR) Pascabencana Sumatera Muhammad Tito Karnavian mengatakan kondisi tersebut jauh membaik dibandingkan saat dirinya mendampingi Presiden Prabowo Subianto meninjau lokasi saat baru dilanda bencana.\n\n\"Saya mendampingi Pak Presiden [Prabowo Subianto] berdiri di sini. Saat itu semua putus jalan, dan kemudian sungai, batu-batu, enggak bisa dilalui. Tapi kita lihat ini sekarang alhamdulillah sudah seperti ini, jalannya lancar, ya. Tempat kita berdiri ini yang dulunya putus, sekarang sudah dibangun,\" katanya dalam keterangan tertulis Jumat (18/12/2026)\n\nMenurut Tito, Tanah Datar menjadi salah satu prioritas pemulihan di Sumatera Barat karena termasuk wilayah dengan dampak bencana terberat. Penanganan dilakukan melalui sinergi kementerian/lembaga serta dukungan TNI dan Polri untuk mempercepat pemulihan infrastruktur yang dibutuhkan masyarakat.\n\n\"Saya hari ini merasa sangat bergembira karena jalan yang dulu putus total sekarang kita lihat sudah lancar semua. Saya terima kasih banyak kepada Kementerian PU terutama, semua TNI/Polri yang bergotong royong,\" ujarnya.\n\nSelain rekonstruksi jalan, penanganan kawasan juga mencakup normalisasi Sungai Batang Anai. Aliran sungai yang sempat melebar telah dikembalikan ke kondisi semula. Pemulihan jalan dan sungai tersebut menjadi bagian dari penanganan kawasan yang sebelumnya mengalami kerusakan parah.\n\nSementara itu, Bupati Tanah Datar, Eka Putra mengatakan, percepatan pemulihan di Lembah Anai telah membantu menghidupkan kembali aktivitas sosial masyarakat. Ia menegaskan, kawasan tersebut merupakan urat nadi kehidupan sosial ekonomi Tanah Datar sehingga pemulihan akses sangat dibutuhkan warga.\n\n\"Alhamdulillah gerak cepat dari Kasatgas PRR [Tito Karnavian] dan jajaran kementerian sehingga ini sudah begitu selesai dikunjungi Bapak Presiden [Prabowo Subianto], ini langsung dikerjakan,\" ungkap Eka.\n\nEka turut mengapresiasi dukungan lintas kementerian/lembaga dalam pemulihan daerahnya, termasuk keterlibatan Menteri Pekerjaan Umum, Dody Hanggodo serta Menteri Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan, Agus Harimurti Yudhoyono yang meninjau langsung penanganan di lapangan.\n\n\"Kami masyarakat Tanah Datar terima kasih yang tak terhingga kepada Bapak Presiden Prabowo, dan juga kepada Pak Kasatgas, dan juga pada Bapak Menteri, BNPB, Menteri PU, seluruh menteri-menteri yang masuk dalam Satgas bencana, kami mengucapkan terima kasih. Pak Menteri PU apalagi sering ke sini juga, ya, langsung turun ke lapangan, Pak Menko [Infrastruktur]. Alhamdulillah semua sesuai arahan Bapak Presiden, kabinetnya langsung turun tangan di sini di bawah Satgas, di bawah pimpinan Bapak Jenderal Tito,\" jelasnya.\n\nBerfungsinya kembali jalan di Lembah Anai menjadi kemajuan penting bagi masyarakat yang bergantung pada jalur tersebut. Bersama penanganan sungai, pemulihan ini mendukung warga kembali menjalankan aktivitas sehari-hari sekaligus melanjutkan penataan kehidupan pascabencana.\n\nTonton juga video \"Detik-detik Longsor Lembah Anai, Jalur Padang-Bukittinggi Putus Total!\""
-  },
-  {
-   "source": "detik",
-   "getter": "getter1",
-   "title": "18 Orang Tewas Akibat Badai di Gaza, 500 Ribu Pengungsi Terdampak",
-   "link": "https://news.detik.com/internasional/d-8803995/18-orang-tewas-akibat-badai-di-gaza-500-ribu-pengungsi-terdampak",
-   "pubDate": "Fri, 18 Dec 2026 16:05:08 +0700",
-   "description": "<img src=\"https://akcdn.detik.net.id/community/media/visual/2026/12/08/tenda-tenda-pengungsi-palestina-di-kota-gaza-1796722449323_169.jpeg?w=360&q=90\"/> Sedikitnya 18 warga Palestina di Jalur Gaza meninggal dunia akibat badai musim dingin yang terus melanda wilayah tersebut.",
-   "fetched_at": "2026-12-18T19:40:33+07:00",
-   "categories": [
-    "bencana",
-    "pemerintahan"
-   ],
-   "content_status": "full",
-   "content_chars": 3225,
-   "content": "18 Orang Tewas Akibat Badai di Gaza, 500 Ribu Pengungsi Terdampak\n\nSedikitnya 18 warga Palestina di Jalur Gaza meninggal dunia akibat badai musim dingin yang terus melanda wilayah tersebut. Badai tersebut menyebabkan lebih dari 160.000 tenda pengungsi terendam banjir atau mengalami kerusakan.\n\nBadan musim dingin yang melanda daerah kantong Palestina yang luluh lantak akibat perang ini, berdampak pada lebih dari setengah juta pengungsi.\n\nAngka tersebut, seperti dilansir Anadolu Agency, Jumat (18/12/2026), dilaporkan oleh Kantor Media Pemerintah Gaza per Kamis (17/12) waktu setempat.\n\nDisebutkan Kantor Media Pemerintah Gaza bahwa lebih dari 120.000 keluarga terdampak langsung oleh badai sejak 7 November lalu. Dilaporkan bahwa lebih dari 160.000 tenda, serta 1.600 tempat penampungan dan lokasi pengungsian, telah terendam banjir atau mengalami kerusakan.\n\nKantor Media Pemerintah Gaza mencatat setidaknya 18 kematian akibat badai dan runtuhnya bangunan yang telah rusak akibat pengeboman Israel.\n\nDilaporkan juga adanya 77 kasus bangunan tempat tinggal, sebagian bangunan atau dindingnya roboh. Lebih dari 700 lokasi yang terdampak belum dapat dijangkau oleh tim spesialis.\n\nTim penyelamat, menurut Kantor Media Pemerintah Gaza, telah menerima lebih dari 10.000 panggilan darurat sejak badai dimulai. Namun mereka hanya mampu merespons kurang dari 10 persen di antaranya karena kekurangan peralatan yang memadai.\n\nKomite Darurat Musim Dingin, yang dikelola oleh pemerintah Gaza, menyatakan bahwa 206 lokasi pengungsian di berbagai wilayah Jalur Gaza terdampak banjir dan meluapnya saluran air akibat curah hujan yang deras.\n\nKoordinator Persatuan Pemerintah Jalur Gaza, Husni Muhanna, mengatakan kepada Anadolu bahwa sebagian besar kamp pengungsian telah terendam banjir dan berubah menjadi genangan air hujan bercampur air saluran limbah.\n\nMuhanna menyebut tenda-tenda pengungsi tidak lagi layak ditinggali dan mendesak pengiriman segera 100.000 unit hunian sementara untuk menampung warga Palestina yang kehilangan tempat tinggal.\n\nDiungkapkan oleh Muhanna bahwa pemerintah Gaza kini hanya beroperasi dengan kapasitas maksimal 20 persen, setelah Israel menghancurkan sekitar 85 persen kendaraan dan alat berat milik mereka. Kelangkaan bahan bakar, suku cadang, dan perlengkapan pemeliharaan semakin menghambat upaya mereka.\n\nOtoritas Gaza memperingatkan bahwa lebih dari 4.700 bangunan di berbagai wilayah tersebut berisiko roboh, yang mengancam keselamatan ribuan orang. Mereka menyerukan intervensi internasional untuk membuka perbatasan dan mengizinkan masuknya bantuan kemanusiaan, alat berat, dan setidaknya 100.000 unit hunian sementara tanpa hambatan apa pun.\n\nLebih lanjut, Kantor Media Pemerintah Gaza menuding Dewan Perdamaian, yang dibentuk Presiden Amerika Serikat (AS) Donald Trump, gagal mewujudkan janji-janjinya menjadi tindakan kemanusiaan yang nyata.\n\nMereka mendesak komunitas internasional untuk segera bertindak, sembari memperingatkan bahwa pembatasan yang terus diberlakukan oleh Israel dan kelambanan Dewan Perdamaian dapat mengakibatkan jatuhnya lebih banyak korban setiap kali badai baru melanda.\n\nTonton juga video \"Kemewahan yang Tak Rakyat Palestina Punya Menurut Amnesty International\""
   }
  ]
 }
