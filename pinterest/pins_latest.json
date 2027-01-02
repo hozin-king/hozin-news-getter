@@ -1,7 +1,20 @@
 {
- "updated_at": "2027-01-02T12:24:52+07:00",
+ "updated_at": "2027-01-02T20:15:40+07:00",
  "count": 100,
  "pins": [
+  {
+   "id": "e1_AfqPShy-IWsh0MUJqAM9hS6pG22Jfxs0gJzCKPTnH-d_ijxjP020uA",
+   "topic": "resep masakan rumahan",
+   "title": "",
+   "description": "",
+   "image_url": "https://i.pinimg.com/originals/78/16/32/781632e9f3408d4ff31b2f7e87427d9a.png",
+   "width": 941,
+   "height": 1672,
+   "pin_url": "https://www.pinterest.com/pin/e1_AfqPShy-IWsh0MUJqAM9hS6pG22Jfxs0gJzCKPTnH-d_ijxjP020uA/",
+   "board": "RESEP MASAKAN RUMAHAN",
+   "pinner": "Bunda__imah",
+   "fetched_at": "2027-01-02T20:15:40+07:00"
+  },
   {
    "id": "e1_AfqPShxpDrnTU1tVyQZckMlhg0-MfmWj7kDB8Kw1Vc6-sYTwTraJKA",
    "topic": "wallpaper alam indonesia",
@@ -1287,19 +1300,6 @@
    "pin_url": "https://www.pinterest.com/pin/e1_AfqPShwwuiF0uvdGuUEqG_dbbIeQ5g20ebgHID4UO7njtsef8F03NA/",
    "board": "Keperluan Rumah",
    "pinner": "keranjangfull",
-   "fetched_at": "2026-12-28T12:23:57+07:00"
-  },
-  {
-   "id": "e1_AfqPShwFF6YfRppCQxRbyeY-rNjnzbqTyE5tL3a55mYX6sW9oyvZ",
-   "topic": "interior rumah minimalis",
-   "title": "",
-   "description": "",
-   "image_url": "https://i.pinimg.com/originals/88/59/12/8859122ab9488de621d1767fe670c3c1.jpg",
-   "width": 736,
-   "height": 1104,
-   "pin_url": "https://www.pinterest.com/pin/e1_AfqPShwFF6YfRppCQxRbyeY-rNjnzbqTyE5tL3a55mYX6sW9oyvZ/",
-   "board": "Home Decor",
-   "pinner": "chauhantmkrishnao1099",
    "fetched_at": "2026-12-28T12:23:57+07:00"
   }
  ]
